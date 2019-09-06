@@ -1,4 +1,1 @@
-- [Home](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki) 🏚
-
-- [The components](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-components) 🤩
-- [Developer guidelines](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Developer-guidelines) 🤓 🖥 
+![DIPS.Xamarin.UI_icon](https://raw.githubusercontent.com/DIPSAS/DIPS.Xamarin.UI/master/assets/DIPS_Xamarin_UI_128x128.png)
