@@ -10,7 +10,7 @@
 
 ## UI Components Usage
 
-We recommend using Custom Namespace to refer to our UI components in XAML:
+> We recommend using custom namespacing to refer our UI components in XAML. This usage section will show you have to use our custom namespace. If you prefer to refer each component through its namespace, then you are free to do that. You can find the namespace for each component in its [documentation](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components).
 
 1. In your `App.xaml.cs` add `DIPS.Xamarin.UI.Library.Initialize()` in the constructor. 
     - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml.cs#)
