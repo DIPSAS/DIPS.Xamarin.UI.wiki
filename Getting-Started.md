@@ -9,11 +9,10 @@
 `Install-Package DIPS.Xamarin.UI`
 
 ## UI Components Usage
-> Each UI Component are documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components)
 
 We recommend using Custom Namespace to refer to our UI components in XAML:
 
-1. In your `App.xaml.cs` add : `DIPS.Xamarin.UI.Library.Initialize();` in the constructor. 
+1. In your `App.xaml.cs` add `DIPS.Xamarin.UI.Library.Initialize()` in the constructor. 
     - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml.cs#)
 
 2. In the desired XAML component add the namespace with a prefix in your namespaces section:
@@ -22,10 +21,13 @@ We recommend using Custom Namespace to refer to our UI components in XAML:
     ```
     - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml)
 
-You can now refer the library by doing this in your XAML:
+3. You can now refer the library by doing this in your XAML:
 ```xml
 <dxui:"component">
-``` 
+```
+
+Each component are documented [here]([here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components)) 
 
 ## API Usage
-> Each API is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API)
+
+No special prerequisite before using the different APIs. Each API is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API).
