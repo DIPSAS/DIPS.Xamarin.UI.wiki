@@ -2,6 +2,10 @@
 
 This will be a documentation place for all of our awesome API's and XAML components. 😎
 
-New to using this library? Please see our [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page.
+- New to using this library? Check out our [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page.
 
-Want to see what kind of components we have and how you can use them? Please see our [UI components](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components) page.
+- Want to see what kind of components we have and how you can use them? Check out our [UI components](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components) page.
+
+- Want to see what kind of APIs that is available for usage? Check out our [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API) page.
+
+- Want to contribute or see how we build code? Check out our [developer guidelines](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Developer-guidelines) page.
