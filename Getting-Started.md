@@ -26,7 +26,7 @@ We recommend using Custom Namespace to refer to our UI components in XAML:
 <dxui:"component">
 ```
 
-Each component are documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components).
+Each component is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components).
 
 ## API Usage
 
