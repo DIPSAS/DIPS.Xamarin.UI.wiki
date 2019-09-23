@@ -3,8 +3,10 @@
 
 Our components includes the following:
 
-## to-be-added
+## Converters
 
-## to-be-added
+### InvertedBoolConverter
+Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
-## to-be-added
+A converter that can be used with a `Binding` to a boolean value. The converter will return a inverted boolean value.
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/InvertedBoolConverterPage.xaml)
