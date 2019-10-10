@@ -5,6 +5,7 @@
 Our components includes the following:
 
 # Converters
+Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 ## InvertedBoolConverter
 Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
@@ -17,3 +18,15 @@ Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 A converter that can be used with different input values. It will return a boolean value indicating whether or not the input value is empty. It also has the ability to be inverted.
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/IsEmptyConverterPage.xaml)
+
+# Controls
+Namespace: `DIPS.Xamarin.UI.Controls`
+
+## DatePicker
+Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
+
+This is an expanded version of the original `DatePicker` from Xamarin.Forms. We have added the following:
+
+### Properties:
+#### `bool` HasBorder 
+Used to add or remove the native borders of the control.
