@@ -18,7 +18,7 @@ To use our UI components, you need to initialize the library to make sure the li
 - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.iOS/AppDelegate.cs)
 
 ### Android
- In the `MainActivity.OnCreate()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
+ In the `MainActivity.OnCreate()`, add: `DIPS.Xamarin.UI.Android.Library.Initialize();`
 - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.Android/MainActivity.cs)
 
 > This will include everything in the library. If you want to include only what you are using, you need to `Initialize` only the components custom renderer. Example: If you only want the `DatePicker`, call `DatePickerImplementation.Initialize();` in `AppDelegate.FinishedLaunching()` and `MainActivity.OnCreate()`.
