@@ -30,3 +30,6 @@ This is an expanded version of the original `DatePicker` from Xamarin.Forms. We 
 ### Properties:
 #### `bool` HasBorder 
 Used to add or remove the native borders of the control.
+
+[[images/Controls/DatePicker/datepicker_hasborder_ios.gif]]
+[[images/Controls/DatePicker/datepicker_hasborder_android.gif]]
