@@ -24,10 +24,11 @@ Namespace: `DIPS.Xamarin.UI.Controls`
 
 ## DatePicker
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
-
-This is an expanded version of the original `DatePicker` from Xamarin.Forms. We have added the following:
+This is an expanded version of the original `DatePicker` from Xamarin.Forms. Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml) 
 
 ### Properties:
+
+ We have added the following properties:
 #### `bool` HasBorder 
 Used to add or remove the native borders of the control.
 
