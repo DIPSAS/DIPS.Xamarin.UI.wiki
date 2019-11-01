@@ -8,5 +8,5 @@ Notifying property changed is a common scenario when working with Xamarin.Forms 
 
 # AsyncCommand
 
-Creates a task based on the execute of a command to clean up ViewModels in the MVVM-pattern. We want to minimise the amount of async void code. This command supports exception handling, by absorbing exceptions, unless you specify how you want to handle it.
+Creates a task based `ICommand` to help clean up view models when using the MVVM-pattern. We want to minimize the amount of async void code. This command supports exception handling, by absorbing exceptions, unless you specify how you want to handle it.
 Sample of usages can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/0.4.0/src/Samples/DIPS.Xamarin.UI.Samples/Commands/AsyncCommandViewModel.cs)
