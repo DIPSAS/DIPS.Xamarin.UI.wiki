@@ -1,3 +1,4 @@
+
 > Please see the [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page before using the UI components.
 
 > Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
@@ -5,22 +6,26 @@
 Our components includes the following:
 
 # Converters
+
 Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 ## InvertedBoolConverter
+
 Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 A converter that can be used with a `Binding` to a boolean value. The converter will return a inverted boolean value.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/InvertedBoolConverterPage.xaml).
 
-### Example usage:
+### Example usage
+
 ```xml
 <Label Text="Welcome to Xamarin.
        IsVisible="{Binding SomeLogicalProperty, Converter={dxui:InvertedBoolConverter}}" />
 ```
 
 ## IsEmptyConverter
+
 Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 A converter that can be used with different input values. It will return a boolean value indicating whether or not the input value is empty. It also has the ability to be inverted.
@@ -28,12 +33,14 @@ A converter that can be used with different input values. It will return a boole
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/IsEmptyConverterPage.xaml).
 
 ### Example usage
+
 ```xml
 <Label Text="Is visible if list is empty"
         IsVisible="{Binding EmptyListOfStrings, Converter={dxui:IsEmptyConverter}}" />
 ```
 
 ## BoolToObjectConverter
+
 Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
 
 Converters a boolean input value to its respective `TrueObject`/`FalseObject`. Can be used with any object and has the ability to be inverted.
@@ -41,40 +48,45 @@ Converters a boolean input value to its respective `TrueObject`/`FalseObject`. C
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/BoolToObjectConverterPage.xaml).
 
 ### Example usage
+
 ```xml
 <Label Opacity="{Binding SomeLogicalProperty, Converter={dxui:BoolToObjectConverter TrueObject=0.5, FalseObject=1}}"
        Text="My opacity changes" />
 ```
 
 # Controls
+
 Namespace: `DIPS.Xamarin.UI.Controls`
 
 ## DatePicker
+
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
 
-This is an expanded version of the original `DatePicker` from Xamarin.Forms. 
+This is an expanded version of the original `DatePicker` from ``Xamarin.Forms``.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
 ### Example usage
+
 ```xml
 <dxui:DatePicker Date="{Binding MyDate}" />
 ```
 
 ### Look and feel
+
 In this examples we are programatically turning on and off the borders to show the difference.
 
 [[images/Controls/DatePicker/datepicker_hasborder_ios.gif]]
 [[images/Controls/DatePicker/datepicker_hasborder_android.gif]]
 
-### Properties:
+### Properties
 
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 | `HasBorder` | Gets or sets a value that determines whether the datepicker should have it's native borders. | | false |
 
-
 ## RadioButtonGroup
+
 Namespace: ``DIPS.Xamarin.UI.Controls.RadioButtonGroup``
 
 A group of radio buttons that is presented vertically. This control should be used when the user have multiple choices, but can only pick one of the choices.
@@ -82,6 +94,7 @@ A group of radio buttons that is presented vertically. This control should be us
 ### Example usage
 
 In this example we have a list of `ItemViewModel` in our `BindingContext`. Each `ItemViewModel` has a property called `Name`. Our `BindingContext` has a property called `SelectedItem` that we have set initially to `Items[1]` and that gets set each time the user select a new `Item`.
+
 ```xml
 <dxui:RadioButtonGroup ItemsSource="{Binding Items}"
                        SelectedItem="{Binding SelectedItem}"
