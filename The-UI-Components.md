@@ -27,7 +27,7 @@ A converter that can be used with different input values. It will return a boole
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/IsEmptyConverterPage.xaml).
 
-### Example usage:
+### Example usage
 ```xml
 <Label Text="Is visible if list is empty"
         IsVisible="{Binding EmptyListOfStrings, Converter={dxui:IsEmptyConverter}}" />
@@ -40,7 +40,7 @@ Converters a boolean input value to its respective `TrueObject`/`FalseObject`. C
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/BoolToObjectConverterPage.xaml).
 
-### Example usage:
+### Example usage
 ```xml
 <Label Opacity="{Binding SomeLogicalProperty, Converter={dxui:BoolToObjectConverter TrueObject=0.5, FalseObject=1}}"
        Text="My opacity changes" />
@@ -51,20 +51,54 @@ Namespace: `DIPS.Xamarin.UI.Controls`
 
 ## DatePicker
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
+
 This is an expanded version of the original `DatePicker` from Xamarin.Forms. 
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
-### Example usage:
+### Example usage
 ```xml
 <dxui:DatePicker Date="{Binding MyDate}" />
 ```
 
-### Properties:
-
- We have added the following properties:
-#### `bool` HasBorder 
-Used to add or remove the native borders of the control.
+### Look and feel
+In this examples we are programatically turning on and off the borders to show the difference.
 
 [[images/Controls/DatePicker/datepicker_hasborder_ios.gif]]
 [[images/Controls/DatePicker/datepicker_hasborder_android.gif]]
+
+### Properties:
+
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+| `HasBorder` | Gets or sets a value that determines whether the datepicker should have it's native borders. | | false |
+
+
+## RadioButtonGroup
+Namespace: ``DIPS.Xamarin.UI.Controls.RadioButtonGroup``
+
+A group of radio buttons that is presented vertically. This control should be used when the user have multiple choices, but can only pick one of the choices.
+
+### Example usage
+
+In this example we have a list of `ItemViewModel` in our `BindingContext`. Each `ItemViewModel` has a property called `Name`. Our `BindingContext` has a property called `SelectedItem` that we have set initially to `Items[1]` and that gets set each time the user select a new `Item`.
+```xml
+<dxui:RadioButtonGroup ItemsSource="{Binding Items}"
+                       SelectedItem="{Binding SelectedItem}"
+                       DisplayMemberPath="Name" />
+```
+
+### Look and feel
+Same look and feel for both Android and iOS.
+[[images/Controls/RadioButtonGroup/radiobuttongroup_android.gif]]
+
+### Properties
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+| ``ItemsSource`` | The collection of items that should be used for each radio button, this should have a property that have to be pointed at by the ``DisplayMemberPath``. | | empty list. |
+|``DisplayMemberPath``| The member path to use for the label for each radio button. This have to point at a property in object of `ItemsSource`. | | ``object.ToString()`` from `ItemsSource`. |
+| ``SelectedItem`` |  The selected item from the `ItemsSource` list that the user clicked. This can be set programatically to set an initial value. | | ``null`` | 
+| ``SelectedItemChangedCommand`` |  Command that triggers when the user clicks an radio button group or when the ``SelectedItem`` changes.| Command parameter: `SelectedItem` | ``null`` |
+| ``SelectedColor`` | The color for each radio button when it is selected.| | `Color.Black` |
+| `DeSelectedColor`| The color for each radio button when it is not selected. | | `Color.Black` |
+|`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
