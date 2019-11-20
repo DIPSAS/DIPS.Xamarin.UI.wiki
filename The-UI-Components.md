@@ -89,7 +89,9 @@ In this example we have a list of `ItemViewModel` in our `BindingContext`. Each 
 ```
 
 ### Look and feel
+
 Same look and feel for both Android and iOS.
+
 [[images/Controls/RadioButtonGroup/radiobuttongroup_android.gif]]
 
 ### Properties
