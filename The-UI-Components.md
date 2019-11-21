@@ -117,3 +117,32 @@ Same look and feel for both Android and iOS.
 | ``SelectedColor`` | The color for each radio button when it is selected.| | `Color.Black` |
 | `DeSelectedColor`| The color for each radio button when it is not selected. | | `Color.Black` |
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
+
+
+## Popup
+
+namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
+
+A possibility to attach popups to view elemnts, making it appear on touch.
+
+### Example usage
+```
+    <popup:PopupLayout>
+            <Button Text="Opens popup on click">
+                <Button.Behaviors>
+                    <popup:PopupBehavior BindingContextFactory="{Binding GetViewModel}"
+                                         Direction="Above">
+                        <Frame Style="{StaticResource popupContentStyle}">
+                            <Label Text="{Binding MyString}"/>
+                        </Frame>
+                    </popup:PopupBehavior>
+                </Button.Behaviors>
+            </Button>
+    </popup:PopupLayout>
+```
+To be able to show any popup, the Behavior needs to be wrapped in a `PopupLayout`.
+
+- `BindingContextFactory` can be set to create a new custom `BindingContext` for the popup content, when it opens.  
+- `Direction` Can be set to `Above`, `Below` or the default `Auto`. To set where the popup should show.
+- `popup:PopupBehavior` can be set on any type of element and will add a `TapGesture` to open the popup when the control is tapped.
+- `popup:PopupLayout` is there for the framework to place the popups correctly.
