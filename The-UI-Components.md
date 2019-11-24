@@ -97,7 +97,7 @@ In this example we have a list of `ItemViewModel` in our `BindingContext`. Each 
 
 ```xml
 <dxui:RadioButtonGroup ItemsSource="{Binding Items}"
-                       SelectedItem="{Binding SelectedItem}"
+                       SelectedItem="{Binding SelectedItem}"bi
                        DisplayMemberPath="Name" />
 ```
 
@@ -119,30 +119,51 @@ Same look and feel for both Android and iOS.
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
 
 
-## Popup
+## Popuplayout and PopupBehaviour
 
 namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
 
-A possibility to attach popups to view elemnts, making it appear on touch.
+Possibility to add a `PopupLayout` that can have multiple view elements that has an attached popup behaviour. This behaviour will show an content above or below the view element when the user taps the view element.
+The outer `Popuplayout` will be grayed out and non-clickable when a popup is shown on the screen.
 
 ### Example usage
-```
-    <popup:PopupLayout>
+
+We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. One should wrap the main content of a `ContentPage` with this layout, in order for the whole page to be grayed out and non-clickable. The popup behaviour content is what will be placed inside the popup. If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
+
+```xml
+    <dxui:PopupLayout>
+    <!-- Other content -->
+    ...
             <Button Text="Opens popup on click">
                 <Button.Behaviors>
-                    <popup:PopupBehavior BindingContextFactory="{Binding GetViewModel}"
+                    <dxui:PopupBehavior BindingContextFactory="{Binding GetViewModel}"
                                          Direction="Above">
                         <Frame Style="{StaticResource popupContentStyle}">
-                            <Label Text="{Binding MyString}"/>
+                            <StackLayout>
+                                <Label Text="{Binding MyString}"/>
+                                <Button Text="Close" dxui:Popup.CloseOnClick="True"/>
+                            </StackLayout>
                         </Frame>
                     </popup:PopupBehavior>
                 </Button.Behaviors>
             </Button>
+    ...
     </popup:PopupLayout>
 ```
-To be able to show any popup, the Behavior needs to be wrapped in a `PopupLayout`.
 
-- `BindingContextFactory` can be set to create a new custom `BindingContext` for the popup content, when it opens.  
-- `Direction` Can be set to `Above`, `Below` or the default `Auto`. To set where the popup should show.
-- `popup:PopupBehavior` can be set on any type of element and will add a `TapGesture` to open the popup when the control is tapped.
-- `popup:PopupLayout` is there for the framework to place the popups correctly.
+> Note: You can add more view elements with popup behaviours inside the same `PopupLayout`.
+
+### Popupbehaviour Properties
+
+| Property | Explanation | Remarks | default value |
+|----------|-------------|---------|---------------|
+| `BindingContextFactory` | This is a `Func<object>` that can be set to create a new `BindingContext` for the popup content when it opens. | Default is null, and this means that the `BindingContext` of the popup content is the same as the `BindingContext` of the target element. | null |
+| `Direction` | Determines the direction from the target element where the popup will show. | `Auto` wil chose `Above` or `Below` depending on the position of the target element | `Auto` |
+
+#### Closing an popup when the user clicks something inside a popup
+
+We have added an attachable property that can be placed on any view element inside of a popup behaviour content. This will enable closing an popup when the user taps the view element. This can normally be a done button inside of a popup.
+
+| Property | Explanation | Remarks | default value |
+|----------|-------------|---------|---------------|
+| `Popup.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
