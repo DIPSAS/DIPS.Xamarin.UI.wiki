@@ -128,7 +128,9 @@ The outer `Popuplayout` will be grayed out and non-clickable when a popup is sho
 
 ### Example usage
 
-We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. One should wrap the main content of a `ContentPage` with this layout, in order for the whole page to be grayed out and non-clickable. The popup behaviour content is what will be placed inside the popup. If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
+We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
+
+If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
 
 ```xml
     <dxui:PopupLayout>
@@ -152,6 +154,8 @@ We have introduced an `PopupLayout` that the content that has the target element
 ```
 
 > Note: You can add more view elements with popup behaviours inside the same `PopupLayout`.
+
+> Note: For the best user experience, you should place the `PopupLayout` at the root of a page. 
 
 ### Popupbehaviour Properties
 
