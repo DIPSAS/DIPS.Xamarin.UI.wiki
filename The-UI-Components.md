@@ -162,7 +162,7 @@ We have introduced an `PopupLayout` that the content that has the target element
 
 #### Closing an popup when the user clicks something inside a popup
 
-We have added an attachable property that can be placed on any view element inside of a popup behaviour content. This will enable closing an popup when the user taps the view element. This can normally be a done button inside of a popup.
+We have added an attachable property that can be placed on any view element inside of a popup behaviour content. This will enable closing an popup when the user taps the view element. This can normally be a done-button inside of a popup.
 
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
