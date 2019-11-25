@@ -1,3 +1,6 @@
+> Please see the [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page before using the UI components.
+
+> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
 
 # Table of contents
 1. [Converters](#converters)
@@ -7,12 +10,6 @@
     1. [DatePicker](#datepicker)
     2. [RadioButtonGroup](#radiobuttongroup)
     3. [Popup](#popup)
-
-> Please see the [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page before using the UI components.
-
-> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
-
-Our components includes the following:
 
 # Converters
 
