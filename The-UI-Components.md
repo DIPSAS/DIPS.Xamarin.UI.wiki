@@ -144,7 +144,7 @@ We have introduced an `PopupLayout` that the content that has the target element
                                 <Button Text="Close" dxui:Popup.CloseOnClick="True"/>
                             </StackLayout>
                         </Frame>
-                    </popup:PopupBehavior>
+                    </dxui:PopupBehavior>
                 </Button.Behaviors>
             </Button>
     ...
@@ -152,6 +152,20 @@ We have introduced an `PopupLayout` that the content that has the target element
 ```
 
 > Note: You can add more view elements with popup behaviours inside the same `PopupLayout`.
+
+### Look and feel
+
+#### Popup Direction Above
+
+[[images/Controls/Popup/popup_above.gif]]
+
+#### Popup Direction Below
+
+[[images/Controls/Popup/popup_below.gif]]
+
+#### Popup with button that close on click
+
+[[images/Controls/Popup/popup_closeOnClick.gif]]
 
 ### Popupbehaviour Properties
 
