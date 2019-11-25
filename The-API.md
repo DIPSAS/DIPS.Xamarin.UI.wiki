@@ -1,3 +1,8 @@
+# Table of contents
+1. [PropertyChangedExtensions](#propertychangedextensions)
+2. [AsyncCommand](#asynccommand)
+3. [ObjectExtensions](#objectextensions)
+
 > Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
 
 Our API includes the following:
