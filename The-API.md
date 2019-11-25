@@ -3,10 +3,6 @@
 2. [AsyncCommand](#asynccommand)
 3. [ObjectExtensions](#objectextensions)
 
-> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
-
-Our API includes the following:
-
 # PropertyChangedExtensions
 
 Notifying property changed is a common scenario when working with Xamarin.Forms and the MVVM-pattern. We do not want our consumers to have to inherit from a base class to notify when property changed. We provide an extension based solution for our consumers.
