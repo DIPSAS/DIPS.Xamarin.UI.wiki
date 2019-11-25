@@ -119,7 +119,7 @@ Same look and feel for both Android and iOS.
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
 
 
-## Popuplayout and PopupBehaviour
+## Popup
 
 namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
 
