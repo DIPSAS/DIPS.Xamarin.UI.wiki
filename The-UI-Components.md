@@ -126,9 +126,13 @@ namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
 Possibility to add a `PopupLayout` that can have multiple view elements that has an attached popup behaviour. This behaviour will show an content above or below the view element when the user taps the view element.
 The outer `Popuplayout` will be grayed out and non-clickable when a popup is shown on the screen.
 
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Popup/PopupPage.xaml)
+
 ### Example usage
 
-We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. One should wrap the main content of a `ContentPage` with this layout, in order for the whole page to be grayed out and non-clickable. The popup behaviour content is what will be placed inside the popup. If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
+We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
+
+If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
 
 ```xml
     <dxui:PopupLayout>
@@ -153,6 +157,8 @@ We have introduced an `PopupLayout` that the content that has the target element
 
 > Note: You can add more view elements with popup behaviours inside the same `PopupLayout`.
 
+> Note: For the best user experience, you should place the `PopupLayout` at the root of a page.
+
 ### Look and feel
 
 #### Popup Direction Above
@@ -176,7 +182,7 @@ We have introduced an `PopupLayout` that the content that has the target element
 
 #### Closing an popup when the user clicks something inside a popup
 
-We have added an attachable property that can be placed on any view element inside of a popup behaviour content. This will enable closing an popup when the user taps the view element. This can normally be a done button inside of a popup.
+We have added an attachable property that can be placed on any view element inside of a popup behaviour content. This will enable closing an popup when the user taps the view element. This can normally be a done-button inside of a popup.
 
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
