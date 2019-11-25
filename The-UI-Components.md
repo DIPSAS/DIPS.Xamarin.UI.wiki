@@ -103,7 +103,7 @@ In this example we have a list of `ItemViewModel` in our `BindingContext`. Each 
 
 ```xml
 <dxui:RadioButtonGroup ItemsSource="{Binding Items}"
-                       SelectedItem="{Binding SelectedItem}"bi
+                       SelectedItem="{Binding SelectedItem}"
                        DisplayMemberPath="Name" />
 ```
 
