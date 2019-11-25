@@ -126,6 +126,8 @@ namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
 Possibility to add a `PopupLayout` that can have multiple view elements that has an attached popup behaviour. This behaviour will show an content above or below the view element when the user taps the view element.
 The outer `Popuplayout` will be grayed out and non-clickable when a popup is shown on the screen.
 
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Popup/PopupPage.xaml)
+
 ### Example usage
 
 We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
