@@ -199,6 +199,8 @@ We have added an attachable property that can be placed on any view element insi
 ## Trend
 
 Can be found in `namespace DIPS.Xamarin.UI.Controls.TrendGraph`
+
+
 ![](https://user-images.githubusercontent.com/1519936/69432810-63c38180-0d60-11ea-912e-2132ac4c7e7c.png)
 
 Enables the user to add trend charts in their views. The trend chart is a simple component that shows the N graph point in relationship to the Max and Min values defined on each chart.
