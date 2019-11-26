@@ -10,7 +10,7 @@
     1. [DatePicker](#datepicker)
     2. [RadioButtonGroup](#radiobuttongroup)
     3. [Popup](#popup)
-    4. [Trend chart](#trend chart)
+    4. [Trend](#trend)
 
 # Converters
 
@@ -196,7 +196,7 @@ We have added an attachable property that can be placed on any view element insi
 | `Popup.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
 
 
-## Trend chart
+## Trend
 
 Can be found in `namespace DIPS.Xamarin.UI.Controls.TrendGraph`
 ![](https://user-images.githubusercontent.com/1519936/69432810-63c38180-0d60-11ea-912e-2132ac4c7e7c.png)
