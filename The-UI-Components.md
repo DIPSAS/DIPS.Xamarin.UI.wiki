@@ -241,3 +241,5 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 |`GraphBackgroundColor`|Background color of the graph||#a26eba|
 |`ValueMemberPath`|Path for where the value is located inside each item in `ItemsSource`. Don't add this if you use a list/array/observableCollection of int, double or float. Or if the .ToString returns a number parsable by double|||
 |`ItemsSource`| Items of this chart|||
+
+Example of different settings can be found in the sample project.
