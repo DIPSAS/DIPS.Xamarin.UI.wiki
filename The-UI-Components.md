@@ -195,15 +195,15 @@ We have added an attachable property that can be placed on any view element insi
 |----------|-------------|---------|---------------|
 | `Popup.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
 
+## TrendGraph
 
-## Trend
+Namespace: `DIPS.Xamarin.UI.Controls.TrendGraph`
 
-Can be found in `namespace DIPS.Xamarin.UI.Controls.TrendGraph`
+Enables the user to add trend charts in their views. The trend chart is a simple component that shows the `N` graph point in relationship to the `Max` and `Min` values defined on each chart.
 
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Popup/PopupPage.xaml)
 
-![](https://user-images.githubusercontent.com/1519936/69432810-63c38180-0d60-11ea-912e-2132ac4c7e7c.png)
-
-Enables the user to add trend charts in their views. The trend chart is a simple component that shows the N graph point in relationship to the Max and Min values defined on each chart.
+### Example usage
 
 ```xml
 <dxui:TrendGraph MaxValue="4"
@@ -211,10 +211,11 @@ Enables the user to add trend charts in their views. The trend chart is a simple
                  GraphColor="Red"
                  GraphBackgroundColor="LightGray"
                  ValueMemberPath="Value"
-                 ItemsSource="{Binding TrendItems}"/>
+                 ItemsSource="{Binding TrendItems}" />
 ```
 
 ViewModel can be like:
+
 ```csharp
 public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new ObservableCollection<TrendItemViewModel>();
 
@@ -233,13 +234,16 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
     }
 ```
 
+### Look and feel
+[[images/Controls/TrendGraph/TrendGraphs.png]]
+
+### Properties
+
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
 |`MaxValue`| Max value of a point. | No exception will be made if the value of a chart is above this, but the value will be truncated to be at maximum this value. | 100.0|
 |`MinValue`| Min value of a point|No exception will be made if the value of a chart is below this, but the value will be truncated to be at minimum this value. | 0.0|
-|`GraphColor`|Foreground of the graph itself||#edf3f4|
-|`GraphBackgroundColor`|Background color of the graph||#a26eba|
+|`GraphColor`|Foreground color of each graph||#edf3f4|
+|`GraphBackgroundColor`|Background color of each graph||#a26eba|
 |`ValueMemberPath`|Path for where the value is located inside each item in `ItemsSource`. Don't add this if you use a list/array/observableCollection of int, double or float. Or if the .ToString returns a number parsable by double|||
-|`ItemsSource`| Items of this chart|||
-
-Example of different settings can be found in the sample project.
+|`ItemsSource`| Items of this chart||Empty collection|
