@@ -186,9 +186,9 @@
 
 ## Danger
 
-### Danger Dark ![#B54F4E](https://placehold.it/15/B54F4E/000000?text=+)
+### Danger Dark ![#C9524D](https://placehold.it/15/C9524D/000000?text=+)
 
-> Hex : `#B54F4E`
+> Hex : `#C9524D`
 
 > Resource : `{StaticResource StatusColorPalette.DangerDark}`
 
@@ -198,9 +198,9 @@
 
 > Resource : `{StaticResource StatusColorPalette.Danger}`
 
-### Danger Light ![#FFAAAA](https://placehold.it/15/FFAAAA/000000?text=+)
+### Danger Light ![#E19D9A](https://placehold.it/15/E19D9A/000000?text=+)
 
-> Hex : `#FFAAAA`
+> Hex : `#E19D9A`
 
 > Resource : `{StaticResource StatusColorPalette.DangerLight}`
 
@@ -212,9 +212,9 @@
 
 ## Warning
 
-### Warning Dark ![#D8AD00](https://placehold.it/15/D8AD00/000000?text=+)
+### Warning Dark ![#D29F0F](https://placehold.it/15/D29F0F/000000?text=+)
 
-> Hex : `#D8AD00`
+> Hex : `#D29F0F`
 
 > Resource : `{StaticResource StatusColorPalette.WarningDark}`
 
@@ -224,9 +224,9 @@
 
 > Resource : `{StaticResource StatusColorPalette.Warning}`
 
-### Warning Light ![#FCE794](https://placehold.it/15/FCE794/000000?text=+)
+### Warning Light ![#EDD5A6](https://placehold.it/15/EDD5A6/000000?text=+)
 
-> Hex : `#FCE794`
+> Hex : `#EDD5A6`
 
 > Resource : `{StaticResource StatusColorPalette.WarningLight}`
 
@@ -287,3 +287,29 @@
 > Hex : `#C4DBEF`
 
 > Resource : `{StaticResource StatusColorPalette.InfoAir}`
+
+## Idle
+
+### Idle Dark ![#697577](https://placehold.it/15/697577/000000?text=+)
+
+> Hex : `#697577`
+
+> Resource : `{StaticResource StatusColorPalette.IdleDark}`
+
+### Idle ![#92A1A3](https://placehold.it/15/92A1A3/000000?text=+)
+
+> Hex : `#92A1A3`
+
+> Resource : `{StaticResource StatusColorPalette.Idle}`
+
+### Idle Light ![#B1BEBF](https://placehold.it/15/B1BEBF/000000?text=+)
+
+> Hex : `#B1BEBF`
+
+> Resource : `{StaticResource StatusColorPalette.IdleLight}`
+
+### Idle Air ![#D3DDDE](https://placehold.it/15/D3DDDE/000000?text=+)
+
+> Hex : `#D3DDDE`
+
+> Resource : `{StaticResource StatusColorPalette.IdleAir}`
