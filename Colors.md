@@ -98,7 +98,7 @@
 
 ### Tertiary Air ![#646464](https://placehold.it/15/646464/000000?text=+)
 
-> Hex : `#4A4A4A`
+> Hex : `#646464`
 
 > Resource : `{StaticResource ColorPalette.TertiaryLight}`
 
