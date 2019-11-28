@@ -100,7 +100,7 @@
 
 > Hex : `#646464`
 
-> Resource : `{StaticResource ColorPalette.TertiaryLight}`
+> Resource : `{StaticResource ColorPalette.TertiaryAir}`
 
 ## Quaternary
 
