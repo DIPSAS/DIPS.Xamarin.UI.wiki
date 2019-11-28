@@ -14,32 +14,32 @@
 
 2. Use them like so:
 ```xml
-<Frame BackgroundColor="{StaticResource Themes.Teal.Primary}" /> 
+<Frame BackgroundColor="{StaticResource Theme.Teal.Primary}" /> 
 ```
 
 > This library does not have anything built in to support changing between dark / light mode. 
 
 > Stick with `StaticResource` if you are not changing resources run-time as this [will result in a performance hit](https://docs.microsoft.com/en-us/dotnet/framework/wpf/advanced/optimizing-performance-application-resources#use-static-resources-when-possible).
 
-# Themes
+# Theme
 ## Teal
 ### Primary ![#047F89](https://placehold.it/15/047F89/000000?text=+)
 
 > Hex : `#047F89` 
 
-> Resource : `{StaticResource Themes.Teal.Primary}`
+> Resource : `{StaticResource Theme.Teal.Primary}`
 
 ### Primary Light ![#65868F](https://placehold.it/15/65868F/000000?text=+)
 
 > Hex : `#65868F` 
 
-> Resource : `{StaticResource Themes.Teal.PrimaryLight}`
+> Resource : `{StaticResource Theme.Teal.PrimaryLight}`
 
 ### Primary Air ![#98B2AE](https://placehold.it/15/98B2AE/000000?text=+)
 
 > Hex : `#98B2AE`
 
-> Resource : `{StaticResource Themes.Teal.PrimaryAir}`
+> Resource : `{StaticResource Theme.Teal.PrimaryAir}`
 
 
 ### Secondary ![#97C8CD](https://placehold.it/15/97C8CD/000000?text=+)
