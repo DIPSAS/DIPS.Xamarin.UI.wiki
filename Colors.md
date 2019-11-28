@@ -1,13 +1,50 @@
+# Getting started
+Include the following in your `App.xaml`:
+```
+...
+<ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml"/>
+...
+</ResourceDictonary>
+...
+```
 # Themes
 ## Teal
-| Primary | Primary Light | Primary Air |
-|---------|---------------|-------------|
-![#047F89](https://placehold.it/15/047F89/000000?text=+) |![#65868F](https://placehold.it/15/65868F/000000?text=+) | ![#98B2AE](https://placehold.it/15/98B2AE/000000?text=+)
-|`#047F89` | `#65868F` | `#98B2AE`
-| `{StaticResource Themes.Teal.Primary}` | `{StaticResource Themes.Teal.PrimaryLight}` | `{StaticResource Themes.Teal.PrimaryAir}` |
+### Primary ![#047F89](https://placehold.it/15/047F89/000000?text=+)
 
-| Secondary | Secondary Light | Secondary Air |
-|---------|---------------|------------------|
-![#97CBCD](https://placehold.it/15/97CBCD/000000?text=+) |![#ECF3F4](https://placehold.it/15/ECF3F4/000000?text=+) | ![#F0F5F7](https://placehold.it/15/F0F5F7/000000?text=+)
-| `#97CBCD` | `#ECF3F4` | `#F0F5F7`|
-`{StaticResource Themes.Teal.Secondary}` | `{StaticResource Themes.Teal.SecondaryLight}` | `{StaticResource Themes.Teal.SecondaryAir}` |
+> Hex : `#047F89` 
+
+> Resource : `{StaticResource Themes.Teal.Primary}`
+
+### Primary Light ![#65868F](https://placehold.it/15/65868F/000000?text=+)
+
+> Hex : `#65868F` 
+
+> Resource : `{StaticResource Themes.Teal.PrimaryLight}`
+
+### Primary Air ![#98B2AE](https://placehold.it/15/98B2AE/000000?text=+)
+
+> Hex : `#98B2AE`
+
+> Resource : `{StaticResource Themes.Teal.PrimaryAir}`
+
+
+### Secondary ![#97CBCD](https://placehold.it/15/97CBCD/000000?text=+)
+
+> Hex : `#97CBCD`
+
+> Resource : `{StaticResource Themes.Teal.SecondaryAir}`
+
+### Secondary Light ![#ECF3F4](https://placehold.it/15/ECF3F4/000000?text=+)
+
+> Hex : `#ECF3F4`
+
+> Resource : `{StaticResource Themes.Teal.SecondaryLight}`
+
+### Secondary Air ![#F0F5F7](https://placehold.it/15/F0F5F7/000000?text=+)
+
+> Hex : `#F0F5F7`
+
+> Resource : `{StaticResource Themes.Teal.SecondaryAir}`
+
