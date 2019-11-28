@@ -1,8 +1,8 @@
 # This page is work in progress
 
 # Getting started
-Include the following in your `App.xaml`:
-```
+1. Include the following in your `App.xaml`:
+```xml
 ...
 <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
@@ -11,6 +11,12 @@ Include the following in your `App.xaml`:
 </ResourceDictonary>
 ...
 ```
+
+2. Use them like so:
+```xml
+<Frame BackgroundColor="{StaticResource Themes.Teal.Primary}" /> 
+```
+
 # Themes
 ## Teal
 ### Primary ![#047F89](https://placehold.it/15/047F89/000000?text=+)
