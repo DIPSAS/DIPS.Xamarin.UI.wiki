@@ -41,7 +41,7 @@
 
 > Hex : `#97C8CD`
 
-> Resource : `{x:Static dxui:Theme.TealSecondaryAir}`
+> Resource : `{x:Static dxui:Theme.TealSecondary}`
 
 ### Secondary Light ![#ECF3F4](https://placehold.it/15/ECF3F4/000000?text=+)
 
