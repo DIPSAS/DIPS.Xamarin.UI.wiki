@@ -1,7 +1,7 @@
 # THIS PAGE IS WORK IN PROGRESS!! No API is available yet.
 
 # Getting started
-Include the following in your `App.xaml`:
+1. Include the following in your `App.xaml`:
 ```
 ...
 <ResourceDictionary>
@@ -10,6 +10,11 @@ Include the following in your `App.xaml`:
 ...
 </ResourceDictonary>
 ...
+```
+2. Use the our colors as resources:
+
+```
+<Frame BackgroundColor="{StaticResource Themes.Teal.Primary}" />
 ```
 # Themes
 ## Teal
