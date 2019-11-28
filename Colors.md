@@ -1,5 +1,3 @@
-# This page is work in progress
-
 # Getting started
 1. Include the following in your `App.xaml`:
 ```xml
