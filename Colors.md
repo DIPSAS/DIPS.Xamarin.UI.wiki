@@ -19,6 +19,10 @@
 <Frame BackgroundColor="{StaticResource Themes.Teal.Primary}" /> 
 ```
 
+> This library does not have anything built in to support changing between dark / light mode. 
+
+> Stick with `StaticResource` if you are not changing resources run-time as this [will result in a performance hit](https://docs.microsoft.com/en-us/dotnet/framework/wpf/advanced/optimizing-performance-application-resources#use-static-resources-when-possible).
+
 # Themes
 ## Teal
 ### Primary ![#047F89](https://placehold.it/15/047F89/000000?text=+)
