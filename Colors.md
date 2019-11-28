@@ -5,8 +5,10 @@
 ```xml
 ...
 <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <ResourceDictionary Source="Resources/Styles/Colors.xaml"/>
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Resources/Styles/Colors.xaml"/>
+        <!-- Other dictionaries that you refer -->
+    </ResourceDictionary.MergedDictionaries>
 ...
 </ResourceDictonary>
 ...
