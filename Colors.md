@@ -46,19 +46,19 @@
 
 > Hex : `#97C8CD`
 
-> Resource : `{StaticResource Themes.Teal.SecondaryAir}`
+> Resource : `{StaticResource Theme.Teal.SecondaryAir}`
 
 ### Secondary Light ![#ECF3F4](https://placehold.it/15/ECF3F4/000000?text=+)
 
 > Hex : `#ECF3F4`
 
-> Resource : `{StaticResource Themes.Teal.SecondaryLight}`
+> Resource : `{StaticResource Theme.Teal.SecondaryLight}`
 
 ### Secondary Air ![#F0F5F7](https://placehold.it/15/F0F5F7/000000?text=+)
 
 > Hex : `#F0F5F7`
 
-> Resource : `{StaticResource Themes.Teal.SecondaryAir}`
+> Resource : `{StaticResource Theme.Teal.SecondaryAir}`
 
 # Color Palette
 
