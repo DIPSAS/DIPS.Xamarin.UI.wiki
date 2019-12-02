@@ -69,7 +69,7 @@ Namespace: `DIPS.Xamarin.UI.Controls`
 
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
 
-This is an expanded version of the original `DatePicker` from ``Xamarin.Forms``.
+This is an expanded version of the original `DatePicker` from ``Xamarin.Forms`` and removes its native border.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
@@ -78,19 +78,6 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <dxui:DatePicker Date="{Binding MyDate}" />
 ```
-
-### Look and feel
-
-In this examples we are programatically turning on and off the borders to show the difference.
-
-[[images/Controls/DatePicker/datepicker_hasborder_ios.gif]]
-[[images/Controls/DatePicker/datepicker_hasborder_android.gif]]
-
-### Properties
-
-| Property | Explanation | Remarks | default value |
-|---------------|---------------|---------------|---------------|
-| `HasBorder` | Gets or sets a value that determines whether the datepicker should have it's native borders. | | false |
 
 ## RadioButtonGroup
 
