@@ -10,7 +10,7 @@
     1. [DatePicker](#datepicker)
     2. [RadioButtonGroup](#radiobuttongroup)
     3. [Popup](#popup)
-    4. [Trend](#TrendGraph)
+    4. [TrendGraph](#TrendGraph)
 
 # Converters
 
