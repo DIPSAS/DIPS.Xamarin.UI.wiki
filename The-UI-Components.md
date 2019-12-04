@@ -2,19 +2,39 @@
 
 > Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
 
+
 # Table of contents
-1. [Converters](#converters)
-    1. [IsEmptyConverter](#isemptyconverter)
-    2. [BoolToObjectConverter](#booltoobjectconverter)
-2. [Controls](#controls)
-    1. [DatePicker](#datepicker)
-    2. [RadioButtonGroup](#radiobuttongroup)
-    3. [Popup](#popup)
-    4. [TrendGraph](#TrendGraph)
+- [Table of contents](#table-of-contents)
+- [Converters](#converters)
+  - [InvertedBoolConverter](#invertedboolconverter)
+    - [Example usage](#example-usage)
+  - [IsEmptyConverter](#isemptyconverter)
+    - [Example usage](#example-usage-1)
+  - [BoolToObjectConverter](#booltoobjectconverter)
+    - [Example usage](#example-usage-2)
+- [Controls](#controls)
+  - [DatePicker](#datepicker)
+    - [Example usage](#example-usage-3)
+  - [RadioButtonGroup](#radiobuttongroup)
+    - [Example usage](#example-usage-4)
+    - [Look and feel](#look-and-feel)
+    - [Properties](#properties)
+  - [Popup](#popup)
+    - [Example usage](#example-usage-5)
+    - [Look and feel](#look-and-feel-1)
+      - [Popup Direction Above](#popup-direction-above)
+      - [Popup Direction Below](#popup-direction-below)
+      - [Popup with button that close on click](#popup-with-button-that-close-on-click)
+    - [Popupbehaviour Properties](#popupbehaviour-properties)
+      - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
+  - [TrendGraph](#trendgraph)
+    - [Example usage](#example-usage-6)
+    - [Look and feel](#look-and-feel-2)
+    - [Properties](#properties-1)
 
 # Converters
 
-Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
+Namespace: `DIPS.Xamarin.UI.Converters`
 
 ## InvertedBoolConverter
 
