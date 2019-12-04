@@ -25,7 +25,7 @@
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
       - [Popup with button that close on click](#popup-with-button-that-close-on-click)
-    - [Popupbehaviour Properties](#popupbehaviour-properties)
+    - [PopupBehaviour Properties](#popupbehaviour-properties)
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
     - [Example usage](#example-usage-6)
@@ -187,7 +187,7 @@ If you want the user to be able to click something inside of the popup to close 
 
 [[images/Controls/Popup/popup_closeOnClick.gif]]
 
-### Popupbehaviour Properties
+### PopupBehaviour Properties
 
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
