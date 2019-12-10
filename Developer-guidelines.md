@@ -27,3 +27,4 @@ When adding new UI components you should:
 
 When it's merged:
 - Add a wiki post to the [UI components](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components) section.
+- If you are not a part of our internal team: Clone the wiki : https://github.com/DIPSAS/DIPS.Xamarin.UI.wiki.git
