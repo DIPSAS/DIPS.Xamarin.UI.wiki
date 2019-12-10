@@ -16,3 +16,13 @@ This will trigger a Azure pipeline build that will create a `.nupkg` and publish
 ## Public contributions
 
 A fork has to be used when contributing to this repository.
+
+### Adding new UI components
+
+When adding new UI components you should:
+- Add the code for the new UI component to a suiting namespace.
+- When creating it, add an sample in the [samples](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples) app.
+    - Follow the same namespace that you added the code to.
+
+When it's merged:
+- Add a wiki post to the [UI components](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components) section.
