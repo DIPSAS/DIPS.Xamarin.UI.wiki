@@ -21,6 +21,7 @@ A fork has to be used when contributing to this repository.
 
 When adding new UI components you should:
 - Add the code for the new UI component to a suiting namespace.
+- Comment all public properties. (Build will break if you don't)
 - When creating it, add an sample in the [samples](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples) app.
     - Follow the same namespace that you added the code to.
 
