@@ -62,7 +62,7 @@ public string MyProperty
         ...
         this.Set(ref m_myBackingStore, value, PropertyChanged);
         //or
-        PropertyChanged.RaiseAfter(ref m_myBackingStore, value);
+        PropertyChanged.RaiseWhenSet(ref m_myBackingStore, value);
         ...
     }
 }
