@@ -154,7 +154,7 @@ Samples can be found [here](link)
 | Format | English | Norwegian | Remarks |
 |--------|---------|-----------|---------|
 Default / Short | 12 Dec 1990 12:00 PM | 12. des 1990 12:00 | |
-Text | Today 12:00 PM | I dag 12:00 | Will return different date texts based on the date based on todays date |
+Text | Today 12:00 PM | I dag, 12:00 | Will return different date texts based on the date based on todays date |
 
 ### Example usage
 
