@@ -12,15 +12,24 @@
     - [Example usage](#example-usage-1)
   - [BoolToObjectConverter](#booltoobjectconverter)
     - [Example usage](#example-usage-2)
+  - [DateConverter](#dateconverter)
+    - [Formats](#formats)
+    - [Example usage](#example-usage-3)
+  - [TimeConverter](#timeconverter)
+    - [Formats](#formats-1)
+    - [Example Usage](#example-usage)
+  - [DateAndTimeConverter](#dateandtimeconverter)
+    - [Formats](#formats-2)
+    - [Example usage](#example-usage-4)
 - [Controls](#controls)
   - [DatePicker](#datepicker)
-    - [Example usage](#example-usage-3)
+    - [Example usage](#example-usage-5)
   - [RadioButtonGroup](#radiobuttongroup)
-    - [Example usage](#example-usage-4)
+    - [Example usage](#example-usage-6)
     - [Look and feel](#look-and-feel)
     - [Properties](#properties)
   - [Popup](#popup)
-    - [Example usage](#example-usage-5)
+    - [Example usage](#example-usage-7)
     - [Look and feel](#look-and-feel-1)
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
@@ -28,7 +37,7 @@
     - [PopupBehaviour Properties](#popupbehaviour-properties)
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
-    - [Example usage](#example-usage-6)
+    - [Example usage](#example-usage-8)
     - [Look and feel](#look-and-feel-2)
     - [Properties](#properties-1)
 
@@ -81,6 +90,62 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
        Text="My opacity changes" />
 ```
 
+## DateConverter
+
+Converts an `DateTime` object to an format that will only include the date on with an Format
+
+Samples can be found [here](link)
+
+### Formats
+
+| Format | English | Norwegian | Remarks |
+|--------|---------|-----------|---------|
+Default / Short | 12 Dec 2019 | 12. des 2019 |
+Text | Today | I dag | Will return different texts based on the date based on todays date
+
+```xml
+<Label Text="{Binding Date, Converter={dxui:DateConverter Format=Default}}"
+```
+
+### Example usage
+
+## TimeConverter
+
+Converts an DateTime or TimeSpan object with a format and convert it to a readable time string
+
+Samples can be found [here](link)
+
+### Formats
+
+| Format | English | Norwegian | Remarks |
+|--------|---------|-----------|---------|
+Default | 12:00 PM | 12:00 | |
+
+### Example Usage
+
+```xml
+<Label Text="{Binding Time, Converter={dxui:TimeConverter Format=Default}}" />
+```
+
+## DateAndTimeConverter
+
+Converters a DateTime object with an format and convert it to a readable string
+
+Samples can be found [here](link)
+
+### Formats
+
+| Format | English | Norwegian | Remarks |
+|--------|---------|-----------|---------|
+Default / Short | 12 Dec 1990 12:00 PM | 12. des 1990 12:00 | |
+Text | Today 12:00 PM | I dag 12:00 | Will return different date texts based on the date based on todays date |
+
+### Example usage
+
+```xml
+<Label Text="{Binding Date, Converter={dxui:DateAndTimeConverter Format=Default}}" />
+```
+
 # Controls
 
 Namespace: `DIPS.Xamarin.UI.Controls`
@@ -131,7 +196,6 @@ Same look and feel for both Android and iOS.
 | ``SelectedColor`` | The color for each radio button when it is selected.| | `Color.Black` |
 | `DeSelectedColor`| The color for each radio button when it is not selected. | | `Color.Black` |
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
-
 
 ## Popup
 
