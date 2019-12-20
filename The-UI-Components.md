@@ -92,7 +92,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ## DateConverter
 
-Converts an `DateTime` object to an format that will only include the date on with an Format
+Converts an `DateTime` object with a format and convert it to a readable time string
 
 Samples can be found [here](link)
 
