@@ -15,17 +15,19 @@
 - [Controls](#controls)
   - [DatePicker](#datepicker)
     - [Example usage](#example-usage-3)
+    - [Look and feel](#look-and-feel)
     - [Properties](#properties)
   - [TimePicker](#timepicker)
     - [Example usage](#example-usage-4)
+    - [Look and feel](#look-and-feel-1)
     - [Properties](#properties-1)
   - [RadioButtonGroup](#radiobuttongroup)
     - [Example usage](#example-usage-5)
-    - [Look and feel](#look-and-feel)
+    - [Look and feel](#look-and-feel-2)
     - [Properties](#properties-2)
   - [Popup](#popup)
     - [Example usage](#example-usage-6)
-    - [Look and feel](#look-and-feel-1)
+    - [Look and feel](#look-and-feel-3)
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
       - [Popup with button that close on click](#popup-with-button-that-close-on-click)
@@ -33,7 +35,7 @@
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
     - [Example usage](#example-usage-7)
-    - [Look and feel](#look-and-feel-2)
+    - [Look and feel](#look-and-feel-4)
     - [Properties](#properties-3)
 
 # Converters
@@ -102,6 +104,9 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <dxui:DatePicker Date="{Binding MyDate}" Format=Default />
 ```
+### Look and feel
+
+![datepicker](https://user-images.githubusercontent.com/2527084/71250670-84133b80-2320-11ea-9b9f-964adb187e24.gif)
 
 ### Properties
 | Property | Explanation | Remarks | default value |
@@ -124,6 +129,10 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <dxui:TimePicker TimePicker="{Binding MyDate}" Format=Default />
 ```
+
+### Look and feel
+
+![timepicker](https://user-images.githubusercontent.com/2527084/71250689-90979400-2320-11ea-8dc5-2013ae40100f.gif)
 
 ### Properties
 | Property | Explanation | Remarks | default value |
