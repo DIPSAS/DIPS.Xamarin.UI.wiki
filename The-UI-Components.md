@@ -192,10 +192,10 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ### Properties
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
-Date | The time timespan that the user has chosen from the time picker | | ``DateTime.Now`` hour and minutes|
-Format | The format to use when displaying the time label | Non-bindable | Default |
-LabelColor | The color of the label that the user clicks to chose a time | | Color.Black |
-LabelSize | The size of the label that the user clicks to chose a time | | `NamedSize.Body` |
+Date | The selected date that the user select from the date picker | | ``DateTime.Today``|
+Format | The format to use when displaying the date label | Non-bindable | Short |
+LabelColor | The color of the label that the user clicks to chose a date | | Color.Black |
+LabelSize | The size of the label that the user clicks to chose a date | | `NamedSize.Body` |
 
 ## TimePicker
 
@@ -218,10 +218,10 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ### Properties
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
-Time | The date that the user picks from the date picker | | ``DateTime.Today``|
-Format | The format to use when displaying the date label | Non-bindable | Short |
-LabelColor | The color of the label that the user can click to open the date picker | | Color.Black |
-LabelSize | The label size of the label that the user can click to open the date picker | | `NamedSize.Body` |
+Time | The selected time timespan that the user has selected from the time picker | |``DateTime.Now`` hour and minutes |
+Format | The format to use when displaying the time label | Non-bindable | Default |
+LabelColor | The color of the label that the user can click to open the time picker | | Color.Black |
+LabelSize | The label size of the label that the user can click to open the time picker | | `NamedSize.Body` |
 
 ## RadioButtonGroup
 
