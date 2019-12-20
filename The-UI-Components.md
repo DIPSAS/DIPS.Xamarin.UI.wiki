@@ -15,12 +15,16 @@
 - [Controls](#controls)
   - [DatePicker](#datepicker)
     - [Example usage](#example-usage-3)
-  - [RadioButtonGroup](#radiobuttongroup)
-    - [Example usage](#example-usage-4)
-    - [Look and feel](#look-and-feel)
     - [Properties](#properties)
-  - [Popup](#popup)
+  - [TimePicker](#timepicker)
+    - [Example usage](#example-usage-4)
+    - [Properties](#properties-1)
+  - [RadioButtonGroup](#radiobuttongroup)
     - [Example usage](#example-usage-5)
+    - [Look and feel](#look-and-feel)
+    - [Properties](#properties-2)
+  - [Popup](#popup)
+    - [Example usage](#example-usage-6)
     - [Look and feel](#look-and-feel-1)
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
@@ -28,9 +32,9 @@
     - [PopupBehaviour Properties](#popupbehaviour-properties)
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
-    - [Example usage](#example-usage-6)
+    - [Example usage](#example-usage-7)
     - [Look and feel](#look-and-feel-2)
-    - [Properties](#properties-1)
+    - [Properties](#properties-3)
 
 # Converters
 
@@ -89,16 +93,45 @@ Namespace: `DIPS.Xamarin.UI.Controls`
 
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
 
-This is an expanded version of the original `DatePicker` from ``Xamarin.Forms`` and removes its native border.
+This is an wrapped version of the original `DatePicker` from ``Xamarin.Forms``. It removes its borders and add the possibility to set a `Format` to adjust how the label that the user clicks to open the `DatePicker` will look.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
 ### Example usage
 
 ```xml
-<dxui:DatePicker Date="{Binding MyDate}" />
+<dxui:DatePicker Date="{Binding MyDate}" Format=Default />
 ```
 
+### Properties
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+Date | The time timespan that the user has chosen from the time picker | | ``DateTime.Now`` hour and minutes|
+Format | The format to use when displaying the time label | Non-bindable | Default |
+LabelColor | The color of the label that the user clicks to chose a time | | Color.Black |
+LabelSize | The size of the label that the user clicks to chose a time | | `NamedSize.Body` |
+
+## TimePicker
+
+Namespace: `DIPS.Xamarin.UI.Controls.TimePicker`
+
+This is an wrapped version of the original `TimePicker` from ``Xamarin.Forms``. It removes its borders and add the possibility to set a `Format` to adjust how the label that the user clicks to open the `TimePicker` will look.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/TimePicker/TimePickerPage.xaml).
+
+### Example usage
+
+```xml
+<dxui:TimePicker TimePicker="{Binding MyDate}" Format=Default />
+```
+
+### Properties
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+Time | The date that the user picks from the date picker | | ``DateTime.Today``|
+Format | The format to use when displaying the date label | Non-bindable | Short |
+LabelColor | The color of the label that the user can click to open the date picker | | Color.Black |
+LabelSize | The label size of the label that the user can click to open the date picker | | `NamedSize.Body` |
 ## RadioButtonGroup
 
 Namespace: ``DIPS.Xamarin.UI.Controls.RadioButtonGroup``
