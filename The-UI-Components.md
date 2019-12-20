@@ -103,11 +103,11 @@ Samples can be found [here](link)
 Default / Short | 12 Dec 2019 | 12. des 2019 |
 Text | Today | I dag | Will return different texts based on the date based on todays date
 
+### Example usage
+
 ```xml
 <Label Text="{Binding Date, Converter={dxui:DateConverter Format=Default}}"
 ```
-
-### Example usage
 
 ## TimeConverter
 
