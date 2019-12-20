@@ -26,22 +26,28 @@
 - [Controls](#controls)
   - [DatePicker](#datepicker)
     - [Example usage](#example-usage-6)
-  - [RadioButtonGroup](#radiobuttongroup)
-    - [Example usage](#example-usage-7)
     - [Look and feel](#look-and-feel)
     - [Properties](#properties)
-  - [Popup](#popup)
-    - [Example usage](#example-usage-8)
+  - [TimePicker](#timepicker)
+    - [Example usage](#example-usage-7)
     - [Look and feel](#look-and-feel-1)
+    - [Properties](#properties-1)
+  - [RadioButtonGroup](#radiobuttongroup)
+    - [Example usage](#example-usage-8)
+    - [Look and feel](#look-and-feel-2)
+    - [Properties](#properties-2)
+  - [Popup](#popup)
+    - [Example usage](#example-usage-9)
+    - [Look and feel](#look-and-feel-3)
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
       - [Popup with button that close on click](#popup-with-button-that-close-on-click)
     - [PopupBehaviour Properties](#popupbehaviour-properties)
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
-    - [Example usage](#example-usage-9)
-    - [Look and feel](#look-and-feel-2)
-    - [Properties](#properties-1)
+    - [Example usage](#example-usage-10)
+    - [Look and feel](#look-and-feel-4)
+    - [Properties](#properties-3)
 
 # Converters
 
@@ -170,15 +176,52 @@ Namespace: `DIPS.Xamarin.UI.Controls`
 
 Namespace: `DIPS.Xamarin.UI.Controls.DatePicker`
 
-This is an expanded version of the original `DatePicker` from ``Xamarin.Forms`` and removes its native border.
+This is an wrapped version of the original `DatePicker` from ``Xamarin.Forms``. It removes its borders and add the possibility to set a `Format` to adjust how the label that the user clicks to open the `DatePicker` will look.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
 ### Example usage
 
 ```xml
-<dxui:DatePicker Date="{Binding MyDate}" />
+<dxui:DatePicker Date="{Binding MyDate}" Format=Default />
 ```
+### Look and feel
+
+![datepicker](https://user-images.githubusercontent.com/2527084/71250670-84133b80-2320-11ea-9b9f-964adb187e24.gif)
+
+### Properties
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+Date | The time timespan that the user has chosen from the time picker | | ``DateTime.Now`` hour and minutes|
+Format | The format to use when displaying the time label | Non-bindable | Default |
+LabelColor | The color of the label that the user clicks to chose a time | | Color.Black |
+LabelSize | The size of the label that the user clicks to chose a time | | `NamedSize.Body` |
+
+## TimePicker
+
+Namespace: `DIPS.Xamarin.UI.Controls.TimePicker`
+
+This is an wrapped version of the original `TimePicker` from ``Xamarin.Forms``. It removes its borders and add the possibility to set a `Format` to adjust how the label that the user clicks to open the `TimePicker` will look.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/TimePicker/TimePickerPage.xaml).
+
+### Example usage
+
+```xml
+<dxui:TimePicker TimePicker="{Binding MyDate}" Format=Default />
+```
+
+### Look and feel
+
+![timepicker](https://user-images.githubusercontent.com/2527084/71250689-90979400-2320-11ea-8dc5-2013ae40100f.gif)
+
+### Properties
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+Time | The date that the user picks from the date picker | | ``DateTime.Today``|
+Format | The format to use when displaying the date label | Non-bindable | Short |
+LabelColor | The color of the label that the user can click to open the date picker | | Color.Black |
+LabelSize | The label size of the label that the user can click to open the date picker | | `NamedSize.Body` |
 
 ## RadioButtonGroup
 
@@ -200,7 +243,7 @@ In this example we have a list of `ItemViewModel` in our `BindingContext`. Each 
 
 Same look and feel for both Android and iOS.
 
-[[images/Controls/RadioButtonGroup/radiobuttongroup_android.gif]]
+![radiobuttongroup_android](https://user-images.githubusercontent.com/2527084/71250902-229f9c80-2321-11ea-9472-aef181f2c0ae.gif)
 
 ### Properties
 | Property | Explanation | Remarks | default value |
@@ -257,15 +300,15 @@ If you want the user to be able to click something inside of the popup to close 
 
 #### Popup Direction Above
 
-[[images/Controls/Popup/popup_above.gif]]
+![popup_above](https://user-images.githubusercontent.com/2527084/71251027-7316fa00-2321-11ea-9f8e-28ee58b89e19.gif)
 
 #### Popup Direction Below
 
-[[images/Controls/Popup/popup_below.gif]]
+![popup_below](https://user-images.githubusercontent.com/2527084/71251051-81fdac80-2321-11ea-8073-6e296bf8a58b.gif)
 
 #### Popup with button that close on click
 
-[[images/Controls/Popup/popup_closeOnClick.gif]]
+![popup_closeOnClick](https://user-images.githubusercontent.com/2527084/71251057-86c26080-2321-11ea-80bc-c8921ccf1bef.gif)
 
 ### PopupBehaviour Properties
 
@@ -322,7 +365,7 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 ```
 
 ### Look and feel
-[[images/Controls/TrendGraph/TrendGraphs.png]]
+![TrendGraphs](https://user-images.githubusercontent.com/2527084/71250960-4bc02d00-2321-11ea-8ac1-b81ced91e03a.png)
 
 ### Properties
 
