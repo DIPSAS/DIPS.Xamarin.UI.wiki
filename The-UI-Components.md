@@ -10,26 +10,28 @@
     - [Example usage](#example-usage)
   - [IsEmptyConverter](#isemptyconverter)
     - [Example usage](#example-usage-1)
-  - [BoolToObjectConverter](#booltoobjectconverter)
+  - [IsEmptyToObjectConverter](#isemptytoobjectconverter)
     - [Example usage](#example-usage-2)
+  - [BoolToObjectConverter](#booltoobjectconverter)
+    - [Example usage](#example-usage-3)
   - [DateConverter](#dateconverter)
     - [Formats](#formats)
-    - [Example usage](#example-usage-3)
+    - [Example usage](#example-usage-4)
   - [TimeConverter](#timeconverter)
     - [Formats](#formats-1)
     - [Example Usage](#example-usage)
   - [DateAndTimeConverter](#dateandtimeconverter)
     - [Formats](#formats-2)
-    - [Example usage](#example-usage-4)
+    - [Example usage](#example-usage-5)
 - [Controls](#controls)
   - [DatePicker](#datepicker)
-    - [Example usage](#example-usage-5)
-  - [RadioButtonGroup](#radiobuttongroup)
     - [Example usage](#example-usage-6)
+  - [RadioButtonGroup](#radiobuttongroup)
+    - [Example usage](#example-usage-7)
     - [Look and feel](#look-and-feel)
     - [Properties](#properties)
   - [Popup](#popup)
-    - [Example usage](#example-usage-7)
+    - [Example usage](#example-usage-8)
     - [Look and feel](#look-and-feel-1)
       - [Popup Direction Above](#popup-direction-above)
       - [Popup Direction Below](#popup-direction-below)
@@ -37,7 +39,7 @@
     - [PopupBehaviour Properties](#popupbehaviour-properties)
       - [Closing an popup when the user clicks something inside a popup](#closing-an-popup-when-the-user-clicks-something-inside-a-popup)
   - [TrendGraph](#trendgraph)
-    - [Example usage](#example-usage-8)
+    - [Example usage](#example-usage-9)
     - [Look and feel](#look-and-feel-2)
     - [Properties](#properties-1)
 
@@ -73,6 +75,20 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <Label Text="Is visible if list is empty"
         IsVisible="{Binding EmptyListOfStrings, Converter={dxui:IsEmptyConverter}}" />
+```
+
+## IsEmptyToObjectConverter
+
+Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
+
+Converter that takes different input input types and returns a true/false object to indicate if it is empty or not. It also has the ability to be inverted.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/IsEmptyToObjectConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Label Opacity="{Binding MyText, Converter=IsEmptyToObjectConverter TrueObject=0, FalseObject=1}" />
 ```
 
 ## BoolToObjectConverter
