@@ -12,9 +12,9 @@
 <Frame BackgroundColor="{x:Static dxui:Theme.TealPrimary}" /> 
 ```
 
-> `DIPS.Xamarin.UI` library does not have anything built in to support changing between dark / light mode. 
+> :point_right: `DIPS.Xamarin.UI` library does not have anything built in to support changing between dark / light mode. 
 
-> We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With `Static` properties we minimize the chances of potential errors when you develop your apps.
+> :point_right:  We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With `Static` properties we minimize the chances of potential errors when you develop your apps.
 
 # Theme
 ## Teal
