@@ -1,6 +1,6 @@
-> Please see the [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page before using the UI components.
+> :point_right: Please see the [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page before using the UI components.
 
-> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
+> :point_right: Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples).
 
 
 # Table of contents
