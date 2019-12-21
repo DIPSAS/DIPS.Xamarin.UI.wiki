@@ -219,7 +219,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 Time | The selected time timespan that the user has selected from the time picker | |``DateTime.Now`` hour and minutes |
-Format | The format to use when displaying the time label | Non-bindable | Default |
+Format | The format to use when displaying the time label. [Supported formats.](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components#format-1) | Non-bindable | Default |
 LabelColor | The color of the label that the user can click to open the time picker | | Color.Black |
 LabelSize | The label size of the label that the user can click to open the time picker | | `NamedSize.Body` |
 
