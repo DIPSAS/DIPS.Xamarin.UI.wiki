@@ -193,7 +193,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 Date | The selected date that the user select from the date picker | | ``DateTime.Today``|
-Format | The format to use when displaying the date label | Non-bindable | Short |
+Format | The format to use when displaying the date label. [Supported format.](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components#format) | Non-bindable | Short |
 LabelColor | The color of the label that the user clicks to chose a date | | Color.Black |
 LabelSize | The size of the label that the user clicks to chose a date | | `NamedSize.Body` |
 
