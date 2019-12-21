@@ -292,9 +292,9 @@ If you want the user to be able to click something inside of the popup to close 
     </popup:PopupLayout>
 ```
 
-> Note: You can add more view elements with popup behaviours inside the same `PopupLayout`.
+> :point_right:  You can add more view elements with popup behaviours inside the same `PopupLayout`.
 
-> Note: For the best user experience, you should place the `PopupLayout` at the root of a page.
+> :point_right:  For the best user experience, you should place the `PopupLayout` at the root of a page.
 
 ### Look and feel
 
