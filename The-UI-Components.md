@@ -116,7 +116,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 Converts an `DateTime` object with a format and convert it to a readable time string
 
-Samples can be found [here](link)
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/DateConverterPage.xaml)
 
 ### Formats
 
@@ -135,7 +135,7 @@ Text | Today | I dag | Will return different texts based on the date based on to
 
 Converts an DateTime or TimeSpan object with a format and convert it to a readable time string
 
-Samples can be found [here](link)
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/TimeConverterPage.xaml)
 
 ### Formats
 
