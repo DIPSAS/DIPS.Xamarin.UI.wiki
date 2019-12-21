@@ -31,7 +31,7 @@ Notifying property changed is a common scenario when working with Xamarin.Forms 
 
 A view model normally implement `INotifyPropertyChanged`. With our API you only need to implement the `PropertyChangedEventHandler`.
 
-> The `PropertyChangedEventHandler` is called `PropertyChanged` in our examples.
+> :point_right: The `PropertyChangedEventHandler` is called `PropertyChanged` in our examples.
 
 ## Raise property changed for a property
 
@@ -83,7 +83,7 @@ public string MyProperty
 }
 ```
 
-> `Set()` and `RaiseAfter()` returns a boolean value indicating if the value was set or not.
+> :point_right: `Set()` and `RaiseAfter()` returns a boolean value indicating if the value was set or not.
 
 ## Raise multiple property changes
 
