@@ -315,7 +315,8 @@ If you want the user to be able to click something inside of the popup to close 
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
 | `BindingContextFactory` | This is a `Func<object>` that can be set to create a new `BindingContext` for the popup content when it opens. | Default is null, and this means that the `BindingContext` of the popup content is the same as the `BindingContext` of the target element. | null |
-| `Direction` | Determines the direction from the target element where the popup will show. | `Auto` wil chose `Above` or `Below` depending on the position of the target element | `Auto` |
+| `Direction` | Determines the direction from the target element where the popup will show. | `Auto` will chose `Above` or `Below` depending on the position of the target element | `Auto` |
+| `IsOpen` | Used to bind to the fact that a popup is open. This is bound to the outer `ViewModel` and not the one provided by `BindingContextFactory`. Do _not_ use the same property for multiple popups. | Popups works fine without this binding. | false |
 
 #### Closing an popup when the user clicks something inside a popup
 
