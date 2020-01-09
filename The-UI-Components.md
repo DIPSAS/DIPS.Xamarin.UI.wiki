@@ -195,7 +195,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 Date | The selected date that the user select from the date picker | | ``DateTime.Today``|
 Format | The format to use when displaying the date label. [Supported formats.](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components#formats) | Non-bindable | Short |
 LabelColor | The color of the label that the user clicks to chose a date | | Color.Black |
-LabelSize | The size of the label that the user clicks to chose a date | | `NamedSize.Body` |
+LabelSize | The size of the label that the user clicks to chose a date | Can be set by using the normal `NamedSize` strings | `NamedSize.Body` |
 
 ## TimePicker
 
@@ -221,7 +221,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 Time | The selected time timespan that the user has selected from the time picker | |``DateTime.Now`` hour and minutes |
 Format | The format to use when displaying the time label. [Supported formats.](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components#formats-1) | Non-bindable | Default |
 LabelColor | The color of the label that the user can click to open the time picker | | Color.Black |
-LabelSize | The label size of the label that the user can click to open the time picker | | `NamedSize.Body` |
+LabelSize | The label size of the label that the user can click to open the time picker | Can be set by using the normal `NamedSize` strings | `NamedSize.Body` |
 
 ## RadioButtonGroup
 
