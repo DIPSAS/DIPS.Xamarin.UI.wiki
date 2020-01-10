@@ -21,7 +21,7 @@ If you want the user to be able to click something inside of the popup to close 
                 <Button.Behaviors>
                     <dxui:PopupBehavior BindingContextFactory="{Binding GetViewModel}"
                                          Direction="Above">
-                        <Frame Style="{StaticResource popupContentStyle}">
+                        <Frame>
                             <StackLayout>
                                 <Label Text="{Binding MyString}"/>
                                 <Button Text="Close" dxui:Popup.CloseOnClick="True"/>
