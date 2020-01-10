@@ -1,10 +1,13 @@
+## Pages
+- [Home](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Home)
+- [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
+- [Getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
+- [Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
+- [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API)
+
 ### UI Components
-- [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Components/Converters.md)
-- [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Components/DateAndTimePicker.md)
-- [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Components/Popup.md)
-- [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Components/RadioButton.md)
-- [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Components/TrendGraph.md)
-
-
-[getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
-[Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
+- [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
+- [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DateAndTimePicker)
+- [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
+- [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
+- [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
