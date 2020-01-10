@@ -20,7 +20,7 @@ If you want the user to be able to click something inside of the popup to close 
             <Button Text="Opens popup on click">
                 <Button.Behaviors>
                     <dxui:PopupBehavior BindingContextFactory="{Binding GetViewModel}"
-                                         Direction="Above">
+                                        Direction="Above">
                         <Frame>
                             <StackLayout>
                                 <Label Text="{Binding MyString}"/>
