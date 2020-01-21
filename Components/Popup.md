@@ -2,16 +2,16 @@
 
 namespace `DIPS.Xamarin.UI.Samples.Controls.Popup`
 
-Possibility to add a `PopupLayout` that can have multiple view elements that has an attached popup behaviour. This behaviour will show an content above or below the view element when the user taps the view element.
-The outer `Popuplayout` will be grayed out and non-clickable when a popup is shown on the screen.
+Possibility to add a `ModalityLayout` that can have multiple view elements that has an attached popup behavior. This behavior will show an content above or below the view element when the user taps the view element.
+The outer `ModalityLayout` will be grayed out and non-clickable when a popup is shown on the screen.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Popup/PopupPage.xaml)
 
 ### Example usage
 
-We have introduced an `PopupLayout` that the content that has the target element (`Button`) should be wrapped in. The `PopupLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
+We have introduced an `ModalityLayout` that the content that has the target element (`Button`) should be wrapped in. The `ModalityLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
 
-If you want the user to be able to click something inside of the popup to close it, add an `dxui:Popup.CloseOnClick="True"` to an view element of your choise.
+If you want the user to be able to click something inside of the popup to close it, add an `dxui:Modality.CloseOnClick="True"` to an view element of your choise.
 
 ```xml
     <dxui:PopupLayout>
@@ -24,7 +24,7 @@ If you want the user to be able to click something inside of the popup to close 
                         <Frame>
                             <StackLayout>
                                 <Label Text="{Binding MyString}"/>
-                                <Button Text="Close" dxui:Popup.CloseOnClick="True"/>
+                                <Button Text="Close" dxui:Modality.CloseOnClick="True"/>
                             </StackLayout>
                         </Frame>
                     </dxui:PopupBehavior>
@@ -34,9 +34,9 @@ If you want the user to be able to click something inside of the popup to close 
     </popup:PopupLayout>
 ```
 
-> :point_right:  You can add more view elements with popup behaviours inside the same `PopupLayout`.
+> :point_right:  You can add more view elements with popup behaviours inside the same `ModalityLayout`.
 
-> :point_right:  For the best user experience, you should place the `PopupLayout` at the root of a page.
+> :point_right:  For the best user experience, you should place the `ModalityLayout` at the root of a page.
 
 ### Look and feel
 
@@ -68,4 +68,4 @@ We have added an attachable property that can be placed on any view element insi
 
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
-| `Popup.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
+| `Modality.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
