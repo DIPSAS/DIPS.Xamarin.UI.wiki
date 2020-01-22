@@ -8,6 +8,8 @@
 ### UI Components
 - [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
 - [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DateAndTimePicker)
-- [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
+- Modality
+  - [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
+  - [Sheet](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
