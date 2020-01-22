@@ -10,6 +10,6 @@
 - [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DateAndTimePicker)
 - Modality
   - [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
-  - [Sheet](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
+  - [Sheet](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet)
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
