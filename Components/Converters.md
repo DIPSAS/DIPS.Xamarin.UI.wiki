@@ -14,7 +14,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ### Example usage
 
 ```xml
-<Label Text="Welcome to Xamarin.
+<Label Text="Welcome to Xamarin"
        IsVisible="{Binding SomeLogicalProperty, Converter={dxui:InvertedBoolConverter}}" />
 ```
 
