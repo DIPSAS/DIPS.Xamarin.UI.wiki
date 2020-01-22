@@ -26,6 +26,7 @@ In your XAML page, add the following:
 
 > All pictures and GIFs are taken from a android simulator, but the look and feel of this component is the same for android / ios devices.
 
+> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Sheet)
 
 ## Open a sheet
 
