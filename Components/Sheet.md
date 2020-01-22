@@ -1,4 +1,4 @@
-# Sheet
+## Description
 
 A sheet appears as a card that partially covers the page and can be dragged in a vertical direction to show more content. The page's content is visible behind the sheet to help people to remember the context they suspended when they opened the sheet.
 
