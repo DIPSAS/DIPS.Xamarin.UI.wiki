@@ -233,6 +233,11 @@ public class SheetPageViewModel : INotifyPropertyChanged
         public event PropertyChangedEventHandler PropertyChanged;
     }
 ```
+## iOS demo
+
+Here is a small demonstration of the sheet running on an iOS simulator.
+
+![sheet_ios](https://user-images.githubusercontent.com/2527084/72960534-58b3be80-3dae-11ea-9952-61812bd65a1e.gif)
 
 ## Properties
 | Property | Explanation | Remarks | default value |
