@@ -72,7 +72,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 | Format | English | Norwegian | Remarks |
 |--------|---------|-----------|---------|
-Default / Short | 12 Dec 2019 | 12. des 2019 |
+Default / Short | 12th Dec 2019 | 12. des 2019 |
 Text | Today | I dag | Will return different texts based on the date based on todays date
 
 ### Example usage
