@@ -24,15 +24,15 @@ In your XAML page, add the following:
 <dxui:ModalityLayout>
 ```
 
-> All pictures and GIFs are taken from a android simulator, but the look and feel of this component is the same for android / ios devices.
+> 👉 All pictures and GIFs are taken from a android simulator, but the look and feel of this component is the same for android / ios devices.
 
-> Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Sheet)
+> 👉 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Sheet)
 
 ## Open a sheet
 
 To open a sheet, set the `IsOpen` property to `True`.
 
-> This is a bindable property and should be bound to a view model property that changes when people tap a view element inside of the page.
+> 👉 This is a bindable property and should be bound to a view model property that changes when people tap a view element inside of the page.
 
 ```xml
 <dxui:ModalityLayout>
@@ -70,7 +70,7 @@ Content of the sheet can be set by setting the `SheetContent` property, which is
 
 The sheet's alignment can be changed by setting the `Alignment` property.
 
-> Default is `Bottom`
+> 👉 Default is `Bottom`
 
 ```xml
 <dxui:ModalityLayout>
@@ -108,9 +108,9 @@ Another exception is if the consumer of the API has set the `Position` property.
 </dxui:ModalityLayout>
 ```
 
-> This property is a two-way binding, and the consumer can use this to get notified for changes to the sheet.
+> 👉 This property is a two-way binding, and the consumer can use this to get notified for changes to the sheet.
 
-> Setting `MinPosition` / `MaxPosition` will prevent people from dragging the sheet below / above the threshold. In this example the sheet is placed at 50% of the screen and people can not drag the sheet below 40% or above 70% of the screen.
+> 👉 Setting `MinPosition` / `MaxPosition` will prevent people from dragging the sheet below / above the threshold. In this example the sheet is placed at 50% of the screen and people can not drag the sheet below 40% or above 70% of the screen.
 
 ![Screenshot_1579698962](https://user-images.githubusercontent.com/2527084/72897228-c7970600-3d21-11ea-8da9-081d05fcc80c.png)
 
@@ -157,7 +157,7 @@ The content of the sheet might have some kind of view element that should close 
 </dxui:ModalityLayout>
 ```
 
-> This attached property can be attached to any type of `Xamarin.Forms.View` element.
+> 👉 This attached property can be attached to any type of `Xamarin.Forms.View` element.
 
 ![sheet_onclose](https://user-images.githubusercontent.com/2527084/72872674-30648b00-3cee-11ea-88b7-a0b2076ae78c.gif)
 
@@ -186,9 +186,7 @@ The background of the sheet and the drag-handle's color can be changed from it's
 The content of the sheet might need it's own `BindingContext`. This is natural when working with the MVVM pattern.
 
 In the following examples, we have added a `SheetPageViewModel` that should provide an instance of `InsideSheetViewModel`.
-
 - `SheetPageViewModel` should be the `BindingContext` of the entire page.
-
 - `InsideSheetViewModel` should be the `BindingContext` of the sheet's content.
 
 xaml:
