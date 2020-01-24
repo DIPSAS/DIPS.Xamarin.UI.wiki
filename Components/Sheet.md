@@ -251,3 +251,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 |`IsOpen` | Determines if the sheet should be visible or not. | | `false` |
 |`MaxPosition` | Determines the maximum position of the sheet when it is visible.| This will affect the size of the sheet if `Position` is set to `0.0`. This will affect the people that are dragging the sheet. The value have to be between `0.0` and `1.0` (percentage of the screen) | `1.0` |
 |`MinPosition` | Determines the minimum position of the sheet when it is visible. | This will affect the size of the sheet if `Position` is set to `0.0`. This will affect the people that are dragging the sheet. The value have to be between `0.0` and `1.0` (percentage of the screen)  |`0.1` |
+| `OnOpenCommand` | Command that executes when the sheet has completed it's animation and is open| Can be used in combination with `OnOpenCommandParameter`| null |
+| `OnOpenCommandParameter`| The parameter to pass to the`OnOpenCommand`| | null |
+| `OnCloseCommand` | TCommand that executes when the sheet has completed it's animation and is closed | Can be used in combination with `OnCloseCommandParameter` | null |
+| `OnCloseCommandParameter` | The parameter to pass to the `OnCloseCommand`| | null |
