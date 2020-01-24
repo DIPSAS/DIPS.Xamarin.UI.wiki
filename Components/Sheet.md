@@ -254,7 +254,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnOpen` | Event that gets raised when the sheet has completed it's animation and is open.| | |
 | `OnOpenCommand` | Command that executes when the sheet has completed it's animation and is open| | null |
 | `OnOpenCommandParameter`| The parameter to pass to the`OnOpenCommand`| | null |
-| `OnOpen` | Event that gets raised when the sheet has completed it's animation and is closed.| | |
+| `OnClose` | Event that gets raised when the sheet has completed it's animation and is closed.| | |
 | `OnCloseCommand` | TCommand that executes when the sheet has completed it's animation and is closed | | null |
 | `OnCloseCommandParameter` | The parameter to pass to the `OnCloseCommand`| | null |
 | `OnBeforeClose` | Event that gets raised before the sheet start it's animation when closing | | |
