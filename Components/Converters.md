@@ -30,7 +30,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ```xml
 <Label Text="Is visible if list is empty"
-        IsVisible="{Binding EmptyListOfStrings, Converter={dxui:IsEmptyConverter}}" />
+       IsVisible="{Binding EmptyListOfStrings, Converter={dxui:IsEmptyConverter}}" />
 ```
 
 ## IsEmptyToObjectConverter
