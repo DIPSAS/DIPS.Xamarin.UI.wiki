@@ -1,10 +1,8 @@
 # Welcome to the DIPS.Xamarin.UI wiki!
 
-This will be a documentation place for all of our awesome API's and XAML components. 😎
-
 - New to using this library? Check out our [getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) page.
 
-- Want to see what kind of components we have and how you can use them? Check out the different UI components. 
+- Want to see what kind of components we have and how you can use them? Check out the different UI components in the sidebar. 
 
 - Want to see what kind of APIs that is available for usage? Check out our [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API) page.
 
