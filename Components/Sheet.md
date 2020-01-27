@@ -263,3 +263,6 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnBeforeOpen` | Event that gets raised when the sheet is about to start it's animation to open. | | |
 | `OnBeforeOpenCommand` | Command that execute when the sheet is about to start it's animation to open. | | null |
 | `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
+| `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
+| `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
+| `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | | null |
