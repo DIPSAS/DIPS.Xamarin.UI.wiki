@@ -265,4 +265,4 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
 | `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
 | `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
-| `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | | null |
+| `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
