@@ -6,6 +6,7 @@
 - [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API)
 
 ### UI Components
+- [ContentControl](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/ContentControl)
 - [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
 - [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DateAndTimePicker)
 - Modality
