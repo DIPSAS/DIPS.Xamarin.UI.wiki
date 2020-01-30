@@ -33,7 +33,7 @@ Use the ContentControl with the templateSelector:
 <dxui:ContentControl BindingContext="{Binding Content}" TemplateSelector="{StaticResource templateSelector}" />
 ```
 
-![Sample code](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Content)
+[Sample code](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Content)
 
 ### Properties
 | Property | Explanation | Remarks | default value |
