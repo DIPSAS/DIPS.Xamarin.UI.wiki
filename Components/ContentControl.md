@@ -33,9 +33,20 @@ Use the ContentControl with the templateSelector:
 <dxui:ContentControl BindingContext="{Binding Content}" TemplateSelector="{StaticResource templateSelector}" />
 ```
 
+Use the ContentControl with templateSelector and SelectorItem:
+```xml
+        <content:ContentControl
+            Grid.Row="1"
+            BindingContext="{Binding VM1}"
+            SelectorItem="{Binding SwapTemplate}"
+            TemplateSelector="{StaticResource boolSelector}" />
+```
+Reminder: As BindingContext changes, SelectorItem will be bound to a new ViewModel.
+
 [Sample code](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Content)
 
 ### Properties
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 | ``TemplateSelector`` | The DataTemplateSelector to be used when BindingContext is changed| | null |
+| ``SelectorItem`` | The item to swap Content based on. This is sent to the TemplateSelector. If you don't set this, BindingContext is sent to TemplateSelector.| | null |
