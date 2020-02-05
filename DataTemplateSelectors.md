@@ -11,8 +11,8 @@ Example:
 ```xml
 <dxui:ContentControl SelectorItem="{Binding BooleanProperty}"
                      TemplateSelector="{dxui:BooleanDataTemplateSelector 
-                                        TrueTemplate={StaticResource trueTemplate},
-                                        FalseTemplate={StaticResource falseTemplate}}" />
+                                        TrueTemplate={StaticResource TrueTemplate},
+                                        FalseTemplate={StaticResource FalseTemplate}}" />
 ```
 
 This will select select `TrueTemplate` / `FalseTemplate` depending on the boolean value. This will result in the content of the `ContentControl` change according to the `BooleanProperty`.
