@@ -161,6 +161,16 @@ The content of the sheet might have some kind of view element that should close 
 
 ![sheet_onclose](https://user-images.githubusercontent.com/2527084/72872674-30648b00-3cee-11ea-88b7-a0b2076ae78c.gif)
 
+
+## Prevent auto closing
+The sheet automatically closes when people drag it below `0.05 %` of the `ModalityLayout`. 
+
+![sheet_close_whendraggedout_android](https://user-images.githubusercontent.com/2527084/73791128-086f3000-47a2-11ea-879c-09570ca2e83e.gif)
+
+If you want to prevent this, you can set `MinPosition` to a percentage that is bigger than `0.05`.
+
+![sheet_close_whendraggedout_withmin_android](https://user-images.githubusercontent.com/2527084/73791173-19b83c80-47a2-11ea-9c9e-7714c45253a8.gif)
+
 ## Changing colors
 
 The background of the sheet and the drag-handle's color can be changed from it's default colors.
