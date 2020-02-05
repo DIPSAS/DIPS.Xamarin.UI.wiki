@@ -2,7 +2,7 @@
 
 The sheet component will not have anything built in to disable the back buttons in the navigation bar. It will also not have anything built in to handle the android back button.
 
-The reason for this is because we have discussed that this might wary in different cases of our app. This should be handled by the consumers of the sheet.
+The reason for this is because we have discussed that this might wary in different cases of an app. This should be handled by the consumers of the sheet.
 
 
 ## Disable navigation back button:
