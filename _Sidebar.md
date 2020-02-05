@@ -7,6 +7,7 @@
 
 ### UI Components
 - [ContentControl](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/ContentControl)
+- [DataTemplateSelectors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DataTemplateSelectors)
 - [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
 - [Date- and TimePicker](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DateAndTimePicker)
 - Modality
