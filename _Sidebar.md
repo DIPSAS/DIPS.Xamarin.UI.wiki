@@ -13,5 +13,6 @@
 - Modality
   - [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
   - [Sheet](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet)
+    - [Frequently asked questions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet-FAQ)
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
