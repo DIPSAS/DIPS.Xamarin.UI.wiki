@@ -50,3 +50,6 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 |`GraphBackgroundColor`|Background color of each graph||#a26eba|
 |`ValueMemberPath`|Path for where the value is located inside each item in `ItemsSource`. Don't add this if you use a list/array/observableCollection of int, double or float. Or if the .ToString returns a number parsable by double|||
 |`ItemsSource`| Items of this chart||Empty collection|
+|`LowerBound `| Defines the lower bound of the graph. Every value below this point will get OutOfBoundsColor instead of GraphColor|Default `null` and ignored.|null|
+|`UpperBound `| Defines the upper bound of the graph. Every value above this point will get OutOfBoundsColor instead of GraphColor|Default `null` and ignored.|null|
+|`OutOfBoundsColor `| Color of a graph where the value is outside the bounds||Red|
