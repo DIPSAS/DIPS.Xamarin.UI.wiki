@@ -18,5 +18,6 @@
   - [Popup](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup)
   - [Sheet](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet)
     - [FAQ](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet-FAQ)
+  - [FloatingActionMenu](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/FloatingActionMenu)
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
