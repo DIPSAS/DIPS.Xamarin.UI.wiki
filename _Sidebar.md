@@ -2,6 +2,7 @@
 - [Home](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Home)
 - [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
 - [Getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
+- [Developer guidelines](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Developer-guidelines)
 - [Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
 - [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API)
 
