@@ -80,3 +80,34 @@ Or bind it to the sheet behavior
         <dxui:SheetBehavior x:Name="Sheet" ... >
         ...
 ```
+
+# Setting your own autoclose position
+
+## Scenario
+
+You want the sheet to be visible from 50% of the screen, but close when people drag it to 47%.
+
+## Problem 
+
+The sheet component will automatically close at 5% of the screen, and there is no way of overriding that threshold.
+
+## Solution 
+
+* Set a fixed position for the sheet.
+* Subscribe to the `OnPositionChanged` event.
+* Check the current position and close the sheet when it reaches a treshold.
+
+```xml
+<dxui:SheetBehavior Position="0.5" OnPositionChanged="PositionChanged"...>
+```
+
+```csharp
+ private void PositionChanged(object sender, PositionEventArgs e)
+        {
+            if (!(sender is SheetBehavior sheet)) return;
+            if (e.NewPosition == 0.47)
+            {
+                sheet.IsOpen = false;
+            }
+        }
+```
