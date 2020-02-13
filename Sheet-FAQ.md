@@ -96,18 +96,47 @@ The sheet component will automatically close at 5% of the screen, and there is n
 * Set a fixed position for the sheet.
 * Subscribe to the `OnPositionChanged` event.
 * Check the current position and close the sheet when it reaches a treshold.
-
+### MVVM
 ```xml
-<dxui:SheetBehavior Position="0.5" OnPositionChanged="PositionChanged"...>
+<dxui:SheetBehavior Position="0.5" 
+                    IsOpen="{Binding IsOpen}" 
+                    OnPositionChangedCommand="{Binding PositionChangedCommand}">
 ```
 
 ```csharp
- private void PositionChanged(object sender, PositionEventArgs e)
-        {
-            if (!(sender is SheetBehavior sheet)) return;
-            if (e.NewPosition == 0.47)
+public class ViewModel : INotifyPropertyChanged
+{
+    public ViewModel()
+    {
+        PositionChangedCommand = new Command(PositionChanged);
+    }
+
+    public bool IsOpen {get;set;} //Has implemented notify property changed
+    public ICommand PositionChangedCommand {get;}
+
+    private void PositionChanged(double newPosition)
+    {
+        if (newPosition == 0.47)
             {
-                sheet.IsOpen = false;
+                IsOpen = false;
             }
-        }
+    }
+}
+```
+
+### CodeBehind:
+```xml
+<dxui:SheetBehavior Position="0.5" 
+                    OnPositionChanged="PositionChanged">
+```
+
+```csharp
+private void PositionChanged(object sender, PositionEventArgs e)
+{
+    if (!(sender is SheetBehavior sheet)) return;
+    if (e.NewPosition == 0.47)
+    {
+         sheet.IsOpen = false;
+    }
+}
 ```
