@@ -14,7 +14,7 @@ We have introduced an `ModalityLayout` that the content that has the target elem
 If you want the user to be able to click something inside of the popup to close it, add an `dxui:Modality.CloseOnClick="True"` to an view element of your choise.
 
 ```xml
-    <dxui:PopupLayout>
+    <dxui:ModalityLayout>
     <!-- Other content -->
     ...
             <Button Text="Opens popup on click">
@@ -31,7 +31,7 @@ If you want the user to be able to click something inside of the popup to close 
                 </Button.Behaviors>
             </Button>
     ...
-    </popup:PopupLayout>
+    </popup:ModalityLayout>
 ```
 
 > :point_right:  You can add more view elements with popup behaviours inside the same `ModalityLayout`.
