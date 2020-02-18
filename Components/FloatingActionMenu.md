@@ -1,0 +1,106 @@
+# Description
+
+The `FloatingActionMenu` is an expandable action menu. `MenuButton`'s can be added to the menu. Each `MenuButton` in the menu have a command and a (optional) title. 
+
+# Getting started
+
+The `FloatingActionMenu` needs to live inside of a `ModalityLayout`. The `ModalityLayout` will provide an overlay that is enabled until the menu is closed. It will also add the possibility of tapping the overlay to close the menu. The `ModalityLayout` should be placed at the root of your page for the best user experience. 
+
+```xml
+<Contentpage 
+   ...
+   xmlns:dxui="http://dips.xamarin.ui.com"
+   ... >
+<dxui:ModalityLayout>
+            <dxui:ModalityLayout.Behaviors>
+                <dxui:FloatingActionMenuBehaviour>
+                    <dxui:MenuButton Title="Title 1"
+                                     Command="{Binding DoSomething}"/>
+                    <dxui:MenuButton Title="Title 2"
+                                     Command="{Binding DoSomething}"/>
+                    <dxui:MenuButton Title="Title 3"
+                                     Command="{Binding DoSomething}"/>
+                </dxui:FloatingActionMenuBehaviour>
+            </dxui:ModalityLayout.Behaviors>
+    <!-- page content goes here -->
+<dxui:ModalityLayout>
+```
+
+## Opening and closing
+
+The menu opens and closes on tapping the expand button.
+
+![image](https://user-images.githubusercontent.com/22314146/74728833-c0d9b100-5243-11ea-8719-ddbc487d4cda.png)
+
+It will also close if the overlay is tapped. 
+
+Programatically the menu can be closed or opened by binding to `IsOpen`.
+
+```xml
+    <dxui:FloatingActionMenuBehaviour IsOpen="{Binding Show}">
+                    <dxui:MenuButton Title="Title"
+                                     Command="{Binding }"/>
+    </dxui:FloatingActionMenuBehaviour>
+```
+
+## Customization
+
+### Expand button
+
+Customization of the expand button is done with properties on the `FloatingActionMenuBehaviour`:
+
+```xml
+    <dxui:FloatingActionMenuBehaviour Size="60"
+                                      ExpandButtonBackgroundColor="CadetBlue"
+                                      ExpandButtonText="Open"
+                                      ExpandButtonFontSize="12"
+                                      ExpandButtonTextColor="Azure"
+                                      ExpandButtonFontFamily="">
+
+```
+
+The size of the menu buttons will be the same as the expand button. Set with the `Size` property.
+
+![image](https://user-images.githubusercontent.com/22314146/74728668-7bb57f00-5243-11ea-8398-d467fc632c39.png)
+
+
+### Menu buttons
+
+Customization of a `MenuButton`:
+
+```xml
+    <dxui:MenuButton BackgroundColor="CornflowerBlue"
+                        Text="Icon"
+                        TextColor="GreenYellow"
+                        FontSize="14"
+                        Title="A title"
+                        TitleTextColor="Black"
+                        TitleFontSize="16"
+                        FontFamily=""/>
+```
+
+![image](https://user-images.githubusercontent.com/22314146/74728453-13ff3400-5243-11ea-8593-0e89d261488c.png)
+
+The title and the text inside the button shares the `FontFamily`.
+
+## Positioning
+
+Valid values between 0-1. Will position the menu relative to the width and height of the `ModalityLayout` using proportional values. Values of 1 will put the menu at the bottom right corner of the `ModalityLayout`. The only supported direction of animation is up and there are no checks to stop the animation moving the buttons off the screen. 
+
+```xml
+    <dxui:FloatingActionMenuBehaviour XPosition=".9"
+                                      YPosition=".9">
+
+```
+
+## Disable/Enable a menubutton
+
+Use the `IsEnabled` property to change the behaviour of the menu button. When disabled the button will be greyed out and the command will not fire. The menu will automatically close when tapping a disabled button. 
+
+```xml
+    <dxui:MenuButton IsEnabled="{Binding IsEnabled}">
+```
+
+A disabled button: 
+
+![image](https://user-images.githubusercontent.com/22314146/74729235-6856e380-5244-11ea-87e0-099c18dde238.png)
