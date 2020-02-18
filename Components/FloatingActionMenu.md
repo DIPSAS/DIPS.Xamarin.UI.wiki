@@ -104,3 +104,38 @@ Use the `IsEnabled` property to change the behaviour of the menu button. When di
 A disabled button: 
 
 ![image](https://user-images.githubusercontent.com/22314146/74729235-6856e380-5244-11ea-87e0-099c18dde238.png)
+
+## Bindingcontext
+
+The control inherits the bindingcontext of the `ModalityLayout`.
+
+## Properties `FloatingActionMenuBehaviour`
+
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+| `IsOpen` | Describes the current state of the menu. | Use this to open or close the menu programatically | `False` |
+| `Children` | List of menu button children. | | |
+| `XPosition` | The X-position of the control. Is proportional to the Layout it's added to. Values between 0-1. | A value of 1 will align the right edge of the menu to the layout's right side. | |
+| `YPosition` | The Y-position of the control. Is proportional to the Layout it's added to. Values between 0-1. | A value of 1 will align the bottom edge of the menu to the layout's bottom edge. | |
+| `ExpandButtonTextColor` | The text color of the text in the expand button. | | `White` |
+| `ExpandButtonBackgroundColor` | The background color of the expand button. | | `MediumPurple` |
+| `ExpandButtonText` | The text in the expand button. | | | 
+| `ExpandButtonFontFamily` | FontFamily of the text in the expand button. | | |
+| `Size` | The size of the buttons. | The `MenuButtons` inside of this menu will inherit this size. | `60` | 
+| `ExpandButtonFontSize` | FontSize of the text in the expand button. | | `12` |
+
+## Properties `MenuButton`
+
+| Property | Explanation | Remarks | default value |
+|---------------|---------------|---------------|---------------|
+| `FontSize` | The font size of the text in the button. | | `12` |
+| `TitleFontSize` | The font size of the title. | | `12` |
+| `IsEnabled` | Disables the button command. | | `true` |
+| `FontFamily` | The font family of the text in the button and the title. | | |
+| `Text` | The text in the button. | | |
+| `TextColor` | The color of the text in the button. | | `Black` |
+| `TitleTextColor` | The color of the text in the title. | | |
+| `BackgroundColor` | The background color of the button. | | `White` |
+| `CommandParameter` | The parameter sent with the `Command` | | |
+| `Command` | The command that is executed when the button is tapped. | | |
+| `Title` | The text of the title next to the button. | | | 
