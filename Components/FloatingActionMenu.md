@@ -26,6 +26,8 @@ The `FloatingActionMenu` needs to live inside of a `ModalityLayout`. The `Modali
 <dxui:ModalityLayout>
 ```
 
+> 👉 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/FloatingActionMenu)
+
 ## Opening and closing
 
 The menu opens and closes on tapping the expand button.
