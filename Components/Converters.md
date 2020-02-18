@@ -103,7 +103,7 @@ Default | 12:00 PM | 12:00 | |
 
 Converters a DateTime object with an format and convert it to a readable string
 
-Samples can be found [here](link)
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/DateAndTimeConverterPage.xaml)
 
 ### Formats
 
@@ -116,4 +116,27 @@ Text | Today 12:00 PM | I dag, kl 12:00 | Will return different date texts based
 
 ```xml
 <Label Text="{Binding Date, Converter={dxui:DateAndTimeConverter Format=Default}}" />
+```
+## MultiplicationConverter
+
+Multiplies the input value with a provided factor.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/MultiplicationConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Label  Text="{Binding Value, Converter={ValueConverters:MultiplicationConverter Factor=2}}" />
+```
+
+## AdditionConverter
+
+Adds the provided value (a term) with a Addend to create a sum
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/AdditionConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Label  Text="{Binding Value, Converter={dxui:AdditionConverter Addend=2}}" />
 ```
