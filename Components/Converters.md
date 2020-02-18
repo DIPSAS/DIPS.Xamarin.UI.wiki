@@ -127,6 +127,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ```xml
 <Label  Text="{Binding Value, Converter={ValueConverters:MultiplicationConverter Factor=2}}" />
+```
 
 ## AdditionConverter
 
@@ -138,3 +139,4 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ```xml
 <Label  Text="{Binding Value, Converter={dxui:AdditionConverter Addend=2}}" />
+```
