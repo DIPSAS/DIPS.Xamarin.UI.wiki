@@ -141,3 +141,4 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `CommandParameter` | The parameter sent with the `Command` | | |
 | `Command` | The command that is executed when the button is tapped. | | |
 | `Title` | The text of the title next to the button. | | | 
+| `TitleFontFamily` | Font family of the title. | | |
