@@ -2,7 +2,7 @@
 
 Namespace: `DIPS.Xamarin.UI.Controls.Tag`
 
-Allows developers to set borders to labels using this control. This is a `Frame` wrapping a `Label` within it, that opens necessary attributes of the `Frame` and `Label` controls to the developer.
+A tag appears as a colorful frame that has a label inside of it. A tag can offer assistance on highlighting data in the human interface.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Tag/TagPage.xaml)
 
