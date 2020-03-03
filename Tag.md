@@ -1,4 +1,4 @@
-## TagView
+## Tag View
 
 Namespace: `DIPS.Xamarin.UI.Controls.Tag`
 
