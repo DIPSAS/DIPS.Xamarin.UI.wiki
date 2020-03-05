@@ -4,6 +4,8 @@ Namespace: `DIPS.Xamarin.UI.Controls.Tag`
 
 A tag appears as a colorful frame that has a label inside of it. A tag can offer assistance on highlighting data in the human interface.
 
+Source can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/DIPS.Xamarin.UI/Controls/Tag)
+
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Tag/TagPage.xaml)
 
 ### Example usage
