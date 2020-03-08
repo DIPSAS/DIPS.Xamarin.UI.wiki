@@ -1,5 +1,3 @@
-## RadioButtonGroup
-
 Namespace: ``DIPS.Xamarin.UI.Controls.Content``
 
 A `ContentControl` is a Control to show different DataTemplates based on the current `BindingContext` of the ContentControl.
