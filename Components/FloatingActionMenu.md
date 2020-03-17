@@ -116,6 +116,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 | `IsOpen` | Describes the current state of the menu. | Use this to open or close the menu programatically | `False` |
+| `IsVisible` | Determines the visibility of the floating action menu. | | `True` |
 | `Children` | List of menu button children. | | |
 | `XPosition` | The X-position of the control. Is proportional to the Layout it's added to. Values between 0-1. | A value of 1 will align the right edge of the menu to the layout's right side. | |
 | `YPosition` | The Y-position of the control. Is proportional to the Layout it's added to. Values between 0-1. | A value of 1 will align the bottom edge of the menu to the layout's bottom edge. | |
@@ -142,4 +143,3 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `Command` | The command that is executed when the button is tapped. | | |
 | `Title` | The text of the title next to the button. | | | 
 | `TitleFontFamily` | Font family of the title. | | |
-| `IsVisible` | Determines the visibility of the floating action menu. | | `true` |
