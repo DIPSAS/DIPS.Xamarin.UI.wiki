@@ -21,7 +21,7 @@ In your XAML page, add the following:
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
-<dxui:ModalityLayout>
+</dxui:ModalityLayout>
 ```
 
 > 👉 All pictures and GIFs are taken from a android simulator, but the look and feel of this component is the same for android / ios devices.
