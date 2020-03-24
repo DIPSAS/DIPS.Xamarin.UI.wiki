@@ -143,3 +143,4 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `Command` | The command that is executed when the button is tapped. | | |
 | `Title` | The text of the title next to the button. | | | 
 | `TitleFontFamily` | Font family of the title. | | |
+| `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
