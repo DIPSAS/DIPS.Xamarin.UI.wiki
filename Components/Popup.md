@@ -60,6 +60,8 @@ If you want the user to be able to click something inside of the popup to close 
 | `Direction` | Determines the direction from the target element where the popup will show. | `Auto` will chose `Above` or `Below` depending on the position of the target element | `Auto` |
 | `IsOpen` | Determines if the popup is open or not. This is a bindable property. | This is another way of controling when to open the popup. Do _not_ use the same property for multiple popups.| false |
 | `Animation` | Determines how the popup is becoming visible. Either instantly by using `None`, sliding by using `Slide` and fading by `Fade`.  || None |
+| `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
+
 
 
 #### Closing an popup when the user clicks something inside a popup
