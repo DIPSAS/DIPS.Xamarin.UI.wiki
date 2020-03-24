@@ -276,3 +276,4 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
 | `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
 | `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
+| `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
