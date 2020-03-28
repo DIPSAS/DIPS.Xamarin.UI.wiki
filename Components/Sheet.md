@@ -28,6 +28,9 @@ In your XAML page, add the following:
 
 > 👉 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Sheet)
 
+> 👉  A small demonstration of Sheet was visible at [.Net Conf:2020](https://m.youtube.com/watch?v=QFNmLE7pVl4&t=18458s) 
+
+
 ## Open a sheet
 
 To open a sheet, set the `IsOpen` property to `True`.
@@ -277,3 +280,4 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
 | `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
 | `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
+
