@@ -280,7 +280,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
 | `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
 | `CloseOnOverlayTapped` | Determines if the sheet should close when the overlay is tapped.  || true|
-| `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || true|
+| `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
 
 
 
