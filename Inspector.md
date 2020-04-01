@@ -25,7 +25,7 @@ We have provided an extension based way to inspect the native control that is be
     MyCheckBox.Inspect();
 }
 ```
-> In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML. `CheckBox` is a `View`.
+> In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML.
 
 3. Add the following in the appropriate platform:
 
