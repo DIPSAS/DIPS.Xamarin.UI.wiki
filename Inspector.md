@@ -33,11 +33,11 @@ We have provided an extension based way to inspect the native control that is be
 public void FinishedLaunching(...)
 {
      ...
-     Inspector.OnInspectingCallback = OnInspectingCallback;
+     Inspector.OnInspectingViewCallback= OnInspectingViewCallback;
      ...
 }
 
-private void OnInspectingCallback(UIView uiView)
+private void OnInspectingViewCallback(UIView uiView)
 {
             
 }
