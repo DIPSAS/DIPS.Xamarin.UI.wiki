@@ -25,7 +25,7 @@ We have provided an extension based way to inspect the native control that is be
     MyCheckBox.Inspect();
 }
 ```
-> In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML.
+> In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML. `CheckBox` is a `View`.
 
 3. Add the following in the appropriate platform:
 
@@ -33,7 +33,7 @@ We have provided an extension based way to inspect the native control that is be
 public void FinishedLaunching(...)
 {
      ...
-     Inspector.OnInspectingViewCallback= OnInspectingViewCallback;
+     Inspector.OnInspectingViewCallback = OnInspectingViewCallback;
      ...
 }
 
@@ -43,7 +43,7 @@ private void OnInspectingViewCallback(UIView uiView)
 }
 
 ```
-> In this example we are setting the callback in iOS `FinishedLaunching` and as we did the inspection for a `View` in the shared code, we get a `ÙIView` callback.
+> In this example we are setting the callback in iOS `FinishedLaunching` and as we did the inspection for a `View` in the shared code, we get a `OnInspectingViewCallback`.
 
 Voila! :star: You can now inspect the native control that has been used for your `View`.
 
