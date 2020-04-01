@@ -58,7 +58,6 @@ Pass the `String Identifier` value to `EnableFeature()`.
 | --- | --- | --- | --- |
 | `MenuButtonBadgeAnimation` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. | `MenuButtonBadgeAnimation` | `"MenuButtonBadgeAnimation"` |
 
-Each component is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components).
 
 ## API Usage
 
