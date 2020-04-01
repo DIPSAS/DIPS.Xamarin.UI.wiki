@@ -49,7 +49,7 @@ Voila! :star: You can now set a breakpoint in the callback and inspect the nativ
 
 ## Careful
 
-Do not get tempted to use the inspector as a way to modify your controls. This is a static based API and you will find yourself having to handle all of the possible problems that might occur when you have multiple invoking the same callback.
+Do not get tempted to use the inspector as a way to modify your controls. This is a static based API and you will find yourself having to handle all of the possible problems that might occur when you have multiple inspections going on in a app.
 
 You should stick to using [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or [Effects](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) to create the best possible API out of your modifications. Afterall, we do love XAML!
 
