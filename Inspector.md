@@ -47,7 +47,7 @@ private void OnInspectingViewCallback(UIView uiView)
 
 Voila! :star: You can now set a breakpoint in the callback and inspect the native control that has been used for your `View`.
 
-## Careful
+# Careful
 
 Do not get tempted to use the inspector as a way to modify your controls. This is a static based API and you will find yourself having to handle all of the possible problems that might occur when you have multiple inspections going on in a app.
 
