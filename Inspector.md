@@ -45,7 +45,7 @@ private void OnInspectingViewCallback(UIView uiView)
 ```
 > In this example we are setting the callback in iOS `FinishedLaunching` and as we did the inspection for a `View` in the shared code, we get a `OnInspectingViewCallback`.
 
-Voila! :star: You can now inspect the native control that has been used for your `View`.
+Voila! :star: You can now set a breakpoint in the callback and inspect the native control that has been used for your `View`.
 
 ## Careful
 
