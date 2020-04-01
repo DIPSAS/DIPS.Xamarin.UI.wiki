@@ -1,7 +1,7 @@
 # Introduction
 When working with `Xamarin.Forms` we have the pleasure of having shared UI code to create our human interfaces for both Android and iOS. You will spend most of your time in this shared code.
 
-There are cases where you will have to dive down to the platforms in order to customize the appearance or maybe listen to events for different controls. `Xamarin.Forms` gives us the possibilities of using [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or [Effects](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) to do so. This is a really nice way of extending the XAML language with platform specific behavior.
+There are cases where you will have to dive down to the platforms in order to customize the appearance or maybe subscribe to / delegate events for different controls. `Xamarin.Forms` gives us the possibilities of using [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or [Effects](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) to do so. This is a really nice way of extending the XAML language with platform specific behavior.
 
 # The problem
 
