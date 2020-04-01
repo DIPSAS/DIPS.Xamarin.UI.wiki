@@ -12,7 +12,7 @@ Creating a [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-f
 
 We have provided an extension based way to inspect the native control that is being used for the shared control you are using. The only requirements are that you tell your control to `.Inspect()` and a callback that provides the native control will get invoked in the platform.
 
-## Getting started
+# Getting started
 1. Make sure you have [initialized](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started#initializing) the library.
 
 2. Go to the code-behind of your XAML and add the following to whatever place you find fitting:
