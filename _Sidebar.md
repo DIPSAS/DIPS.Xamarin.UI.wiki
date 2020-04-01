@@ -4,16 +4,6 @@
 - [Developer guidelines](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Developer-guidelines)
 - [Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
 
-### API
-- [Property changed](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/PropertyChanged)
-- [Commands](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Commands)
-- [Extensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Extensions)
-
-
-### Resources
-- [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
-- [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
-
 ### UI Components
 - [ContentControl](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/ContentControl)
 - [DataTemplateSelectors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DataTemplateSelectors)
@@ -26,3 +16,14 @@
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
 - [Tag](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Tag)
+
+
+### API
+- [Property changed](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/PropertyChanged)
+- [Commands](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Commands)
+- [Extensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Extensions)
+
+
+### Resources
+- [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
+- [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
