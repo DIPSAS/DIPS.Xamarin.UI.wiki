@@ -19,7 +19,7 @@ We have provided an extension based way to inspect the native control that is be
 
 ```csharp
 
- protected override void OnAppearing()
+protected override void OnAppearing()
 {
     ...
     MyCheckBox.Inspect();
