@@ -8,7 +8,7 @@
 
 `Install-Package DIPS.Xamarin.UI`
 
-## UI Components Usage
+## API and UI Components Usage
 
 ### Initializing
 To use our UI components, you need to initialize the library to make sure the library is not removed by the linker.
@@ -57,8 +57,3 @@ Pass the `String Identifier` value to `EnableFeature()`.
 | Feature | Description | Property | String Identifier | 
 | --- | --- | --- | --- |
 | `MenuButtonBadgeAnimation` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. | `MenuButtonBadgeAnimation` | `"MenuButtonBadgeAnimation"` |
-
-
-## API Usage
-
-No special prerequisite before using the different APIs. Each API is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API).
