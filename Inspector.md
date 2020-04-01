@@ -1,1 +1,52 @@
-!! Work in Progress !!
+# Introduction
+When working with `Xamarin.Forms` we have the pleasure of having shared UI code to create our human interfaces for both Android and iOS. You will spend most of your time in this shared code.
+
+There are cases where you will have to dive down to the platforms in order to customize the appearance or maybe listen to events for different controls. `Xamarin.Forms` gives us the possibilities of using [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or [Effects](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) to do so. This is a really nice way of extending the XAML language with platform specific behavior.
+
+# The problem
+
+When creating apps you might find yourself wondering what is going on down in the platform. Or you might just want to take a look at the native control and see what possibilities you have.
+Creating a [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or a [Effect](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) in those situations can be time consuming. 
+
+# The solution
+
+We have provided an extension based way to inspect the native control that is being used for the shared control you are using. The only requirements are that you tell your control to `.Inspect()` and a callback of your choice will get invoked in the platform.
+
+## Getting started
+1. Make sure you have [initialized](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started#initializing) the library.
+
+2. Go to the code-behind of your XAML and add the following to whatever place you find fitting:
+
+```csharp
+
+ protected override void OnAppearing()
+{
+    ...
+    MyCheckBox.Inspect();
+}
+```
+> In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML.
+
+3. Add the following in the appropriate platform:
+
+```csharp
+public void FinishedLaunching(...)
+{
+     ...
+     Inspector.OnInspectingCallback = OnInspectingCallback;
+     ...
+}
+
+private void OnInspectingCallback(UIView uiView)
+{
+            
+}
+
+```
+> In this example we are setting the callback in iOS `FinishedLaunching` and as we did the inspection for a `View` in the shared code, we get a `ÙIView` callback.
+
+Voila! :star: You can now inspect the native control that has been used for your `View`.
+
+## Careful
+
+Do not get tempted to use the inspector as a way to modify your controls. It works perfectly fine, but you should stick to using [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/custom-renderer/) or a [Effect](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/effects/introduction) to create the best possible API out of your modifications. Afterall, we do love XAML!
