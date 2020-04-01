@@ -2,7 +2,7 @@
 - [Home](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Home)
 - [Getting started](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
 - [Developer guidelines](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Developer-guidelines)
-- [Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
+- [Sample projects](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
 
 ### UI Components
 - [ContentControl](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/ContentControl)
