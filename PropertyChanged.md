@@ -1,6 +1,6 @@
 Notifying property changed is a common scenario when working with Xamarin.Forms and the MVVM-pattern. We do not want our consumers to have to inherit from a base class to notify when property changed. We provide an extension based solution for our consumers.
 
-A view model normally implement `INotifyPropertyChanged`. With our API you only need to implement the `PropertyChangedEventHandler`.
+A view model normally implements `INotifyPropertyChanged`and with our API you only need that and nothing more.
 
 > :point_right: The `PropertyChangedEventHandler` is called `PropertyChanged` in our examples.
 
