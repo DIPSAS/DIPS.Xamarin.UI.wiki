@@ -5,6 +5,10 @@
 - [Sample project](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples)
 
 ### [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API)
+- [Property changed](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/PropertyChanged)
+- [Commands](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Commands)
+- [Extensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Extensions)
+
 
 ### Resources
 - [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
