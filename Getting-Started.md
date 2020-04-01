@@ -11,7 +11,7 @@
 ## API and UI Components Usage
 
 ### Initializing
-To use our UI components, you need to initialize the library to make sure the library is not removed by the linker.
+You need to initialize the library to make sure the library is not removed by the linker in order to use our API or UI components.
 
 #### iOS
  In the `AppDelegate.FinishedLaunching()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
