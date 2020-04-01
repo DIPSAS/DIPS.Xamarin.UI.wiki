@@ -4,7 +4,7 @@
 
 - Want to see what kind of components we have and how you can use them? Check out the different UI components in the sidebar. 
 
-- Want to see what kind of APIs that is available for usage? Check out our [API](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-API) page.
+- Want to see what kind of APIs that is available for usage? Check out our API section on the sidebar. 
 
 - Want to use our common colors that we use for our apps? Check out our [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/colors)
 
