@@ -126,6 +126,18 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `ExpandButtonFontFamily` | FontFamily of the text in the expand button. | | |
 | `Size` | The size of the buttons. | The `MenuButtons` inside of this menu will inherit this size. | `60` | 
 | `ExpandButtonFontSize` | FontSize of the text in the expand button. | | `12` |
+| `OnBeforeOpen` | Event that is raised before opening animation starts. | | |
+| `OnBeforeOpenCommand` | Command that is executed before opening animation starts. | | |
+| `OnBeforeOpenCommandParameter` | The parameter passed to `OnBeforeOpenCommand`. | | `null`|
+| `OnAfterOpen` | Event that is raised after opening animation completes. | | |
+| `OnAfterOpenCommand` | Command that is executed after opening animation completes. | | |
+| `OnAfterOpenCommandParameter` | The parameter passed to `OnAfterOpenCommand`. | | `null`|
+| `OnBeforeClose` | Event that is raised before closing animation starts. | | |
+| `OnBeforeCloseCommand` | Command that is executed before closing animation starts. | | |
+| `OnBeforeCloseCommandParameter` | The parameter passed to `OnBeforeCloseCommand`. | | `null`|
+| `OnAfterClose` | Event that is raised after closing animation completes. | | |
+| `OnAfterCloseCommand` | Command that is executed after closing animation completes. | | |
+| `OnAfterCloseCommandParameter` | The parameter passed to `OnAfterCloseCommand`. | | `null`|
 
 ## Properties `MenuButton`
 
