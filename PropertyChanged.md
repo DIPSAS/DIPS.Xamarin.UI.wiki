@@ -4,9 +4,9 @@ A view model normally implement `INotifyPropertyChanged`. With our API you only 
 
 > :point_right: The `PropertyChangedEventHandler` is called `PropertyChanged` in our examples.
 
-## Raise property changed for a property
+# Raise property changed for a property
 
-### Outside of a property
+## Outside of a property
 
 ```csharp
 public void DoSomething()
@@ -20,7 +20,7 @@ public void DoSomething()
 
 ```
 
-### Inside of a property
+## Inside of a property
 
 ```csharp
 public string MyProperty
@@ -37,7 +37,7 @@ public string MyProperty
 }
 ```
 
-## Raise on property changed after setting a value to a backing store
+# Raise on property changed after setting a value to a backing store
 
 ```csharp
 public string MyProperty
@@ -56,7 +56,7 @@ public string MyProperty
 
 > :point_right: `Set()` and `RaiseAfter()` returns a boolean value indicating if the value was set or not.
 
-## Raise multiple property changes
+# Raise multiple property changes
 
 ```csharp
 public void DoSomething()
