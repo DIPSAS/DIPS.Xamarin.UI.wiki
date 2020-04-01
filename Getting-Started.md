@@ -38,6 +38,26 @@ To use our UI components, you need to initialize the library to make sure the li
 <dxui:"component">
 ```
 
+### Preview Features
+
+Features that are in preview or are experimental can be enabled by either setting the relevant property to `true` *or* calling the `EnableFeature(string previewFeature)` in the `DIPS.Xamarin.UI.Library.PreviewFeatures` namespace. 
+
+Example:
+```csharp
+// Do this:
+  Library.PreviewFeatures.MenuButtonBadgeAnimation = true;
+
+// OR this:
+  Library.PreviewFeatures.EnableFeature("MenuButtonBadgeAnimation");
+```
+
+Pass the `String Identifier` value to `EnableFeature()`.
+
+*Available preview features* 
+| Feature | Description | Property | String Identifier | 
+| --- | --- | --- | --- |
+| `MenuButtonBadgeAnimation` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. | `MenuButtonBadgeAnimation` | `"MenuButtonBadgeAnimation"` |
+
 Each component is documented [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/The-UI-Components).
 
 ## API Usage
