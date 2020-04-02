@@ -13,9 +13,10 @@ Creating a [Custom Renderers](https://docs.microsoft.com/en-us/xamarin/xamarin-f
 We have provided an extension based way to inspect the native control that is being used for the shared control you are using. The only requirements are that you tell your control to `.Inspect()` and a callback that provides the native control will get invoked in the platform.
 
 # Getting started
-1. Make sure you have [initialized](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started#initializing) the library.
+1. Make sure you are refering to `DIPS.Xamarin.UI >= 3.2.0`.
+2. Make sure you have [initialized](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started#initializing) the library.
 
-2. Go to the code-behind of your XAML and add the following to whatever place you find fitting:
+3. Go to the code-behind of your XAML and add the following to whatever place you find fitting:
 
 ```csharp
 
@@ -27,7 +28,7 @@ protected override void OnAppearing()
 ```
 > In this example we are doing it in the `OnAppearing` and we have a `CheckBox` that has a `x:Name=MyCheckBox` in our XAML.
 
-3. Add the following in the appropriate platform:
+4. Add the following in the appropriate platform:
 
 ```csharp
 public void FinishedLaunching(...)
