@@ -22,6 +22,7 @@
 - [Property changed](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/PropertyChanged)
 - [Commands](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Commands)
 - [Extensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Extensions)
+- [Inspector](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Inspector)
 
 
 ### Resources
