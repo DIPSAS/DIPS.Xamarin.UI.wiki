@@ -176,7 +176,7 @@ If you want to prevent this, you can set `MinPosition` to a percentage that is b
 
 ## Changing colors
 
-The background of the sheet and the drag-handle's color can be changed from it's default colors.
+The background of the sheet's content, header and the drag-handle's color can be changed from it's default colors.
 
 ```xml
 <dxui:ModalityLayout>
