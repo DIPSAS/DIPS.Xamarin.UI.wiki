@@ -251,6 +251,8 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 
 ![sheet_ios](https://user-images.githubusercontent.com/2527084/72960534-58b3be80-3dae-11ea-9952-61812bd65a1e.gif)
 
+> 👉 The demonstration page can be outdated.
+
 ## Properties
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
