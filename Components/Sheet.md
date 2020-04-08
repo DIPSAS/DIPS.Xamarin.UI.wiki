@@ -257,7 +257,8 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 |`VerticalContentAlignment`| Determines how the content of the sheet should align. | | `Fit` |
 | `SheetContent` |  The content of the sheet.| `BindingContextFactory` to set the binding context when the sheet opens | ``null`` | 
 | `BindingContextFactory` |   Used to set the binding context of the content of the sheet when the sheet opens. | If this is not set, the `BindingContext` of the `ModalityLayout` will be used. | ``null`` |
-| `BackgroundColor` | Determines the color of the background of the sheet.| | `Color.White` |
+| `ContentColor` | Determines the background color of the content part of the sheet.| | `Color.White` |
+| `HeaderColor` | etermines the background color of the header part of the sheet.| | `Color.White` |
 | `HandleColor`| Determines the color of the handle in the sheet. | | `ColorPalette.QuinaryAir` |
 |`HasShadow` | Determines if the sheet should have shadow. | This only works for iOS. | `false` |
 |`IsDraggable` | Determines if the sheet should be drag-able or not. | | `false` |
