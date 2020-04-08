@@ -183,7 +183,8 @@ The background of the sheet and the drag-handle's color can be changed from it's
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
                             IsDraggable="True"
-                            BackgroundColor="#323E40"
+                            HeaderColor="#323E40"
+                            ContentColor="#323E40"
                             HandleColor="#D94D1A">
             <!-- sheet content goes here -->
         </dxui:SheetBehavior>
