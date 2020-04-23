@@ -137,7 +137,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `OnBeforeCloseCommandParameter` | The parameter passed to `OnBeforeCloseCommand`. | | `null`|
 | `OnAfterClose` | Event that is raised after closing animation completes. | | |
 | `OnAfterCloseCommand` | Command that is executed after closing animation completes. | | |
-| `OnAfterCloseCommandParameter` | The parameter passed to `OnAfterCloseCommand`. | | `null`|
+| `OnAfterCloseCommandParameter` | The parameter passed to `OnAfterClose    Command`. | | `null`|
 
 ## Properties `MenuButton`
 
@@ -156,3 +156,12 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `Title` | The text of the title next to the button. | | | 
 | `TitleFontFamily` | Font family of the title. | | |
 | `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
+
+## Preview Features
+
+Pass the `String Identifier` value to `EnableFeature()`.
+
+*Available preview features* 
+| Feature | Description | Property | String Identifier | 
+| --- | --- | --- | --- |
+| `MenuButtonBadgeAnimation` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. | `MenuButtonBadgeAnimation` | `"MenuButtonBadgeAnimation"` |

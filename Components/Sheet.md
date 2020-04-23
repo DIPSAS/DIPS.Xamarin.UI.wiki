@@ -285,6 +285,20 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
 | `CloseOnOverlayTapped` | Determines if the sheet should close when the overlay is tapped.  || true|
 | `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
+| `ActionCommand` | Gets or sets the command that is invoked when the action button is activated. | | null |
+| `ActionCommandParameter` | Parameter passed to `ActionCommand`. | | null |
+| `ActionTitleColor` | Color of text in the action button. | | `Theme.TealPrimary` | 
+| `ActionTitle` | Action button text. | If this is *not* empty action button is visible. | `string.Empty` |
+| `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. | null |
+| `CancelCommandParameter` | Parameter passed to `CancelCommand` | | null |
+| `IsCancelButtonVisible` | Determines if the cancel button is visible. | | `false` |
+| `CancelTitleColor` | Color of the text in the cancel button. | | `Theme.TealPrimary` |
+| `CancelTitle` | Cancel button text. | | `Cancel` |
+| `IsTitleSeparatorVisible` | Determines if the separator between the title and the sheet content should be visible. | | `true` |
+| `TitleSeparatorColor` | Color of the title separator. | | `ColorPalette.QuinaryLight` |
+| `Title` | Title text | | |
+| `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |    
+
 
 
 
