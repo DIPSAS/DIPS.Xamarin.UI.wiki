@@ -287,17 +287,20 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
 | `ActionCommand` | Gets or sets the command that is invoked when the action button is activated. | | null |
 | `ActionCommandParameter` | Parameter passed to `ActionCommand`. | | null |
+| `ActionClicked` | Event that gets raised when the user has clicked the action button. | | |
 | `ActionTitleColor` | Color of text in the action button. | | `Theme.TealPrimary` | 
 | `ActionTitle` | Action button text. | If this is *not* empty action button is visible. | `string.Empty` |
 | `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. | null |
 | `CancelCommandParameter` | Parameter passed to `CancelCommand` | | null |
+| `CancelClicked` | Event that gets raised when the user has clicked the cancel button.| | |
 | `IsCancelButtonVisible` | Determines if the cancel button is visible. | | `false` |
 | `CancelTitleColor` | Color of the text in the cancel button. | | `Theme.TealPrimary` |
 | `CancelTitle` | Cancel button text. | | `Cancel` |
 | `IsTitleSeparatorVisible` | Determines if the separator between the title and the sheet content should be visible. | | `true` |
 | `TitleSeparatorColor` | Color of the title separator. | | `ColorPalette.QuinaryLight` |
 | `Title` | Title text | | |
-| `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |    
+| `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |
+
 
 
 
