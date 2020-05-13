@@ -157,7 +157,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `TitleFontFamily` | Font family of the title. | | |
 | `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
 
-## Properties `MenuButton`
+## Properties `MenuBadge`
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
 | `BadgeFontFamily` | The `FontFamily` of the text in the badge | This is a bindable property | `Null` |
