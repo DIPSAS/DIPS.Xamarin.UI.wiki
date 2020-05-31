@@ -1,1 +1,11 @@
 # StringCase
+
+Converts an `Input` with a `StringCase`. This can be used with static values (like LocalizedStrings).
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/StringCaseConverterPage.xaml)
+
+## Example usage
+
+```xml
+<Label Text="{dxui:StringCase Input={x:Static SamplesResources:LocalizedStrings.TestString},StringCase=Upper}" />
+```
