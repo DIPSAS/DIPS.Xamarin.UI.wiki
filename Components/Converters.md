@@ -140,3 +140,17 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <Label  Text="{Binding Value, Converter={dxui:AdditionConverter Addend=2}}" />
 ```
+
+## StringCaseConverter
+
+> Looking for a way to string case your localized strings? See [StringCase](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/MarkupExtensions#stringcase) markup extension.
+
+Converters a input string to a desired string case
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/StringCaseConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Label Text="{Binding MyString, Converter={dxui:StringCaseConverter StringCase=Upper}}" HorizontalOptions="Start"/>
+```
