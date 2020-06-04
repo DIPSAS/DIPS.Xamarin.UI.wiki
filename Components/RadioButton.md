@@ -4,6 +4,10 @@ Namespace: ``DIPS.Xamarin.UI.Controls.RadioButtonGroup``
 
 A group of radio buttons that is presented vertically. This control should be used when the user have multiple choices, but can only pick one of the choices.
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+### Example usage
+
+
 ### Example usage
 
 In this example we have a list of `ItemViewModel` in our `BindingContext`. Each `ItemViewModel` has a property called `Name`. Our `BindingContext` has a property called `SelectedItem` that we have set initially to `Items[1]` and that gets set each time the user select a new `Item`.
