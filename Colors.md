@@ -16,6 +16,8 @@
 
 > :point_right:  We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With `Static` properties we minimize the chances of potential errors when you develop your apps.
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
 # Theme
 ## Teal
 ### Primary ![#047F89](https://placehold.it/15/047F89/000000?text=+)
