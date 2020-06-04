@@ -12,9 +12,6 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ### Example usage
 
-
-### Example usage
-
 ```xml
 <dxui:Tag Text="Hello"
           TextColor="White"
