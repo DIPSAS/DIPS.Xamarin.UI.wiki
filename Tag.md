@@ -8,6 +8,11 @@ Source Code can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/m
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Tag/TagPage.xaml)
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
+### Example usage
+
+
 ### Example usage
 
 ```xml
