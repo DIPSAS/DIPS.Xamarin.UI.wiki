@@ -2,6 +2,8 @@ Namespace: ``DIPS.Xamarin.UI.Controls.Content``
 
 A `ContentControl` is a Control to show different DataTemplates based on the current `BindingContext` of the ContentControl.
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
 ### Example usage
 
 ![content_control](https://user-images.githubusercontent.com/1519936/73452443-34398280-436a-11ea-8a92-9de38636daeb.gif)
