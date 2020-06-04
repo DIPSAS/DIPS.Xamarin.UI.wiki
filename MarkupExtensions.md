@@ -1,3 +1,6 @@
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
+
 # StringCase
 
 Converts an `Input` with a `StringCase`. This can be used with static values (like LocalizedStrings).
