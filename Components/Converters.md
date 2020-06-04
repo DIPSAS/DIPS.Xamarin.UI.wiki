@@ -155,5 +155,5 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ### Example usage
 
 ```xml
-<Label Text="{Binding MyString, Converter={dxui:StringCaseConverter StringCase=Upper}}" HorizontalOptions="Start"/>
+<Label Text="{Binding MyString, Converter={dxui:StringCaseConverter StringCase=Upper}}"/>
 ```
