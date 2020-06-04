@@ -7,6 +7,7 @@ The outer `ModalityLayout` will be grayed out and non-clickable when a popup is 
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Popup/PopupPage.xaml)
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
 ### Example usage
 
 We have introduced an `ModalityLayout` that the content that has the target element (`Button`) should be wrapped in. The `ModalityLayout` will be grayed out and non-clickable as long as any popup is present. The popup behaviour content is what will be placed inside the popup. 
