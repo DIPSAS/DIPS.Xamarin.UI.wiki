@@ -7,6 +7,8 @@ This is an wrapped version of the original `DatePicker` from ``Xamarin.Forms``. 
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/DatePicker/DatePickerPage.xaml).
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
 ### Example usage
 
 ```xml
