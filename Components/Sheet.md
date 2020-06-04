@@ -6,8 +6,6 @@ A sheet appears as a card that partially covers the page and can be dragged in a
 ## Getting started
 
 > :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
-### Example usage
-
 
 A sheet needs to live inside of a `ModalityLayout`. The `ModalityLayout` will provide an overlay that is disabled until the modal component closes. It will also add the possibility of tapping the overlay to close the modal component. The `ModalityLayout` should be placed at the root of your page for the best user experience.
 
