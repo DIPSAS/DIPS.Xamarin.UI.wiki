@@ -4,6 +4,8 @@ The `FloatingActionMenu` is an expandable action menu. `MenuButton`'s can be add
 
 # Getting started
 
+> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
+
 The `FloatingActionMenu` needs to live inside of a `ModalityLayout`. The `ModalityLayout` will provide an overlay that is enabled until the menu is closed. It will also add the possibility of tapping the overlay to close the menu. The `ModalityLayout` should be placed at the root of your page for the best user experience. 
 
 ```xml
