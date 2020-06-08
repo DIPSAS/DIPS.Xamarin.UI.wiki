@@ -26,7 +26,7 @@
 
 3. You can now refer the library by doing this in your XAML:
 ```xml
-<dxui:"component">
+<dxui:"desired-component">
 ```
 #### iOS
  In the `AppDelegate.FinishedLaunching()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
