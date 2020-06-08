@@ -11,17 +11,8 @@
 ## API and UI Components Usage
 
 ### Initializing
-You need to initialize the library to make sure the library is not removed by the linker in order to use our API or UI components.
 
-#### iOS
- In the `AppDelegate.FinishedLaunching()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
-- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.iOS/AppDelegate.cs)
-
-### Android
- In the `MainActivity.OnCreate()`, add: `DIPS.Xamarin.UI.Android.Library.Initialize();`
-- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.Android/MainActivity.cs)
-
-### Custom Namespaces
+#### Shared code (PCL):
 > :point_right:  We recommend using custom namespacing to refer our UI components in XAML. This usage section will show you have to use our custom namespace. If you prefer to refer each component through its namespace, then you are free to do that.
 
 1. In your `App.xaml.cs` add `DIPS.Xamarin.UI.Library.Initialize()` in the constructor. 
@@ -37,6 +28,16 @@ You need to initialize the library to make sure the library is not removed by th
 ```xml
 <dxui:"component">
 ```
+
+You need to initialize the library to make sure the library is not removed by the linker in order to use our API or UI components.
+
+#### iOS
+ In the `AppDelegate.FinishedLaunching()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
+- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.iOS/AppDelegate.cs)
+
+#### Android
+ In the `MainActivity.OnCreate()`, add: `DIPS.Xamarin.UI.Android.Library.Initialize();`
+- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.Android/MainActivity.cs)
 
 ### Preview Features
 
