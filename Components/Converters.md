@@ -157,3 +157,15 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <Label Text="{Binding MyString, Converter={dxui:StringCaseConverter StringCase=Upper}}"/>
 ```
+
+## TypeToObjectConverter
+
+Checks the type of the binding against a `Type` and returns a `True` / `False` object accordingly to the type check.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/TypeToObjectConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Frame BackgroundColor="{Binding CurrentTypeClass, Converter={dxui:TypeToObjectConverter Type={x:Type valueconverters:OneTypeClass}, TrueObject=Red, FalseObject=Green}}" />
+```
