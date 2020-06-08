@@ -28,9 +28,6 @@
 ```xml
 <dxui:"component">
 ```
-
-You need to initialize the library to make sure the library is not removed by the linker in order to use our API or UI components.
-
 #### iOS
  In the `AppDelegate.FinishedLaunching()`, add: `DIPS.Xamarin.UI.iOS.Library.Initialize();`
 - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.iOS/AppDelegate.cs)
