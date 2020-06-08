@@ -16,7 +16,7 @@
 > :point_right:  We recommend using custom namespacing to refer our UI components in XAML. This usage section will show you have to use our custom namespace. If you prefer to refer each component through its namespace, then you are free to do that.
 
 1. In your `App.xaml.cs` add `DIPS.Xamarin.UI.Library.Initialize()` in the constructor. 
-  - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml.cs#)
+  - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/c888bbebe71c3cb35debcc793da82de1dcacfcbc/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml.cs#L11)
 
 2. In the desired XAML component add the namespace with a prefix in your namespaces section:
     ```xml
