@@ -34,7 +34,7 @@
 
 #### Android
  In the `MainActivity.OnCreate()`, add: `DIPS.Xamarin.UI.Android.Library.Initialize();`
-- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples.Android/MainActivity.cs)
+- [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/c888bbebe71c3cb35debcc793da82de1dcacfcbc/src/Samples/DIPS.Xamarin.UI.Samples.Android/MainActivity.cs#L31)
 
 ### Preview Features
 
