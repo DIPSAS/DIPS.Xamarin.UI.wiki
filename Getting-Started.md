@@ -22,7 +22,7 @@
     ```xml
     xmlns:dxui="http://dips.xamarin.ui.com"
     ```
-  - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml)
+  - [Example](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/c888bbebe71c3cb35debcc793da82de1dcacfcbc/src/Samples/DIPS.Xamarin.UI.Samples/App.xaml#L6)
 
 3. You can now refer the library by doing this in your XAML:
 ```xml
