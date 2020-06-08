@@ -56,3 +56,12 @@ Calculates the relative position of the value regarding max and min.
 ## GetParentOfType
 
 Gets the parent of a certain type or returns null if no such parent is found above this item.
+
+## FromIdentifier (for all DIPS [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/colors) identifiers)
+
+Returns a Color from it's enum identification
+
+usage : 
+```csharp
+var color = DIPS.Xamarin.UI.Resources.Colors.Theme.Identifier.TealPrimary.FromIdentifier();
+```
