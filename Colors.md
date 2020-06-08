@@ -1,13 +1,6 @@
 # Getting started
 
-1. Include the `DIPS.Xamarin.UI` namespace in to the top of your `XAML`:
-```xml
-<ContentPage ...
-             xmlns:dxui="http://dips.xamarin.ui.com"
-             ...
-             >
-```
-2. Use Colors like so:
+Use Colors like so:
 
 ```xml
 <Frame BackgroundColor="{dxui:DIPSColor Theme=TealPrimary}" />
@@ -19,7 +12,7 @@ or
 
 > :point_right: `DIPS.Xamarin.UI` library does not have anything built in to support changing between dark / light mode. 
 
-> :point_right:  We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With `Static` properties we minimize the chances of potential errors when you develop your apps.
+> :point_right:  We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With the [`DIPSColor` markup extension](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/MarkupExtensions#dipscolor) we minimize the chances of potential errors when you develop your apps.
 
 > :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
 
