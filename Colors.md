@@ -8,6 +8,11 @@
              >
 ```
 2. Use Colors like so:
+
+```xml
+<Frame BackgroundColor="{dxui:DIPSColor Theme=TealPrimary}" />
+```
+or
 ```xml
 <Frame BackgroundColor="{x:Static dxui:Theme.TealPrimary}" /> 
 ```
@@ -24,38 +29,38 @@
 
 > Hex : `#047F89` 
 
-> Resource : `{x:Static dxui:Theme.TealPrimary}`
+> Resource : `{dxui:DIPSColor Theme=TealPrimary}`
 
 ### Primary Light ![#65868F](https://placehold.it/15/65868F/000000?text=+)
 
 > Hex : `#65868F` 
 
-> Resource : `{x:Static dxui:Theme.TealPrimaryLight}`
+> Resource : `{dxui:DIPSColor Theme=TealPrimaryLight}`
 
 ### Primary Air ![#98B2AE](https://placehold.it/15/98B2AE/000000?text=+)
 
 > Hex : `#98B2AE`
 
-> Resource : `{x:Static dxui:Theme.TealPrimaryAir}`
+> Resource : `{dxui:DIPSColor Theme=TealPrimaryAir}`
 
 
 ### Secondary ![#97C8CD](https://placehold.it/15/97C8CD/000000?text=+)
 
 > Hex : `#97C8CD`
 
-> Resource : `{x:Static dxui:Theme.TealSecondary}`
+> Resource : `{dxui:DIPSColor Theme=TealSecondary}`
 
 ### Secondary Light ![#ECF3F4](https://placehold.it/15/ECF3F4/000000?text=+)
 
 > Hex : `#ECF3F4`
 
-> Resource : `{x:Static dxui:Theme.TealSecondaryLight}`
+> Resource : `{dxui:DIPSColor Theme=TealSecondaryLight}`
 
 ### Secondary Air ![#F0F5F7](https://placehold.it/15/F0F5F7/000000?text=+)
 
 > Hex : `#F0F5F7`
 
-> Resource : `{x:Static dxui:Theme.TealSecondaryAir}`
+> Resource : `{dxui:DIPSColor Theme=TealSecondaryAir}`
 
 # Color Palette
 
@@ -65,19 +70,19 @@
 
 > Hex : `#000000`
 
-> Resource : `{x:Static dxui:ColorPalette.Dark}`
+> Resource : `{dxui:DIPSColor ColorPalette=Dark}`
 
 ### Dark Light ![#111111](https://placehold.it/15/111111/000000?text=+)
 
 > Hex : `#111111`
 
-> Resource : `{x:Static dxui:ColorPalette.DarkLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=DarkLight}`
 
 ### Dark Air ![#3B3D3D](https://placehold.it/15/3B3D3D/000000?text=+)
 
 > Hex : `#3B3D3D`
 
-> Resource : `{x:Static dxui:ColorPalette.DarkAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=DarkAir}`
 
 ## Tertiary
 
@@ -85,19 +90,19 @@
 
 > Hex : `#404040`
 
-> Resource : `{x:Static dxui:ColorPalette.Tertiary}`
+> Resource : `{dxui:DIPSColor ColorPalette=Tertiary}`
 
 ### Tertiary Light ![#4A4A4A](https://placehold.it/15/4A4A4A/000000?text=+)
 
 > Hex : `#4A4A4A`
 
-> Resource : `{x:Static dxui:ColorPalette.TertiaryLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=TertiaryLight}`
 
 ### Tertiary Air ![#646464](https://placehold.it/15/646464/000000?text=+)
 
 > Hex : `#646464`
 
-> Resource : `{x:Static dxui:ColorPalette.TertiaryAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=TertiaryAir}`
 
 ## Quaternary
 
@@ -105,19 +110,19 @@
 
 > Hex : `#76797A`
 
-> Resource : `{x:Static dxui:ColorPalette.Quaternary}`
+> Resource : `{dxui:DIPSColor ColorPalette=Quaternary}`
 
 ### Quaternary Light ![#7F7F7F](https://placehold.it/15/7F7F7F/000000?text=+)
 
 > Hex : `#7F7F7F`
 
-> Resource : `{x:Static dxui:ColorPalette.QuaternaryLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=QuaternaryLight}`
 
 ### Quaternary Air ![#8C8C8C](https://placehold.it/15/8C8C8C/000000?text=+)
 
 > Hex : `#8C8C8C`
 
-> Resource : `{x:Static dxui:ColorPalette.QuaternaryAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=QuaternaryAir}`
 
 ## Quinary
 
@@ -125,19 +130,19 @@
 
 > Hex : `#ACACAC`
 
-> Resource : `{x:Static dxui:ColorPalette.Quinary}`
+> Resource : `{dxui:DIPSColor ColorPalette=Quinary}`
 
 ### Quinary Light ![#B2B2B2](https://placehold.it/15/B2B2B2/000000?text=+)
 
 > Hex : `#B2B2B2`
 
-> Resource : `{x:Static dxui:ColorPalette.QuinaryLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=QuinaryLight}`
 
 ### Quinary Air ![#D9D9D9](https://placehold.it/15/D9D9D9/000000?text=+)
 
 > Hex : `#D9D9D9`
 
-> Resource : `{x:Static dxui:ColorPalette.QuinaryAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=QuinaryAir}`
 
 ## Light
 
@@ -145,19 +150,19 @@
 
 > Hex : `#EBEBEB`
 
-> Resource : `{x:Static dxui:ColorPalette.Light}`
+> Resource : `{dxui:DIPSColor ColorPalette=Light}`
 
 ### Light Light ![#F9F9F9](https://placehold.it/15/F9F9F9/000000?text=+)
 
 > Hex : `#F9F9F9`
 
-> Resource : `{x:Static dxui:ColorPalette.LightLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=LightLight}`
 
 ### Light Air ![#FFFFFF](https://placehold.it/15/FFFFFF/000000?text=+)
 
 > Hex : `#FFFFFF`
 
-> Resource : `{x:Static dxui:ColorPalette.LightAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=LightAir}`
 
 ## Accent
 
@@ -165,19 +170,19 @@
 
 > Hex : `#AB69BF`
 
-> Resource : `{x:Static dxui:ColorPalette.Accent}`
+> Resource : `{dxui:DIPSColor ColorPalette=Accent}`
 
 ### Accent Light ![#AB69BF](https://placehold.it/15/AB69BF/000000?text=+)
 
 > Hex : `#D297E3`
 
-> Resource : `{x:Static dxui:ColorPalette.AccentLight}`
+> Resource : `{dxui:DIPSColor ColorPalette=AccentLight}`
 
 ### Accent Air ![#F4DDFA](https://placehold.it/15/F4DDFA/000000?text=+)
 
 > Hex : `#F4DDFA`
 
-> Resource : `{x:Static dxui:ColorPalette.AccentAir}`
+> Resource : `{dxui:DIPSColor ColorPalette=AccentAir}`
 
 # Status Color Palette
 
@@ -187,25 +192,25 @@
 
 > Hex : `#C9524D`
 
-> Resource : `{x:Static dxui:StatusColorPalette.DangerDark}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=DangerDark}`
 
 ### Danger ![#F76D6D](https://placehold.it/15/F76D6D/000000?text=+)
 
 > Hex : `#F76D6D`
 
-> Resource : `{x:Static dxui:StatusColorPalette.Danger}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=Danger}`
 
 ### Danger Light ![#E19D9A](https://placehold.it/15/E19D9A/000000?text=+)
 
 > Hex : `#E19D9A`
 
-> Resource : `{x:Static dxui:StatusColorPalette.DangerLight}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=DangerLight}`
 
 ### Danger Air ![#FFDEDE](https://placehold.it/15/FFDEDE/000000?text=+)
 
 > Hex : `#FFDEDE`
 
-> Resource : `{x:Static dxui:StatusColorPalette.DangerAir}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=DangerAir}`
 
 ## Warning
 
@@ -213,25 +218,25 @@
 
 > Hex : `#D29F0F`
 
-> Resource : `{x:Static dxui:StatusColorPalette.WarningDark}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=WarningDark}`
 
 ### Warning ![#FFDC52](https://placehold.it/15/FFDC52/000000?text=+)
 
 > Hex : `#FFDC52`
 
-> Resource : `{x:Static dxui:StatusColorPalette.Warning}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=Warning}`
 
 ### Warning Light ![#EDD5A6](https://placehold.it/15/EDD5A6/000000?text=+)
 
 > Hex : `#EDD5A6`
 
-> Resource : `{x:Static dxui:StatusColorPalette.WarningLight}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=WarningLight}`
 
 ### Warning Air ![#F3E9BC](https://placehold.it/15/F3E9BC/000000?text=+)
 
 > Hex : `#F3E9BC`
 
-> Resource : `{x:Static dxui:StatusColorPalette.WarningAir}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=WarningAir}`
 
 ## Success
 
@@ -239,25 +244,25 @@
 
 > Hex : `#006700`
 
-> Resource : `{x:Static dxui:StatusColorPalette.SuccessDark}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=SuccessDark}`
 
 ### Success ![#5CB85C](https://placehold.it/15/5CB85C/000000?text=+)
 
 > Hex : `#5CB85C`
 
-> Resource : `{x:Static dxui:StatusColorPalette.Success}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=Success}`
 
 ### Success Light ![#9FD99F](https://placehold.it/15/9FD99F/000000?text=+)
 
 > Hex : `#9FD99F`
 
-> Resource : `{x:Static dxui:StatusColorPalette.SuccessLight}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=SuccessLight}`
 
 ### Success Air ![#CCEBCC](https://placehold.it/15/CCEBCC/000000?text=+)
 
 > Hex : `#CCEBCC`
 
-> Resource : `{x:Static dxui:StatusColorPalette.SuccessAir}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=SuccessAir}`
 
 ## Info
 
@@ -265,25 +270,25 @@
 
 > Hex : `#266B89`
 
-> Resource : `{x:Static dxui:StatusColorPalette.InfoDark}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=InfoDark}`
 
 ### Info ![#337AB7](https://placehold.it/15/337AB7/000000?text=+)
 
 > Hex : `#337AB7`
 
-> Resource : `{x:Static dxui:StatusColorPalette.Info}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=Info}`
 
 ### Info Light ![#7FAFD8](https://placehold.it/15/7FAFD8/000000?text=+)
 
 > Hex : `#7FAFD8`
 
-> Resource : `{x:Static dxui:StatusColorPalette.InfoLight}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=InfoLight}`
 
 ### Info Air ![#C4DBEF](https://placehold.it/15/C4DBEF/000000?text=+)
 
 > Hex : `#C4DBEF`
 
-> Resource : `{x:Static dxui:StatusColorPalette.InfoAir}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=InfoAir}`
 
 ## Idle
 
@@ -291,22 +296,22 @@
 
 > Hex : `#697577`
 
-> Resource : `{x:Static dxui:StatusColorPalette.IdleDark}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=IdleDark}`
 
 ### Idle ![#92A1A3](https://placehold.it/15/92A1A3/000000?text=+)
 
 > Hex : `#92A1A3`
 
-> Resource : `{x:Static dxui:StatusColorPalette.Idle}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=Idle}`
 
 ### Idle Light ![#B1BEBF](https://placehold.it/15/B1BEBF/000000?text=+)
 
 > Hex : `#B1BEBF`
 
-> Resource : `{x:Static dxui:StatusColorPalette.IdleLight}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=IdleLight}`
 
 ### Idle Air ![#D3DDDE](https://placehold.it/15/D3DDDE/000000?text=+)
 
 > Hex : `#D3DDDE`
 
-> Resource : `{x:Static dxui:StatusColorPalette.IdleAir}`
+> Resource : `{dxui:DIPSColor StatusColorPalette=IdleAir}`
