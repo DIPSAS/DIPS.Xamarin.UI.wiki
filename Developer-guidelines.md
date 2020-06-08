@@ -24,7 +24,3 @@ When adding new UI components you should:
 - Comment all public properties. (Build will break if you don't)
 - When creating it, add an sample in the [samples](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples) app.
     - Follow the same namespace that you added the code to.
-
-When it's merged:
-- Add a wiki post and add a link to it in the sidebar. 
-- If you are not a part of our internal team: Clone the wiki : https://github.com/DIPSAS/DIPS.Xamarin.UI.wiki.git
