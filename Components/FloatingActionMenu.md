@@ -146,6 +146,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `FontSize` | The font size of the text in the button. | | `12` |
 | `TitleFontSize` | The font size of the title. | | `12` |
 | `IsEnabled` | Disables the button command. | | `true` |
+| `IsVisible` | Toggles visibility of the button. Re-arranges the other buttons in the menu if necessary. | | `true` |
 | `FontFamily` | The font family of the text in the button and the title. | | |
 | `Text` | The text in the button. | | |
 | `TextColor` | The color of the text in the button. | | `Black` |
