@@ -4,8 +4,6 @@ The `FloatingActionMenu` is an expandable action menu. `MenuButton`'s can be add
 
 # Getting started
 
-> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started) 
-
 The `FloatingActionMenu` needs to live inside of a `ModalityLayout`. The `ModalityLayout` will provide an overlay that is enabled until the menu is closed. It will also add the possibility of tapping the overlay to close the menu. The `ModalityLayout` should be placed at the root of your page for the best user experience. 
 
 ```xml
@@ -159,16 +157,18 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `TitleFontFamily` | Font family of the title. | | |
 | `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
 
-## Properties `MenuBadge`
-| Property | Explanation | Remarks | default value |
-|---------------|---------------|---------------|---------------|
-| `BadgeFontFamily` | The `FontFamily` of the text in the badge | This is a bindable property | `Null` |
-
 ## Preview Features
-
-Pass the `String Identifier` value to `EnableFeature()`.
 
 *Available preview features* 
 | Feature | Description | Property | String Identifier | 
 | --- | --- | --- | --- |
-| `MenuButtonBadgeAnimation` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. | `MenuButtonBadgeAnimation` | `"MenuButtonBadgeAnimation"` |
+| `MenuButtonAnimations` | Adds two animations to the `MenuButton` badge: When the `IsBadgeVisible` property changes to `true` and when the `BadgeCount` property changes. Also adds an animation when a `MenuButton`'s `IsVisible` property is toggled. | `MenuButtonAnimations` | `"MenuButtonAnimations"` | 
+
+Example:
+```csharp
+// Do this:
+  Library.PreviewFeatures.MenuButtonAnimations = true;
+
+// OR this:
+  Library.PreviewFeatures.EnableFeature("MenuButtonAnimations");
+```
