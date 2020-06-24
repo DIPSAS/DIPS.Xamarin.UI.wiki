@@ -32,7 +32,7 @@ If you want the user to be able to click something inside of the popup to close 
                 </Button.Behaviors>
             </Button>
     ...
-    </popup:ModalityLayout>
+    </dxui:ModalityLayout>
 ```
 
 > :point_right:  You can add more view elements with popup behaviours inside the same `ModalityLayout`.
