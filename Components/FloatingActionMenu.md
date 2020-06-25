@@ -83,8 +83,6 @@ Customization of a `MenuButton`:
 
 ![image](https://user-images.githubusercontent.com/22314146/74728453-13ff3400-5243-11ea-8593-0e89d261488c.png)
 
-The title and the text inside the button shares the `FontFamily`.
-
 ## Positioning
 
 Valid values between 0-1. Will position the menu relative to the width and height of the `ModalityLayout` using proportional values. Values of 1 will put the menu at the bottom right corner of the `ModalityLayout`. The only supported direction of animation is up and there are no checks to stop the animation moving the buttons off the screen. 
@@ -147,7 +145,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `TitleFontSize` | The font size of the title. | | `12` |
 | `IsEnabled` | Disables the button command. | | `true` |
 | `IsVisible` | Toggles visibility of the button. Re-arranges the other buttons in the menu if necessary. | | `true` |
-| `FontFamily` | The font family of the text in the button and the title. | | |
+| `FontFamily` | The font family of the text in the button. | | |
 | `Text` | The text in the button. | | |
 | `TextColor` | The color of the text in the button. | | `Black` |
 | `TitleTextColor` | The color of the text in the title. | | |
