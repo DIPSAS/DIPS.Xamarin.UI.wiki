@@ -169,3 +169,25 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <Frame BackgroundColor="{Binding CurrentTypeClass, Converter={dxui:TypeToObjectConverter Type={x:Type valueconverters:OneTypeClass}, TrueObject=Red, FalseObject=Green}}" />
 ```
+
+## LogicalExpressionConverter
+
+Converter that takes multiple boolean inputs, runs it through a `LogicalGate` and returns a `True`/`FalseObject`.
+
+> 👉  If `True`/`FalseObject` is not set, it will return `true` / `false`
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/MultiValueConverters/LogicalExpressionConverterPage.xaml)
+
+### Example usage
+
+```xml
+<Label Text="MyText">
+    <Label.IsVisible>
+        <MultiBinding Converter="{dxui:LogicalExpressionConverter
+                                    LogicalGate=Or}">
+            <Binding Path="LogicalProperty" />
+            <Binding Path="SomeOtherLogicalProperty" />
+        </MultiBinding>
+    </Label.IsVisible>
+</Label>
+```
