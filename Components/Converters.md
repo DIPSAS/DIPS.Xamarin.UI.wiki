@@ -185,8 +185,8 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
     <Label.IsVisible>
         <MultiBinding Converter="{dxui:LogicalExpressionConverter
                                     LogicalGate=Or}">
-            <Binding Path="LogicalProperty" />
-            <Binding Path="SomeOtherLogicalProperty" />
+            <Binding Path="SomeBoolProperty" />
+            <Binding Path="SomeOtherBoolProperty" />
         </MultiBinding>
     </Label.IsVisible>
 </Label>
