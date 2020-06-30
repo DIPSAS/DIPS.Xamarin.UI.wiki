@@ -191,3 +191,50 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
     </Label.IsVisible>
 </Label>
 ```
+
+### LogicalGate
+These are the different options for logical gates:
+#### And (default) 
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 0      |
+| 1 | 0 | 0      |
+| 0 | 1 | 0      |
+| 1 | 1 | 1      |
+#### Nand
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 1      |
+| 1 | 0 | 1      |
+| 0 | 1 | 1      |
+| 1 | 1 | 0      |
+#### Or
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 0      |
+| 1 | 0 | 1      |
+| 0 | 1 | 1      |
+| 1 | 1 | 1      |
+#### Nor
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 1      |
+| 1 | 0 | 0      |
+| 0 | 1 | 0      |
+| 1 | 1 | 0      |
+#### Xor
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 0      |
+| 1 | 0 | 1      |
+| 0 | 1 | 1      |
+| 1 | 1 | 0      |
+#### Xand
+| A | B | Output |
+|---|---|--------|
+| 0 | 0 | 1      |
+| 1 | 0 | 0      |
+| 0 | 1 | 0      |
+| 1 | 1 | 1      |
+
+
