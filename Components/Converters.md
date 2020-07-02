@@ -255,24 +255,24 @@ This can be achieved by using this converter to set a separator for each item bu
 <StackLayout x:Name="ItemsStackLayout"
             BindableLayout.ItemsSource="{Binding Items}"
             Orientation="Vertical">
-            <BindableLayout.ItemTemplate>
-                <DataTemplate x:DataType="{x:Type x:String}">
-                    <StackLayout Margin="15,0,0,0">
-                        <Label Text="{Binding .}"/>
-                        <BoxView HeightRequest="1"
-                                Color="Black">
-                            <BoxView.IsVisible>
-                                <MultiBinding Converter="{dxui:PositionInListConverter Position=Last, Inverted=True}">
-                                    <Binding /> <!-- The item -->
-                                    <Binding Path="BindingContext.Items"
-                                            Source="{x:Reference ItemsStackLayout}"/> <!-- The list -->
-                                </MultiBinding>
-                            </BoxView.IsVisible>
-                        </BoxView>
-                    </StackLayout>
-                </DataTemplate>
-            </BindableLayout.ItemTemplate>
-        </StackLayout>
+    <BindableLayout.ItemTemplate>
+        <DataTemplate x:DataType="{x:Type x:String}">
+            <StackLayout Margin="15,0,0,0">
+                <Label Text="{Binding .}"/>
+                <BoxView HeightRequest="1"
+                        Color="Black">
+                    <BoxView.IsVisible>
+                        <MultiBinding Converter="{dxui:PositionInListConverter Position=Last, Inverted=True}">
+                            <Binding /> <!-- The item -->
+                            <Binding Path="BindingContext.Items"
+                                    Source="{x:Reference ItemsStackLayout}"/> <!-- The list -->
+                        </MultiBinding>
+                    </BoxView.IsVisible>
+                </BoxView>
+            </StackLayout>
+        </DataTemplate>
+    </BindableLayout.ItemTemplate>
+</StackLayout>
 ```
 > In this example we are using the `Inverted` property to make sure it returns `true` for all items except the `Last` item.
 
