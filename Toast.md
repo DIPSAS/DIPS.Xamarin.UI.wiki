@@ -72,12 +72,12 @@ var options = new ToastOptions {
         // something
         await Toast.Current.CloseToastAsync();
     },
-    DisplayAnimation = toastView =>
+    DisplayAnimation = toast =>
     {
-        toastView.TranslationY -= 50;
-        return toastView.TranslateTo(0, toastView.TranslationY + 50, 500, Easing.Linear);
+        toast.TranslationY -= 50;
+        return toast.TranslateTo(0, toast.TranslationY + 50, 500, Easing.Linear);
     },
-    CloseAnimation = toastView => toastView.TranslateTo(0, -(toastView.TranslationY + 50), 500, Easing.Linear),
+    CloseAnimation = toast => toast.TranslateTo(0, -(toast.TranslationY + 50), 500, Easing.Linear),
     HideToastIn = 5000
 };
 
