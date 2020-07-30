@@ -20,7 +20,7 @@ Import the Toast control with the following using statement,
 
 #### Initialize the Toast
 
-First, the Toast control should be `Initialized` in the `App.xaml.cs` file.
+First, the Toast control should be `Initialized`. It is ideal to do it in the `App.xaml.cs` file.
 
 ```C#
 public App()
