@@ -91,8 +91,8 @@ var layout = new ToastLayout {
     LineBreakMode = LineBreakMode.TailTruncation,
     MaxLines = 2,
     Padding = new Thickness(20, 10),
-    TextColor = Color.White,
-    PositionY = 20
+    PositionY = 20,
+    TextColor = Color.White
 };
 
 Toast.Current.DisplayToastAsync("Hello World!", options, layout);
