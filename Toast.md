@@ -16,7 +16,9 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 Import the Toast control with the following using statement,
 
-`using DIPS.Xamarin.UI.Controls.Toast;`
+```C#
+using DIPS.Xamarin.UI.Controls.Toast;
+```
 
 #### Initialize the Toast
 
@@ -49,7 +51,9 @@ Toast.Current.DisplayToastAsync(title, options, layout);
 
 in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
 
-`Toast.Current.DisplayToastAsync(title);`
+```C#
+Toast.Current.DisplayToastAsync(title);
+```
 
 This will display the Toast with the given text in default settings.
 
