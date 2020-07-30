@@ -82,8 +82,8 @@ On Android
 | Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
 |`ToastAction`| Performs action on tapping the toast | Will override closing the toast on tapping | Closing the toast action |
-|`DisplayAnimation`| Animation on displaying the Toast |  | Fading-In in 250 ms |
-|`CloseAnimation`| Animation on closing the Toast |  | Fading-Out in 250 ms |
+|`DisplayAnimation`| Animation on displaying the Toast | Value in milliseconds | Fading-In in 250 ms |
+|`CloseAnimation`| Animation on closing the Toast | Value in milliseconds | Fading-Out in 250 ms |
 |`HideToastIn`| Hide the toast automatically after the given milliseconds | If value is 0, toast won't be hidden automatically | 3000 |
 
 ### `ToastLayout` Properties
@@ -100,4 +100,4 @@ On Android
 |`MaxLines`| Maximum lines for the Toast view text |  | 1 |
 |`Padding`| Margin between text and Toast view border |  | 8 |
 |`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |
-|`YPosition`| The vertical positioning of the toast from the Navigation Bar in device pixels |  | 10 |
+|`YPosition`| The vertical positioning of the toast from the Navigation Bar in device pixels | Value in device pixels | 10 |
