@@ -36,7 +36,7 @@ public App()
 
 The `DisplayToast` method displays the Toast in the currently Active page. This method has two overloads.
 
-Both methods intake a `string`, which will be the displayed `Text`. `ToastOptions` is used to set the basic options for the Toast and `ToastLayout` is used to define the layout of the Toast.
+Both methods intake a `string`, which will be the displayed **Text**. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast/_edit#toastoptions-properties) is used to set the basic options for the Toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast/_edit#toastlayout-properties) is used to define the layout of the Toast.
 
 The first overload is,
 
@@ -61,10 +61,6 @@ The following method simply closes the toast on screen.
 Toast.Current.CloseToastAsync();
 ```
 
-#### ToastOptions
-
-
-
 ### Look and feel
 
 On iOS
@@ -75,9 +71,33 @@ On Android
 
 
 
-### Properties
+### `Toast` Properties
 
-| Property | Explanation | Remarks | default value |
+| Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
 |`Current`| A `static` property holding an active `Toast` instance | This is a `static` property | `new Toast()` |
 
+### `ToastOptions` Properties
+
+| Property | Explanation | Remarks | Default value |
+|----------|-------------|---------|---------------|
+|`ToastAction`| Performs action on tapping the toast | Will override closing the toast on tapping | Closing the toast action |
+|`DisplayAnimation`| Animation on displaying the Toast |  | Fading-In in 250 ms |
+|`CloseAnimation`| Animation on closing the Toast |  | Fading-Out in 250 ms |
+|`HideToastIn`| Hide the toast automatically after the given milliseconds | If value is 0, toast won't be hidden automatically | 3000 |
+
+### `ToastLayout` Properties
+
+| Property | Explanation | Remarks | Default value |
+|----------|-------------|---------|---------------|
+|`BackgroundColor`| Gets or sets the color which will fill the background of the Toast |  | [Color.Black](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.black?view=xamarin-forms) |
+|`CornerRadius`| Gets or sets the corner radius of the Toast |  | 8 |
+|`FontFamily`| Gets or sets the font family to which the font for the Toast belongs |  | `Null` |
+|`FontSize`| Gets or sets the size of the font for the Toast |  | 11 |
+|`LineBreakMode`| Gets or sets the LineBreakMode for the Toast |  | [LineBreakMode.TailTruncation](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.linebreakmode?view=xamarin-forms) |
+|`HasShadow`| Gets or sets a flag indicating if the Toast has a shadow displayed |  | `False` |
+|`HorizontalMargin`| The left and right margins of the Toast control in device pixels |  | 10 |
+|`MaxLines`| Maximum lines for the Toast view text |  | 1 |
+|`Padding`| Margin between text and Toast view border |  | 8 |
+|`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |
+|`YPosition`| The vertical positioning of the toast from the Navigation Bar in device pixels |  | 10 |
