@@ -144,5 +144,5 @@ On Android
 |`HorizontalMargin`| The left and right margins of the Toast control in device pixels |  | 10 |
 |`MaxLines`| Maximum lines for the Toast view text |  | 1 |
 |`Padding`| Margin between text and Toast view border |  | 8 |
-|`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |
 |`PositionY`| The vertical positioning of the toast from the Navigation Bar in device pixels | Value in device pixels | 10 |
+|`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |
