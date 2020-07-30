@@ -44,13 +44,19 @@ The first overload is,
 var options = new ToastOptions();
 var layout = new ToastLayout();
 
-Toast.Current.DisplayToastAsync(title, options, layout));
+Toast.Current.DisplayToastAsync(title, options, layout);
 ```
 
-you can also display the toast using the other overloaded method,
+in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
+
+`Toast.Current.DisplayToastAsync(title);`
+
+This will display the Toast with the given text in default settings.
+
+You can also display the toast using another overloaded method,
 
 ```C#
-Toast.Current.DisplayToastAsync(title, options => { }, layout => { }));
+Toast.Current.DisplayToastAsync(title, options => { }, layout => { });
 ```
 
 #### Close the Toast
