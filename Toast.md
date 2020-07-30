@@ -44,13 +44,13 @@ The first overload is,
 var options = new ToastOptions();
 var layout = new ToastLayout();
 
-Toast.Current.DisplayToast(title, options, layout));
+Toast.Current.DisplayToastAsync(title, options, layout));
 ```
 
 you can also display the toast using the other overloaded method,
 
 ```C#
-Toast.Current.DisplayToast(title, options => { }, layout => { }));
+Toast.Current.DisplayToastAsync(title, options => { }, layout => { }));
 ```
 
 #### Close the Toast
@@ -58,7 +58,7 @@ Toast.Current.DisplayToast(title, options => { }, layout => { }));
 The following method simply closes the toast on screen.
 
 ```C#
-Toast.Current.CloseToast();
+Toast.Current.CloseToastAsync();
 ```
 
 #### ToastOptions
