@@ -92,7 +92,7 @@ var layout = new ToastLayout {
     MaxLines = 2,
     Padding = new Thickness(20, 10),
     TextColor = Color.White,
-    YPosition = 20
+    PositionY = 20
 };
 
 Toast.Current.DisplayToastAsync("Hello World!", options, layout);
@@ -145,4 +145,4 @@ On Android
 |`MaxLines`| Maximum lines for the Toast view text |  | 1 |
 |`Padding`| Margin between text and Toast view border |  | 8 |
 |`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |
-|`YPosition`| The vertical positioning of the toast from the Navigation Bar in device pixels | Value in device pixels | 10 |
+|`PositionY`| The vertical positioning of the toast from the Navigation Bar in device pixels | Value in device pixels | 10 |
