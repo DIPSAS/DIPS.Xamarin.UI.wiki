@@ -46,13 +46,13 @@ The first overload is,
 var options = new ToastOptions();
 var layout = new ToastLayout();
 
-Toast.Current.DisplayToastAsync(title, options, layout);
+Toast.Current.DisplayToastAsync("Hello World!", options, layout);
 ```
 
 in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
 
 ```C#
-Toast.Current.DisplayToastAsync(title);
+Toast.Current.DisplayToastAsync("Hello World!");
 ```
 
 This will display the Toast with the given text in default settings.
@@ -60,7 +60,42 @@ This will display the Toast with the given text in default settings.
 You can also display the toast using another overloaded method,
 
 ```C#
-Toast.Current.DisplayToastAsync(title, options => { }, layout => { });
+Toast.Current.DisplayToastAsync("Hello World!", options => { }, layout => { });
+```
+
+This is a complete example of displaying the Toast,
+
+```C#
+var options = new ToastOptions {
+    ToastAction = async () =>
+    {
+        // something
+        await Toast.Current.CloseToastAsync();
+    },
+    DisplayAnimation = toastView =>
+    {
+        toastView.TranslationY -= 50;
+        return toastView.TranslateTo(0, toastView.TranslationY + 50, 500, Easing.Linear);
+    },
+    CloseAnimation = toastView => toastView.TranslateTo(0, -(toastView.TranslationY + 50), 500, Easing.Linear),
+    HideToastIn = 5000
+};
+
+var layout = new ToastLayout {
+    BackgroundColor = Color.DodgerBlue,
+    CornerRadius = 10,
+    FontFamily = "Arial",
+    FontSize = 12,
+    HasShadow = true,
+    HorizontalMargin = 25,
+    LineBreakMode = LineBreakMode.TailTruncation,
+    MaxLines = 2,
+    Padding = new Thickness(20, 10),
+    TextColor = Color.White,
+    YPosition = 20
+};
+
+Toast.Current.DisplayToastAsync("Hello World!", options, layout);
 ```
 
 #### Close the Toast
