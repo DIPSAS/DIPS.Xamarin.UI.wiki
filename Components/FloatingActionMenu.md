@@ -56,8 +56,7 @@ Customization of the expand button is done with properties on the `FloatingActio
                                       ExpandButtonBackgroundColor="CadetBlue"
                                       ExpandButtonText="Open"
                                       ExpandButtonFontSize="12"
-                                      ExpandButtonTextColor="Azure"
-                                      ExpandButtonFontFamily="">
+                                      ExpandButtonTextColor="Azure">
 
 ```
 
@@ -71,7 +70,7 @@ The size of the menu buttons will be the same as the expand button. Set with the
 Customization of a `MenuButton`:
 
 ```xml
-    <dxui:MenuButton BackgroundColor="CornflowerBlue"
+       <dxui:MenuButton BackgroundColor="CornflowerBlue"
                         Text="Icon"
                         TextColor="GreenYellow"
                         FontSize="14"
@@ -82,6 +81,42 @@ Customization of a `MenuButton`:
 ```
 
 ![image](https://user-images.githubusercontent.com/22314146/74728453-13ff3400-5243-11ea-8593-0e89d261488c.png)
+
+### Button content
+
+Font icons can be added to both type of buttons by setting either the `ExpandButtonFontFamily` and `ExpandButtonText` properties for the expand button
+
+```xml
+            <dxui:FloatingActionMenuBehaviour ExpandButtonText="<someglyph>"
+                                              ExpandButtonFontFamily="<fontfile>">
+```
+                                            
+
+ and/or the `FontFamily` and `Text` properties for the menu button. 
+
+ ```xml
+                 <dxui:MenuButton FontFamily="<fontfile>"
+                                  Text="<someglyph>"/>
+ ``` 
+
+There are also support for images by using the `Source` property.
+
+```xml
+            <dxui:FloatingActionMenuBehaviour Source="<path or url>">
+```
+ ```xml
+                 <dxui:MenuButton Source="<path or url>"/>
+ ``` 
+
+![image](https://user-images.githubusercontent.com/22314146/89030869-a6971980-d331-11ea-8895-4eedbfa98f25.png)
+
+
+This property is bound to the native `Source` property of a Xamarin.Forms `ImageButton` and therefore supports url's, paths, etc.
+
+When `Source` is set the other text and font properties on the buttons will have no effect(`FontSize`, `Text`, etc). Set the `Source` property to `string.Empty` to disable it(default behaviour).
+
+Aspect of image defaults to `AspectFit`.
+
 
 ## Positioning
 
@@ -104,6 +139,35 @@ Use the `IsEnabled` property to change the behaviour of the menu button. When di
 A disabled button: 
 
 ![image](https://user-images.githubusercontent.com/22314146/74729235-6856e380-5244-11ea-87e0-099c18dde238.png)
+
+## Menubutton visibility
+
+If `IsVisible` is changed on a menu button the remaining buttons will adjust their position if needed. Re-positioning can be animated, see [Preview Features](#preview-features)
+
+![image](https://user-images.githubusercontent.com/22314146/89031364-a5b2b780-d332-11ea-949b-dc5633f40bce.png)
+
+![image](https://user-images.githubusercontent.com/22314146/89031351-9c294f80-d332-11ea-9aab-f06cbaf3c329.png)
+
+## Menubutton Badge
+
+Set these properties to enable a badge on the menubutton:
+
+```xml
+                <dxui:MenuButton 
+                                 IsBadgeVisible="{Binding ShowBadge}"
+                                 BadgeColor="{Binding BadgeColor}"
+                                 BadgeCount="{Binding BadgeCounter}"/>
+```
+
+![image](https://user-images.githubusercontent.com/22314146/89031578-0b9f3f00-d333-11ea-8b30-9bd9d8506e8a.png)
+
+Currently only proper support for one badge in a menu as the badge will be placed on top of the expand button when the menu is closed. 
+
+![image](https://user-images.githubusercontent.com/22314146/89031747-6173e700-d333-11ea-9ad0-6318049edebf.png)
+
+Max integer of badge is 99. Higher will display as `99+`. 
+
+If you want a small animation when `BadgeCount` changes, see [Preview Features](#preview-features).
 
 ## Bindingcontext
 
