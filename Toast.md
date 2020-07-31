@@ -108,13 +108,13 @@ Toast.Current.CloseToastAsync();
 
 ### Look and feel
 
-On iOS
+#### On iOS
 
+![toast_ios_demo](https://user-images.githubusercontent.com/8718745/89001526-18fb0000-d318-11ea-83d3-1f0fccc7f0bb.gif)
 
+#### On Android
 
-On Android
-
-
+![toast_droid_demo](https://user-images.githubusercontent.com/8718745/89001568-3af48280-d318-11ea-96fc-1c1671c5fea5.gif)
 
 ### `Toast` Properties
 
