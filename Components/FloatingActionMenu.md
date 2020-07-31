@@ -45,6 +45,16 @@ Programatically the menu can be closed or opened by binding to `IsOpen`.
     </dxui:FloatingActionMenuBehaviour>
 ```
 
+## Positioning
+
+Valid values between 0-1. Will position the menu relative to the width and height of the `ModalityLayout` using proportional values. Values of 1 will put the menu at the bottom right corner of the `ModalityLayout`. The only supported direction of animation is up and there are no checks to stop the animation moving the buttons off the screen. 
+
+```xml
+    <dxui:FloatingActionMenuBehaviour XPosition=".9"
+                                      YPosition=".9">
+
+```
+
 ## Customization
 
 ### Expand button
@@ -116,17 +126,6 @@ This property is bound to the native `Source` property of a Xamarin.Forms `Image
 When `Source` is set the other text and font properties on the buttons will have no effect(`FontSize`, `Text`, etc). Set the `Source` property to `string.Empty` to disable it(default behaviour).
 
 Aspect of image defaults to `AspectFit`.
-
-
-## Positioning
-
-Valid values between 0-1. Will position the menu relative to the width and height of the `ModalityLayout` using proportional values. Values of 1 will put the menu at the bottom right corner of the `ModalityLayout`. The only supported direction of animation is up and there are no checks to stop the animation moving the buttons off the screen. 
-
-```xml
-    <dxui:FloatingActionMenuBehaviour XPosition=".9"
-                                      YPosition=".9">
-
-```
 
 ## Disable/Enable a menubutton
 
