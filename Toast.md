@@ -16,7 +16,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ### Example usage
 
-Import the Toast control with the following using statement,
+Import the Toast control with the following using statement:
 
 ```C#
 using DIPS.Xamarin.UI.Controls.Toast;
