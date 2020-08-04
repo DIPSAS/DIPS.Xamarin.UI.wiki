@@ -199,6 +199,7 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `OnAfterClose` | Event that is raised after closing animation completes. | | |
 | `OnAfterCloseCommand` | Command that is executed after closing animation completes. | | |
 | `OnAfterCloseCommandParameter` | The parameter passed to `OnAfterClose    Command`. | | `null`|
+| `Source` | The source of the image in the expand button. | Can be a URL or a file path, anything a Xamarin.Forms ImageButton can use. Other properties regarding fonts and texts will be ignored if this is not its default value. | `string.Empty` |
 
 ## Properties `MenuButton`
 
@@ -218,6 +219,11 @@ The control inherits the bindingcontext of the `ModalityLayout`.
 | `Title` | The text of the title next to the button. | | | 
 | `TitleFontFamily` | Font family of the title. | | |
 | `CloseOnOverlayTapped` | Determines if the modality component should close when the overlay is tapped.  || true|
+| `Source` | The source of the image in the expand button. | Can be a URL or a file path, anything a Xamarin.Forms ImageButton can use. Other properties regarding fonts and texts will be ignored if this is not its default value. | `string.Empty` |
+| `IsBadgeVisible` | Toggles a badge on the button. | | `false` |
+| `BadgeColor` | Badge color. | | `White` |
+| `BadgeCount` | Contents of badge | Badge size does not scale with contents so support is limited for now. | `0` |
+
 
 ## Preview Features
 
