@@ -1,5 +1,3 @@
-## Toast Control
-
 Namespace: `DIPS.Xamarin.UI.Controls.Toast`
 
 A Toast view appears over the active page. Commonly used to give feedback to users of certain activities. The user can also interact with the Toast.
