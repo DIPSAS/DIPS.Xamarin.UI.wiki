@@ -22,22 +22,6 @@ Import the Toast control with the following using statement:
 using DIPS.Xamarin.UI.Controls.Toast;
 ```
 
-#### Initialize the Toast
-
-First, the Toast control should be `Initialized`. It is ideal to do it in the `App.xaml.cs` file.
-
-```C#
-public App()
-{
-    InitializeComponent();
-    // some code
-    Toast.Current.Initialize();
-    // some code
-}
-```
-
-> :point_right: `Initialize` will not be needed in most cases, however if the Toast is hiding the underlying content, you have to invoke `Initialize`.
-
 #### Display the Toast
 
 The `DisplayToast` method displays the Toast in the currently Active page. This method has two overloads.
@@ -50,13 +34,13 @@ The first overload is,
 var options = new ToastOptions();
 var layout = new ToastLayout();
 
-Toast.Current.DisplayToast("Hello World!", options, layout);
+Toast.DisplayToast("Hello World!", options, layout);
 ```
 
 in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
 
 ```C#
-Toast.Current.DisplayToast("Hello World!");
+Toast.DisplayToast("Hello World!");
 ```
 
 This will display the Toast with the given text in default settings.
@@ -64,7 +48,7 @@ This will display the Toast with the given text in default settings.
 You can also display the toast using another overloaded method,
 
 ```C#
-Toast.Current.DisplayToast("Hello World!", options => { }, layout => { });
+Toast.DisplayToast("Hello World!", options => { }, layout => { });
 ```
 
 This is a complete example of displaying the Toast,
@@ -74,7 +58,7 @@ var options = new ToastOptions {
     ToastAction = async () =>
     {
         // something
-        await Toast.Current.HideToast();
+        await Toast.HideToast();
     },
     DisplayAnimation = toast =>
     {
@@ -99,7 +83,7 @@ var layout = new ToastLayout {
     TextColor = Color.White
 };
 
-Toast.Current.DisplayToast("Hello World!", options, layout);
+Toast.DisplayToast("Hello World!", options, layout);
 ```
 
 #### Hide the Toast
@@ -107,7 +91,7 @@ Toast.Current.DisplayToast("Hello World!", options, layout);
 The following method simply hides the Toast displaying on the active Page.
 
 ```C#
-Toast.Current.HideToast();
+Toast.HideToast();
 ```
 
 ### Look and feel
