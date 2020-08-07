@@ -115,8 +115,8 @@ Toast.HideToast();
 | Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
 |`ToastAction`| Performs action on tapping the toast | Will override closing the toast on tapping | Closing the toast action |
-|`OnBeforeDisplayingToast`| Create an animation on displaying the Toast | Value in milliseconds | Fading-In in 250 ms |
-|`OnBeforeHidingToast`| Create an animation on closing the Toast | Value in milliseconds | Fading-Out in 250 ms |
+|`OnBeforeDisplayingToast`| Triggered just before displaying the Toast | Can use to define a displaying animation. Value in milliseconds | Fading-In in 250 ms |
+|`OnBeforeHidingToast`| Triggered just before hiding the Toast | Can use to define a hiding animation. Value in milliseconds | Fading-Out in 250 ms |
 |`Duration`| Hide the toast automatically after the given milliseconds | If value is negative (`<0`), the Toast won't hide automatically | 3000 |
 
 ### `ToastLayout` Properties
