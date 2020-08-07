@@ -22,9 +22,9 @@ using DIPS.Xamarin.UI.Controls.Toast;
 
 #### Display the Toast
 
-The `DisplayToast` method displays the Toast in the currently Active page. This method has two overloads.
+The `DisplayToast` method displays the Toast in the current page. This method has two overloads.
 
-Both methods intake a `string`, which will be the displayed **Text**. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastoptions-properties) is used to set the basic options for the Toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastlayout-properties) is used to define the layout of the Toast.
+Both methods takes a `string`, which will be the displayed `Text`. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastoptions-properties) is used to set the basic options for the toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastlayout-properties) is used to define the layout of the toast.
 
 The first overload is,
 
@@ -35,7 +35,9 @@ var layout = new ToastLayout();
 Toast.DisplayToast("Hello World!", options, layout);
 ```
 
-in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
+in here, `options` and `layout` are optional parameters. 
+
+The toast can also be displayed via,
 
 ```C#
 Toast.DisplayToast("Hello World!");
@@ -43,7 +45,7 @@ Toast.DisplayToast("Hello World!");
 
 This will display the Toast with the given text in default settings.
 
-You can also display the toast using another overloaded method,
+You can also display the toast using another overload method,
 
 ```C#
 Toast.DisplayToast("Hello World!", options => { }, layout => { });
