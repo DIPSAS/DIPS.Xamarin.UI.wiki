@@ -6,8 +6,6 @@ Only one Toast will be displayed at a given time in the active page. If a toast 
 
 The displaying Toast will hide when moving away from the active Page.
 
-Source Code can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/DIPS.Xamarin.UI/Controls/Toast)
-
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Toast/ToastPage.xaml)
 
 > :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
