@@ -74,7 +74,7 @@ Or bind it to the sheet behavior
 ```xml
 <ContentPage
     ...
-    NavigationPage.HasBacHasNavigationBarkButton="{Binding Source{x:reference Sheet}, Path=IsOpen}"
+    NavigationPage.HasNavigationBar="{Binding Source{x:reference Sheet}, Path=IsOpen}"
     >
         ...
         <dxui:SheetBehavior x:Name="Sheet" ... >
