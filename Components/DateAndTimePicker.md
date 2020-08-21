@@ -41,6 +41,8 @@ SetTodayDateCommand = new Command(() =>
             });
 ```
 
+The button will appear in the left side of the date picker / toolbar and when the user taps it the command will get executed and the date picker will disappear. 
+
 #### Android :
 ![image](https://user-images.githubusercontent.com/2527084/90884864-d83f5580-e3b0-11ea-8e12-42f3cb6c084a.png)
 
