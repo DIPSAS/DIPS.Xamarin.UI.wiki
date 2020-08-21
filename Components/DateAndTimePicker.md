@@ -54,8 +54,8 @@ The default behavior of a `DatePicker` on iOS is to set `Date` when the value ch
 The library consumer have to set `DateChangedStrategyiOS = WhenDone` like so:
 ```xml
 <dxui:DatePicker Date="{Binding Date}"
-                     DateChangedStrategyiOS="WhenDone"
-                     />
+                 DateChangedStrategyiOS="WhenDone"
+                 />
 ```
 
 ### Properties
