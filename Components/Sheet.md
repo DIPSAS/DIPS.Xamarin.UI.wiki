@@ -19,7 +19,11 @@ In your XAML page, add the following:
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior>
-        <!-- sheet content goes here -->
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -43,7 +47,11 @@ To open a sheet, set the `IsOpen` property to `True`.
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-        <!-- sheet content goes here -->
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -55,14 +63,20 @@ To open a sheet, set the `IsOpen` property to `True`.
 
 ## Adding content to the sheet
 
-Content of the sheet can be set by setting the `SheetContent` property, which is the default `ContentProperty` of the behavior. This means that you can add the content directly inside of the `SheetBehavior` tags.
+Content of the sheet can be set by creating a `DataTemplate` and setting the `SheetContentTemplate` property.
+
+> 👉 You can also use the `SheetContent` property to set the view, this is the non-lazy approach.
 
 ```xml
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-            <!-- sheet content goes here -->
-            <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -82,8 +96,12 @@ The sheet's alignment can be changed by setting the `Alignment` property.
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
                             Alignment="Top" >
-        <!-- sheet content goes here -->
-        <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -105,8 +123,12 @@ Another exception is if the consumer of the API has set the `Position` property.
                             Position="0.5"
                             MinPosition="0.4"
                             MaxPosition="0.7">
-            <!-- sheet content goes here -->
-            <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -128,8 +150,12 @@ The sheet can be dragged by setting the `IsDraggable` to `True`.
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
                             IsDraggable="True" >
-        <!-- sheet content goes here -->
-        <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -149,12 +175,16 @@ The content of the sheet might have some kind of view element that should close 
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-            <!-- sheet content goes here -->
-            <StackLayout>
-                <Label Text="This is the sheet content" />
-                <Button Text="Press to close"
-                        dxui:Modality.CloseOnClick="True" />
-            </StackLayout>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <StackLayout>
+                        <Label Text="This is the sheet content" />
+                        <Button Text="Press to close"
+                                dxui:Modality.CloseOnClick="True" />
+                    </StackLayout>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -178,8 +208,12 @@ The content of the sheet might have some kind of view element that should close 
                                 Position="0.7"
                                 MinPosition="0.5"
                                 ShouldAutoClose="True">
-                <!-- sheet content goes here -->
-                <Label Text="This is the sheet content" />
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="This is the sheet content" />
+                    </DataTemplate>
+                </dxui:SheetBehavior.SheetContentTemplate>
             </dxui:SheetBehavior>
         </dxui:ModalityLayout.Behaviors>
         <!-- page content goes here -->
@@ -195,8 +229,12 @@ The content of the sheet might have some kind of view element that should close 
                                 Position="0.7"
                                 MinPosition="0.5"
                                 ShouldAutoClose="False">
-                <!-- sheet content goes here -->
-                <Label Text="This is the sheet content" />
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="This is the sheet content" />
+                    </DataTemplate>
+                </dxui:SheetBehavior.SheetContentTemplate>
             </dxui:SheetBehavior>
         </dxui:ModalityLayout.Behaviors>
         <!-- page content goes here -->
@@ -245,8 +283,12 @@ xaml:
             <dxui:SheetBehavior IsOpen="True"
                                 IsDraggable="True"
                                 BindingContextFactory="{Binding SheetViewModelFactory}">
-                <!-- sheet content goes here -->
-                <Label Text="{Binding Title}" /> <!-- "Sheet Title" is the value here -->
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="{Binding Title}" /> <!-- "Sheet Title" is the value here -->
+                    </DataTemplate>
+                <dxui:SheetBehavior.SheetContentTemplate>
             </dxui:SheetBehavior>
         </dxui:ModalityLayout.Behaviors>
         <!-- page content goes here -->
@@ -315,12 +357,14 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `CloseOnOverlayTapped` | Determines if the sheet should close when the overlay is tapped.  || true|
 | `ShouldAutoClose` | Determines if the sheet should auto close at the `MinPosition`.  || true|
 | `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
+| `ActionButtonSize` | The size of the label of the action button. | | `NamedSize.Small` |
 | `ActionCommand` | Gets or sets the command that is invoked when the action button is activated. | | null |
 | `ActionCommandParameter` | Parameter passed to `ActionCommand`. | | null |
 | `ActionClicked` | Event that gets raised when the user has clicked the action button. | | |
 | `ActionTitleColor` | Color of text in the action button. | | `Theme.TealPrimary` | 
 | `ActionTitle` | Action button text. | If this is *not* empty action button is visible. | `string.Empty` |
 | `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. | null |
+| `CancelButtonSize` | The size of the label of the cancel button. | | `NamedSize.Small` |
 | `CancelCommandParameter` | Parameter passed to `CancelCommand` | | null |
 | `CancelClicked` | Event that gets raised when the user has clicked the cancel button.| | |
 | `IsCancelButtonVisible` | Determines if the cancel button is visible. | | `false` |
@@ -330,6 +374,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `TitleSeparatorColor` | Color of the title separator. | | `ColorPalette.QuinaryLight` |
 | `Title` | Title text | | |
 | `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |
+| `TitleSize` | The size of the title label. | | `NamedSize.Medium` |
 
 
 
