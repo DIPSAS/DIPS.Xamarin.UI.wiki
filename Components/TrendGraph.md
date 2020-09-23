@@ -47,7 +47,7 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 
 | Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
-|`Animate`| Animation types for the trend graph |  | `TrendAnimation.GrowAll` |
+|`Animate`| Animation types for the trend graph |  | [`TrendAnimation.GrowAll`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph#trendanimation-enum) |
 |`MaxValue`| Max value of a point. | No exception will be made if the value of a chart is above this, but the value will be truncated to be at maximum this value. | 100.0|
 |`MinValue`| Min value of a point|No exception will be made if the value of a chart is below this, but the value will be truncated to be at minimum this value. | 0.0|
 |`GraphColor`|Foreground color of each graph||#edf3f4|
