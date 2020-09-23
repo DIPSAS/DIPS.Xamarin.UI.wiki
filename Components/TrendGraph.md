@@ -41,11 +41,13 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 
 ### Look and feel
 ![TrendGraphs](https://user-images.githubusercontent.com/2527084/71250960-4bc02d00-2321-11ea-8ac1-b81ced91e03a.png)
+![Trend animations](https://user-images.githubusercontent.com/8718745/93585006-c6f36400-f9c3-11ea-8f1e-ee0c4a737b44.gif)
 
 ### Properties
 
-| Property | Explanation | Remarks | default value |
+| Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
+|`Animate`| Animation types for the trend graph |  | `TrendAnimation.GrowAll` |
 |`MaxValue`| Max value of a point. | No exception will be made if the value of a chart is above this, but the value will be truncated to be at maximum this value. | 100.0|
 |`MinValue`| Min value of a point|No exception will be made if the value of a chart is below this, but the value will be truncated to be at minimum this value. | 0.0|
 |`GraphColor`|Foreground color of each graph||#edf3f4|
@@ -55,3 +57,12 @@ public ObservableCollection<TrendItemViewModel> TrendItems { get; } = new Observ
 |`LowerBound `| Defines the lower bound of the graph. Every value below this point will get OutOfBoundsColor instead of GraphColor|Default `null` and ignored.|null|
 |`UpperBound `| Defines the upper bound of the graph. Every value above this point will get OutOfBoundsColor instead of GraphColor|Default `null` and ignored.|null|
 |`OutOfBoundsColor `| Color of a graph where the value is outside the bounds||Red|
+
+### `TrendAnimation` Enum
+
+| Field | Value | Explanation |
+|-------|-------|-------------|
+| `None` | 0 | No animation |
+| `GrowAll` | 1 | Growing bars with faster growing background animation |
+| `GrowAndFade` | 2 | Growing bars with faster fading background animation |
+| `GrowAndNone` | 3 | Growing bars with not changing background animation |
