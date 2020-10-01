@@ -375,6 +375,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `Title` | Title text | | |
 | `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |
 | `TitleSize` | The size of the title label. | | `NamedSize.Medium` |
+| `TitleFontAttributes` | Title font attributes.| | `FontAttributes.Bold` |
 
 
 
