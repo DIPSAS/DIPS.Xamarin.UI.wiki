@@ -33,3 +33,4 @@ Same look and feel for both Android and iOS.
 | ``SelectedColor`` | The color for each radio button when it is selected.| | `Color.Black` |
 | `DeSelectedColor`| The color for each radio button when it is not selected. | | `Color.Black` |
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
+| `TextColor` | The color of the text in the label. | | `Color.Black` |
