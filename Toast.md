@@ -1,5 +1,3 @@
-## Toast Control
-
 Namespace: `DIPS.Xamarin.UI.Controls.Toast`
 
 A Toast view appears over the active page. Commonly used to give feedback to users of certain activities. The user can also interact with the Toast.
@@ -8,63 +6,43 @@ Only one Toast will be displayed at a given time in the active page. If a toast 
 
 The displaying Toast will hide when moving away from the active Page.
 
-Source Code can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/DIPS.Xamarin.UI/Controls/Toast)
-
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Toast/ToastPage.xaml)
 
 > :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
 
 ### Example usage
 
-Import the Toast control with the following using statement,
+Import the Toast control with the following using statement:
 
 ```C#
 using DIPS.Xamarin.UI.Controls.Toast;
 ```
 
-#### Initialize the Toast
-
-First, the Toast control should be `Initialized`. It is ideal to do it in the `App.xaml.cs` file.
-
-```C#
-public App()
-{
-    InitializeComponent();
-    // some code
-    Toast.Current.Initialize();
-    // some code
-}
-```
-
-> :point_right: `Initialize` will not be needed in most cases, however if the Toast is hiding the underlying content, you have to invoke `Initialize`.
-
 #### Display the Toast
 
-The `DisplayToast` method displays the Toast in the currently Active page. This method has two overloads.
-
-Both methods intake a `string`, which will be the displayed **Text**. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastoptions-properties) is used to set the basic options for the Toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastlayout-properties) is used to define the layout of the Toast.
-
-The first overload is,
+The `DisplayToast` method displays the Toast in the current page. The method takes a `string`, which will be the toast text. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastoptions-properties) is used to set the basic options for the toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastlayout-properties) is used to define the layout of the toast.
 
 ```C#
 var options = new ToastOptions();
 var layout = new ToastLayout();
 
-Toast.Current.DisplayToast("Hello World!", options, layout);
+Toast.DisplayToast("Hello World!", options, layout);
 ```
 
-in here, `options` and `layout` are optional parameters. So the toast can also be displayed via,
+in here, `options` and `layout` are optional parameters. 
+
+The toast can also be displayed via,
 
 ```C#
-Toast.Current.DisplayToast("Hello World!");
+Toast.DisplayToast("Hello World!");
 ```
 
 This will display the Toast with the given text in default settings.
 
-You can also display the toast using another overloaded method,
+You can also display the toast using another overload method,
 
 ```C#
-Toast.Current.DisplayToast("Hello World!", options => { }, layout => { });
+Toast.DisplayToast("Hello World!", options => { }, layout => { });
 ```
 
 This is a complete example of displaying the Toast,
@@ -74,14 +52,14 @@ var options = new ToastOptions {
     ToastAction = async () =>
     {
         // something
-        await Toast.Current.HideToast();
+        await Toast.HideToast();
     },
-    DisplayAnimation = toast =>
+    OnBeforeDisplayingToast = toast =>
     {
         toast.TranslationY -= 50;
         return toast.TranslateTo(0, toast.TranslationY + 50, 500, Easing.Linear);
     },
-    CloseAnimation = toast => toast.TranslateTo(0, -(toast.TranslationY + 50), 500, Easing.Linear),
+    OnBeforeHidingToast = toast => toast.TranslateTo(0, -(toast.TranslationY + 50), 500, Easing.Linear),
     Duration = 5000
 };
 
@@ -99,7 +77,7 @@ var layout = new ToastLayout {
     TextColor = Color.White
 };
 
-Toast.Current.DisplayToast("Hello World!", options, layout);
+Toast.DisplayToast("Hello World!", options, layout);
 ```
 
 #### Hide the Toast
@@ -107,7 +85,7 @@ Toast.Current.DisplayToast("Hello World!", options, layout);
 The following method simply hides the Toast displaying on the active Page.
 
 ```C#
-Toast.Current.HideToast();
+Toast.HideToast();
 ```
 
 ### Look and feel
@@ -131,9 +109,9 @@ Toast.Current.HideToast();
 | Property | Explanation | Remarks | Default value |
 |----------|-------------|---------|---------------|
 |`ToastAction`| Performs action on tapping the toast | Will override closing the toast on tapping | Closing the toast action |
-|`DisplayAnimation`| Create an animation on displaying the Toast | Value in milliseconds | Fading-In in 250 ms |
-|`CloseAnimation`| Create an animation on closing the Toast | Value in milliseconds | Fading-Out in 250 ms |
-|`Duration`| Hide the toast automatically after the given milliseconds | If value is 0, toast won't be hidden automatically | 3000 |
+|`OnBeforeDisplayingToast`| Triggered just before displaying the Toast | Can use to define a displaying animation. Value in milliseconds | Fading-In in 250 ms |
+|`OnBeforeHidingToast`| Triggered just before hiding the Toast | Can use to define a hiding animation. Value in milliseconds | Fading-Out in 250 ms |
+|`Duration`| Hide the toast automatically after the given milliseconds | If value is negative (`<0`), the Toast won't hide automatically | 3000 |
 
 ### `ToastLayout` Properties
 
@@ -147,6 +125,6 @@ Toast.Current.HideToast();
 |`HasShadow`| Gets or sets a flag indicating if the Toast has a shadow displayed |  | `False` |
 |`HorizontalMargin`| The left and right margins of the Toast control in device pixels |  | 10 |
 |`MaxLines`| Maximum lines for the Toast view text |  | 1 |
-|`Padding`| Margin between text and Toast view border |  | 8 |
+|`Padding`| Gap between text and Toast view border |  | 8 |
 |`PositionY`| The vertical positioning of the toast from the Navigation Bar in device pixels | Value in device pixels | 10 |
 |`TextColor`| Gets or sets the Color for the text of this Toast |  | [Color.White](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.color.white?view=xamarin-forms) |

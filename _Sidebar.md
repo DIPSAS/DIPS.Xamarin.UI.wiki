@@ -16,6 +16,7 @@
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
 - [Tag](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Tag)
+- [Toast](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast)
 
 
 ### API

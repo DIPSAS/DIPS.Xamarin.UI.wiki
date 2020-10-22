@@ -19,7 +19,11 @@ In your XAML page, add the following:
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior>
-        <!-- sheet content goes here -->
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -43,7 +47,11 @@ To open a sheet, set the `IsOpen` property to `True`.
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-        <!-- sheet content goes here -->
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -55,14 +63,20 @@ To open a sheet, set the `IsOpen` property to `True`.
 
 ## Adding content to the sheet
 
-Content of the sheet can be set by setting the `SheetContent` property, which is the default `ContentProperty` of the behavior. This means that you can add the content directly inside of the `SheetBehavior` tags.
+Content of the sheet can be set by creating a `DataTemplate` and setting the `SheetContentTemplate` property.
+
+> 👉 You can also use the `SheetContent` property to set the view, this is the non-lazy approach.
 
 ```xml
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-            <!-- sheet content goes here -->
-            <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -82,8 +96,12 @@ The sheet's alignment can be changed by setting the `Alignment` property.
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
                             Alignment="Top" >
-        <!-- sheet content goes here -->
-        <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -105,8 +123,12 @@ Another exception is if the consumer of the API has set the `Position` property.
                             Position="0.5"
                             MinPosition="0.4"
                             MaxPosition="0.7">
-            <!-- sheet content goes here -->
-            <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -115,7 +137,6 @@ Another exception is if the consumer of the API has set the `Position` property.
 
 > 👉 This property is a two-way binding, and the consumer can use this to get notified for changes to the sheet.
 
-> 👉 Setting `MinPosition` / `MaxPosition` will prevent people from dragging the sheet below / above the threshold. In this example the sheet is placed at 50% of the screen and people can not drag the sheet below 40% or above 70% of the screen.
 
 ![Screenshot_1579698962](https://user-images.githubusercontent.com/2527084/72897228-c7970600-3d21-11ea-8da9-081d05fcc80c.png)
 
@@ -129,8 +150,12 @@ The sheet can be dragged by setting the `IsDraggable` to `True`.
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
                             IsDraggable="True" >
-        <!-- sheet content goes here -->
-        <Label Text="This is the sheet content"/>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <Label Text="This is the sheet content"/>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -150,12 +175,16 @@ The content of the sheet might have some kind of view element that should close 
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True">
-            <!-- sheet content goes here -->
-            <StackLayout>
-                <Label Text="This is the sheet content" />
-                <Button Text="Press to close"
-                        dxui:Modality.CloseOnClick="True" />
-            </StackLayout>
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <StackLayout>
+                        <Label Text="This is the sheet content" />
+                        <Button Text="Press to close"
+                                dxui:Modality.CloseOnClick="True" />
+                    </StackLayout>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
@@ -166,15 +195,52 @@ The content of the sheet might have some kind of view element that should close 
 
 ![sheet_onclose](https://user-images.githubusercontent.com/2527084/72872674-30648b00-3cee-11ea-88b7-a0b2076ae78c.gif)
 
+## Auto close
 
-## Prevent auto closing
-The sheet automatically closes when people drag it below `0.05 %` of the `ModalityLayout`. 
+`MinPosition` together with `ShouldAutoClose` is used to determine when the sheet should close after a drag is completed. 
 
-![sheet_close_whendraggedout_android](https://user-images.githubusercontent.com/2527084/73791128-086f3000-47a2-11ea-879c-09570ca2e83e.gif)
-
-If you want to prevent this, you can set `MinPosition` to a percentage that is bigger than `0.05`.
-
-![sheet_close_whendraggedout_withmin_android](https://user-images.githubusercontent.com/2527084/73791173-19b83c80-47a2-11ea-9c9e-7714c45253a8.gif)
+- If `ShouldAutoClose` is set to `true` and the `MinPosition` is set to `0.5`, the sheet will close if the user stops dragging below `0.5`.
+```xml
+<dxui:ModalityLayout>
+        <dxui:ModalityLayout.Behaviors>
+            <dxui:SheetBehavior IsOpen="True"
+                                IsDraggable="True"
+                                Position="0.7"
+                                MinPosition="0.5"
+                                ShouldAutoClose="True">
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="This is the sheet content" />
+                    </DataTemplate>
+                </dxui:SheetBehavior.SheetContentTemplate>
+            </dxui:SheetBehavior>
+        </dxui:ModalityLayout.Behaviors>
+        <!-- page content goes here -->
+    </dxui:ModalityLayout>
+```
+![Sheet_AutoClose_true_MinPosition](https://user-images.githubusercontent.com/2527084/90121751-abf65a00-dd5c-11ea-95dd-d7996a82e396.gif)
+- If `ShouldAutoClose` is set to `false` and `MinPosition` is set to `0.5`, the sheet will auto-snap to `0.5` when the user stops dragging below `0.5`.
+```xml
+  <dxui:ModalityLayout>
+        <dxui:ModalityLayout.Behaviors>
+            <dxui:SheetBehavior IsOpen="True"
+                                IsDraggable="True"
+                                Position="0.7"
+                                MinPosition="0.5"
+                                ShouldAutoClose="False">
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="This is the sheet content" />
+                    </DataTemplate>
+                </dxui:SheetBehavior.SheetContentTemplate>
+            </dxui:SheetBehavior>
+        </dxui:ModalityLayout.Behaviors>
+        <!-- page content goes here -->
+    </dxui:ModalityLayout>
+```
+![Sheet_AutoClose_false_MinPosition](https://user-images.githubusercontent.com/2527084/90121744-a8fb6980-dd5c-11ea-9ea4-29e160021bc4.gif)
 
 ## Changing colors
 
@@ -217,8 +283,12 @@ xaml:
             <dxui:SheetBehavior IsOpen="True"
                                 IsDraggable="True"
                                 BindingContextFactory="{Binding SheetViewModelFactory}">
-                <!-- sheet content goes here -->
-                <Label Text="{Binding Title}" /> <!-- "Sheet Title" is the value here -->
+                <dxui:SheetBehavior.SheetContentTemplate>
+                    <DataTemplate>
+                        <!-- sheet content goes here -->
+                        <Label Text="{Binding Title}" /> <!-- "Sheet Title" is the value here -->
+                    </DataTemplate>
+                <dxui:SheetBehavior.SheetContentTemplate>
             </dxui:SheetBehavior>
         </dxui:ModalityLayout.Behaviors>
         <!-- page content goes here -->
@@ -269,7 +339,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 |`IsDraggable` | Determines if the sheet should be drag-able or not. | | `false` |
 |`IsOpen` | Determines if the sheet should be visible or not. | | `false` |
 |`MaxPosition` | Determines the maximum position of the sheet when it is visible.| This will affect the size of the sheet if `Position` is set to `0.0`. This will affect the people that are dragging the sheet. The value have to be between `0.0` and `1.0` (percentage of the screen) | `1.0` |
-|`MinPosition` | Determines the minimum position of the sheet when it is visible. | This will affect the size of the sheet if `Position` is set to `0.0`. This will affect the people that are dragging the sheet. The value have to be between `0.0` and `1.0` (percentage of the screen)  |`0.1` |
+|`MinPosition` | Determines the minimum position of the sheet when it is visible. | This position is used to determine where the sheet will auto close if `ShouldAutoClose` is set to `true`. his position is used to determine where the sheet will snap to when `ShouldAutoClose` is set to `false`. This will affect the size of the sheet if `Position` is set to `0.0`. The value have to be between `0.0` and `1.0` (percentage of the screen)  |`0.1` |
 | `OnOpen` | Event that gets raised when the sheet has completed it's animation and is open.| | |
 | `OnOpenCommand` | Command that executes when the sheet has completed it's animation and is open| | null |
 | `OnOpenCommandParameter`| The parameter to pass to the`OnOpenCommand`| | null |
@@ -282,17 +352,19 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `OnBeforeOpen` | Event that gets raised when the sheet is about to start it's animation to open. | | |
 | `OnBeforeOpenCommand` | Command that execute when the sheet is about to start it's animation to open. | | null |
 | `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
-| `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
 | `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
 | `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
 | `CloseOnOverlayTapped` | Determines if the sheet should close when the overlay is tapped.  || true|
+| `ShouldAutoClose` | Determines if the sheet should auto close at the `MinPosition`.  || true|
 | `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
+| `ActionButtonSize` | The size of the label of the action button. | | `NamedSize.Small` |
 | `ActionCommand` | Gets or sets the command that is invoked when the action button is activated. | | null |
 | `ActionCommandParameter` | Parameter passed to `ActionCommand`. | | null |
 | `ActionClicked` | Event that gets raised when the user has clicked the action button. | | |
 | `ActionTitleColor` | Color of text in the action button. | | `Theme.TealPrimary` | 
 | `ActionTitle` | Action button text. | If this is *not* empty action button is visible. | `string.Empty` |
 | `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. | null |
+| `CancelButtonSize` | The size of the label of the cancel button. | | `NamedSize.Small` |
 | `CancelCommandParameter` | Parameter passed to `CancelCommand` | | null |
 | `CancelClicked` | Event that gets raised when the user has clicked the cancel button.| | |
 | `IsCancelButtonVisible` | Determines if the cancel button is visible. | | `false` |
@@ -302,6 +374,8 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `TitleSeparatorColor` | Color of the title separator. | | `ColorPalette.QuinaryLight` |
 | `Title` | Title text | | |
 | `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |
+| `TitleSize` | The size of the title label. | | `NamedSize.Medium` |
+| `TitleFontAttributes` | Title font attributes.| | `FontAttributes.Bold` |
 
 
 

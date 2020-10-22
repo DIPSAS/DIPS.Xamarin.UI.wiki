@@ -10,7 +10,7 @@ or
 <Frame BackgroundColor="{x:Static dxui:Theme.TealPrimary}" /> 
 ```
 
-> :point_right: `DIPS.Xamarin.UI` library does not have anything built in to support changing between dark / light mode. 
+> :point_right: `DIPS.Xamarin.UI` library does not have anything built in to support changing between dark / light mode. All of our controls have colors and you are free to use [AppThemeBindings](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/theming/system-theme-changes#appthemebinding-markup-extension) to get the style you want for the different themes.
 
 > :point_right:  We have not included a `ResourceDictionary` with `Color`s because of the lack of Intellisense from our IDE's. With the [`DIPSColor` markup extension](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/MarkupExtensions#dipscolor) we minimize the chances of potential errors when you develop your apps.
 
