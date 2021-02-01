@@ -164,8 +164,6 @@ Currently only proper support for one badge in a menu as the badge will be place
 
 ![image](https://user-images.githubusercontent.com/22314146/89031747-6173e700-d333-11ea-9ad0-6318049edebf.png)
 
-Max integer of badge is 99. Higher will display as `99+`. 
-
 If you want a small animation when `BadgeCount` changes, see [Preview Features](#preview-features).
 
 ## Bindingcontext
