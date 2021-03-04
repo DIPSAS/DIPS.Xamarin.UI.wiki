@@ -20,6 +20,14 @@ using DIPS.Xamarin.UI.Controls.Toast;
 
 #### Display the Toast
 
+You can wrap the current page in a grid called `ToastContainer` to where the toast is added and removed.
+This addition will display the toast without reseting the current pages' scrolling position.
+
+```C#
+<ToastContainer>
+   ---page content---
+</ToastContainer>
+```
 The `DisplayToast` method displays the Toast in the current page. The method takes a `string`, which will be the toast text. [`ToastOptions`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastoptions-properties) is used to set the basic options for the toast and [`ToastLayout`](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Toast#toastlayout-properties) is used to define the layout of the toast.
 
 ```C#
