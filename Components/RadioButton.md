@@ -35,3 +35,4 @@ Same look and feel for both Android and iOS.
 |`SeparatorColor` | The color of the separator that separates each radio button. | | `Color.Black` |
 | `TextColor` | The color of the text in the label. | | `Color.Black` |
 | `RadioButtonPadding` | The padding for a radio button. | | `Thickness(0, 15, 0, 15)` |
+| `FontSize` | The font size for each radio button. | This can also have named fonts like `Default`, `Small`, etc | 16 |
