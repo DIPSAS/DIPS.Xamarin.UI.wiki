@@ -364,7 +364,7 @@ Here is a small demonstration of the sheet running on an iOS simulator with our 
 | `ActionClicked` | Event that gets raised when the user has clicked the action button. | | |
 | `ActionTitleColor` | Color of text in the action button. | | `Theme.TealPrimary` | 
 | `ActionTitle` | Action button text. | If this is *not* empty action button is visible. | `string.Empty` |
-| `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. | null |
+| `CancelCommand` | Gets or sets the command that is invoked when the cancel button is activated. | Can be set to a `CancelSheetCommand` to provide a function that decides if the sheet should close when `Cancel` button is clicked. Sheet is closed by default. This command will also be invoked when the overlay is tapped and will consider `canCloseSheet`. | null |
 | `CancelButtonSize` | The size of the label of the cancel button. | | `NamedSize.Small` |
 | `CancelCommandParameter` | Parameter passed to `CancelCommand` | | null |
 | `CancelClicked` | Event that gets raised when the user has clicked the cancel button.| | |
