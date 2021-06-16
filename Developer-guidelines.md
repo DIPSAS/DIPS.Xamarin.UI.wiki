@@ -8,12 +8,16 @@
 Starting a releasing is done by tagging.
 
 ### Release
-* Tag the `master` branch with the following pattern:
-    * Release: `v<major>.<minor>.<patch>`. i.e: `v1.0.0`
+* In Github, [draft a new release](https://github.com/DIPSAS/DIPS.Xamarin.UI/releases/new)
+* Tag version: `v<major>.<minor>.<patch>`. i.e: `v1.0.0`
+* Target branch: Master
+* Write some nice change log notes.
 
 ### Pre-release
-* Tag the branch you are working on with the following pattern:
-    * Pre-release: `v<major>.<minor>.<patch>-pre<incrementingNumber>`. i.e: `v1.0.0-pre001`
+* In Github, [draft a new release](https://github.com/DIPSAS/DIPS.Xamarin.UI/releases/new)
+* Tag version: `v<major>.<minor>.<patch>-pre<incrementingNumber>`. i.e: `v1.0.0-pre001`
+* Target branch: <your-branch>
+* Write some nice change log notes.
 
 > This branch has to be a branch that is not forked, so if you have a PR that you want to release as pre-release, please ask the team to create a branch of it.
 
