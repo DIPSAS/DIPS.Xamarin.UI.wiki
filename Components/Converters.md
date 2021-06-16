@@ -67,7 +67,7 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 
 ## DateConverter
 
-Converts an `DateTime` object with a format and convert it to a readable time string
+Converts an `DateTime` object with a format and convert it to a readable time string. By default the time will first be converted to the systems local timezone.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/DateConverterPage.xaml)
 
@@ -86,7 +86,7 @@ Text | Today | Today | I dag | Will return different texts based on the date bas
 
 ## TimeConverter
 
-Converts an DateTime or TimeSpan object with a format and convert it to a readable time string
+Converts an DateTime or TimeSpan object with a format and convert it to a readable time string. By default the time will first be converted to the systems local timezone
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/TimeConverterPage.xaml)
 
@@ -104,7 +104,7 @@ Default | 13:00 | 01:00 PM | 13:00 | |
 
 ## DateAndTimeConverter
 
-Converters a DateTime object with an format and convert it to a readable string
+Converters a DateTime object with an format and convert it to a readable string. By default the time will first be converted to the systems local timezone.
 
 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/DateAndTimeConverterPage.xaml)
 
