@@ -78,6 +78,8 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 Default / Short | 12th Dec 2019 | Dec 12th, 2019 | 12. des 2019 |
 Text | Today | Today | I dag | Will return different texts based on the date based on todays date
 
+To skip converting to local time zone use the `IgnoreLocalTime` property
+
 ### Example usage
 
 ```xml
@@ -95,6 +97,8 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 | Format | English-GB | English-US | Norwegian | Remarks |
 |--------|---------|---------|-----------|---------|
 Default | 13:00 | 01:00 PM | 13:00 | |
+
+To skip converting to local time zone use the `IgnoreLocalTime` property
 
 ### Example Usage
 
@@ -114,6 +118,8 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 |--------|---------|---------|-----------|---------|
 Default / Short | 12th Dec 1990 13:00 | Dec 12th, 1990 01:00 PM | 12. des 1990 13:00 | |
 Text | Today 13:00 | Today 01:00 PM | I dag, kl 13:00 | Will return different date texts based on the date based on todays date |
+
+To skip converting to local time zone use the `IgnoreLocalTime` property
 
 ### Example usage
 
