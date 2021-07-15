@@ -315,4 +315,20 @@ private void RemoveItem()
 ...
 ```
 
+## ValueGroupConverter
 
+Takes a list of converters and pipes the value through all of them, from first to last.  
+
+```
+                    <Label.Opacity>
+                        <Binding Path="Digits">
+                            <Binding.Converter>
+                                <essentials:ValueConverterGroup>
+                                    <dxui:IsEmptyConverter />
+                                    <dxui:BoolToObjectConverter TrueObject="0.5" FalseObject="1" />
+                                </essentials:ValueConverterGroup>
+                            </Binding.Converter>
+                        </Binding>
+                    </Label.Opacity>
+
+```
