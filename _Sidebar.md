@@ -25,6 +25,7 @@
 - [Extensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Extensions)
 - [MarkupExtensions](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/MarkupExtensions)
 - [Inspector](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Inspector)
+- [Vibration](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Vibration)
 
 
 ### Resources
