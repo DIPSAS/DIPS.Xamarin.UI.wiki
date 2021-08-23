@@ -24,7 +24,7 @@ Starting a releasing is done by tagging.
 
 > This branch has to be a branch that is not forked, so if you have a PR that you want to release as pre-release, please ask the team to create a branch of it.
 
-This will trigger a Azure pipeline build that will create a `.nupkg` and publish it as a artifact. A release pipeline build will trigger and publish the nuget package [here](https://www.nuget.org/packages/DIPS.Xamarin.UI/).
+This will trigger a [Azure pipeline build](https://dev.azure.com/dipscloud-public/Public%20Pipelines/_build) that will create a `.nupkg` and publish it as a artifact. A release pipeline build will trigger and publish the nuget package [here](https://www.nuget.org/packages/DIPS.Xamarin.UI/).
 
 ## Public contributions
 
