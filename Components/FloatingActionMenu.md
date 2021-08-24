@@ -238,3 +238,11 @@ Example:
 // OR this:
   Library.PreviewFeatures.EnableFeature("MenuButtonAnimations");
 ```
+
+#### Allowing multiple modals
+
+By default, the `ModalityLayout` will close any open modals before showing a new modal, thus limiting simultaneously open modals to one. This behavior can be disabled by setting the property `ShouldCloseOpenedModals` to `False`.
+
+| Property | Explanation | Remarks | default value |
+|----------|-------------|---------|---------------|
+| `ModalityLayout.ShouldCloseOpenedModals` | Determines whether the layout should close any opened modals before opening a new one. | | `true` |
