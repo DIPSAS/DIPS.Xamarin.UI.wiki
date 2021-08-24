@@ -72,3 +72,12 @@ We have added an attachable property that can be placed on any view element insi
 | Property | Explanation | Remarks | default value |
 |----------|-------------|---------|---------------|
 | `Modality.CloseOnClick` | This property will add a tapped behaviour on the view element that will close an open popup that the view element existing in. | | `false` |
+
+
+#### Allowing multiple modals
+
+By default, the `ModalityLayout` will close any open modals before showing a new modal, thus limiting simultaneously open modals to one. This behavior can be disabled by setting the property `ShouldCloseOpenedModals` to `False`.
+
+| Property | Explanation | Remarks | default value |
+|----------|-------------|---------|---------------|
+| `ModalityLayout.ShouldCloseOpenedModals` | Determines whether the layout should close any opened modals before opening a new one. | | `true` |
