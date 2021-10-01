@@ -65,6 +65,26 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
     Text="My opacity changes" />
 ```
 
+## ObjectToBoolConverter
+
+Namespace: `DIPS.Xamarin.UI.Converters.ValueConverters`
+
+Attempts to convert an object into its respective bool value based on its own equality implementation.
+
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/Samples/DIPS.Xamarin.UI.Samples/Converters/ValueConverters/ObjectToBoolConverterPage.xaml).
+
+### Example usage
+#### String
+```xml
+<Label IsVisible="{Binding SomeObjectProperty, Converter={dxui:ObjectToBoolConverter TrueObject='Hello'}}"
+    Text="I'm visible because SomeObjectProperty is 'Hello'!" />
+```
+#### Float
+```xml
+<Label IsVisible="{Binding SomeObjectProperty, Converter={dxui:ObjectToBoolConverter TrueObject=0.5}}"
+    Text="I'm visible because SomeObjectProperty is 0.5!" />
+```
+
 ## DateConverter
 
 Converts an `DateTime` object with a format and convert it to a readable time string. By default the time will first be converted to the systems local timezone.
