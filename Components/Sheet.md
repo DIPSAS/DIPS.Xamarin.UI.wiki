@@ -30,7 +30,7 @@ In your XAML page, add the following:
 </dxui:ModalityLayout>
 ```
 
-> 👉 All pictures and GIFs are taken from a android simulator, but the look and feel of this component is the same for android / ios devices.
+> 👉 All pictures and GIFs are taken from a iOS simulator, but the look and feel of this component is the same for android / ios devices.
 
 > 👉 Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/master/src/Samples/DIPS.Xamarin.UI.Samples/Controls/Sheet)
 
@@ -43,29 +43,7 @@ To open a sheet, set the `IsOpen` property to `True`.
 
 > 👉 This is a bindable property and should be bound to a view model property that changes when people tap a view element inside of the page.
 
-```xml
-<dxui:ModalityLayout>
-    <dxui:ModalityLayout.Behaviors>
-        <dxui:SheetBehavior IsOpen="True">
-            <dxui:SheetBehavior.SheetContentTemplate>
-                <DataTemplate>
-                    <!-- sheet content goes here -->
-                </DataTemplate>
-            </dxui:SheetBehavior.SheetContentTemplate>
-        </dxui:SheetBehavior>
-    </dxui:ModalityLayout.Behaviors>
-    <!-- page content goes here -->
-</dxui:ModalityLayout>
-
-```
-
-![Screenshot_1579676014](https://user-images.githubusercontent.com/2527084/72871905-54bf6800-3cec-11ea-96ce-574fb8f2c1b3.png)
-
-## Adding content to the sheet
-
-Content of the sheet can be set by creating a `DataTemplate` and setting the `SheetContentTemplate` property.
-
-> 👉 You can also use the `SheetContent` property to set the view, this is the non-lazy approach.
+> 👉 An `OpenCommand` is available for you to use directly from XAML from a different control (i.e an Button.Command can bind to Sheet.OpenCommand by `x:Reference`.
 
 ```xml
 <dxui:ModalityLayout>
@@ -74,30 +52,28 @@ Content of the sheet can be set by creating a `DataTemplate` and setting the `Sh
             <dxui:SheetBehavior.SheetContentTemplate>
                 <DataTemplate>
                     <!-- sheet content goes here -->
-                    <Label Text="This is the sheet content"/>
                 </DataTemplate>
             </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
 </dxui:ModalityLayout>
+
 ```
 
-![Screenshot_1579675865](https://user-images.githubusercontent.com/2527084/72871774-0316dd80-3cec-11ea-9fa0-f7a79370704e.png)
 
-## Setting the position of the sheet
+![Simulator Screen Recording - iPhone 13 - 2022-01-29 at 12 28 16](https://user-images.githubusercontent.com/2527084/151659378-80f585f7-949f-4c22-b454-f61cf27a4fe0.gif)
 
-The default behavior of the sheet is to take as much space as it needs when it opens. One exception to that is if a `MinPosition` is set. The sheet will either take as much space as it needs, or set the position to a `MinPosition` if the position from the content size is smaller than that. 
 
-Another exception is if the consumer of the API has set the `Position` property. This property has to have values between 0.0 - 1.0 (0% - 100% of the screen).
+## Snapping
+The sheet snaps to points, the default is `0, 0.5, 0.98`. This makes the sheet close at when it reaches `0%` and snap at `0.5%` and `0.98%` of the users screen. The default `SheetOpeningStrategy` is `FirstSnapPoint` (but not `0`)
 
 ```xml
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
-                            Position="0.5"
-                            MinPosition="0.4"
-                            MaxPosition="0.7">
+                            SnapPoints="0, 0.5, 0.98"
+                            SheetOpeningStrategy="FirstSnapPoint">
             <dxui:SheetBehavior.SheetContentTemplate>
                 <DataTemplate>
                     <!-- sheet content goes here -->
@@ -110,37 +86,8 @@ Another exception is if the consumer of the API has set the `Position` property.
 </dxui:ModalityLayout>
 ```
 
-> 👉 This property is a two-way binding, and the consumer can use this to get notified for changes to the sheet.
+![Simulator Screen Recording - iPhone 13 - 2022-01-29 at 12 45 12](https://user-images.githubusercontent.com/2527084/151659747-7db697c4-b2cc-40e3-99ba-9d8c7a74ec26.gif)
 
-
-![Screenshot_1579698962](https://user-images.githubusercontent.com/2527084/72897228-c7970600-3d21-11ea-8da9-081d05fcc80c.png)
-
-
-## Dragging the sheet
-
-The sheet can be dragged by setting the `IsDraggable` to `True`.
-
-```xml
-<dxui:ModalityLayout>
-    <dxui:ModalityLayout.Behaviors>
-        <dxui:SheetBehavior IsOpen="True"
-                            IsDraggable="True" >
-            <dxui:SheetBehavior.SheetContentTemplate>
-                <DataTemplate>
-                    <!-- sheet content goes here -->
-                    <Label Text="This is the sheet content"/>
-                </DataTemplate>
-            </dxui:SheetBehavior.SheetContentTemplate>
-        </dxui:SheetBehavior>
-    </dxui:ModalityLayout.Behaviors>
-    <!-- page content goes here -->
-</dxui:ModalityLayout>
-```
-
-![sheet_draggable](https://user-images.githubusercontent.com/2527084/72872291-4291f980-3ced-11ea-9587-ec9742163569.gif)
-
-
-![sheet_draggable_top](https://user-images.githubusercontent.com/2527084/72872229-22fad100-3ced-11ea-8ad5-8753f5e484bb.gif)
 
 ## Closing the sheet from sheet content
 
@@ -168,75 +115,39 @@ The content of the sheet might have some kind of view element that should close 
 
 > 👉 This attached property can be attached to any type of `Xamarin.Forms.View` element.
 
-![sheet_onclose](https://user-images.githubusercontent.com/2527084/72872674-30648b00-3cee-11ea-88b7-a0b2076ae78c.gif)
+![Simulator Screen Recording - iPhone 13 - 2022-01-29 at 12 47 30](https://user-images.githubusercontent.com/2527084/151659847-ea352367-b40f-4ca0-8431-32f225b08725.gif)
 
-## Auto close
 
-`MinPosition` together with `ShouldAutoClose` is used to determine when the sheet should close after a drag is completed. 
-
-- If `ShouldAutoClose` is set to `true` and the `MinPosition` is set to `0.5`, the sheet will close if the user stops dragging below `0.5`.
-```xml
-<dxui:ModalityLayout>
-        <dxui:ModalityLayout.Behaviors>
-            <dxui:SheetBehavior IsOpen="True"
-                                IsDraggable="True"
-                                Position="0.7"
-                                MinPosition="0.5"
-                                ShouldAutoClose="True">
-                <dxui:SheetBehavior.SheetContentTemplate>
-                    <DataTemplate>
-                        <!-- sheet content goes here -->
-                        <Label Text="This is the sheet content" />
-                    </DataTemplate>
-                </dxui:SheetBehavior.SheetContentTemplate>
-            </dxui:SheetBehavior>
-        </dxui:ModalityLayout.Behaviors>
-        <!-- page content goes here -->
-    </dxui:ModalityLayout>
-```
-![Sheet_AutoClose_true_MinPosition](https://user-images.githubusercontent.com/2527084/90121751-abf65a00-dd5c-11ea-95dd-d7996a82e396.gif)
-- If `ShouldAutoClose` is set to `false` and `MinPosition` is set to `0.5`, the sheet will auto-snap to `0.5` when the user stops dragging below `0.5`.
-```xml
-  <dxui:ModalityLayout>
-        <dxui:ModalityLayout.Behaviors>
-            <dxui:SheetBehavior IsOpen="True"
-                                IsDraggable="True"
-                                Position="0.7"
-                                MinPosition="0.5"
-                                ShouldAutoClose="False">
-                <dxui:SheetBehavior.SheetContentTemplate>
-                    <DataTemplate>
-                        <!-- sheet content goes here -->
-                        <Label Text="This is the sheet content" />
-                    </DataTemplate>
-                </dxui:SheetBehavior.SheetContentTemplate>
-            </dxui:SheetBehavior>
-        </dxui:ModalityLayout.Behaviors>
-        <!-- page content goes here -->
-    </dxui:ModalityLayout>
-```
-![Sheet_AutoClose_false_MinPosition](https://user-images.githubusercontent.com/2527084/90121744-a8fb6980-dd5c-11ea-9ea4-29e160021bc4.gif)
 
 ## Changing colors
 
-The background of the sheet's content, header and the drag-handle's can be changed:
+All colors can be changed, look for color properties to start customising it the way you want.
 
 ```xml
 <dxui:ModalityLayout>
     <dxui:ModalityLayout.Behaviors>
         <dxui:SheetBehavior IsOpen="True"
-                            IsDraggable="True"
-                            HeaderColor="#323E40"
-                            ContentColor="#323E40"
-                            HandleColor="#D94D1A">
-            <!-- sheet content goes here -->
+                            ContentColor="#6399AE"
+                            HandleColor="#C23D32"
+                            HeaderColor="#6399AE">
+            <dxui:SheetBehavior.SheetContentTemplate>
+                <DataTemplate>
+                    <!-- sheet content goes here -->
+                    <StackLayout>
+                        <Label Text="This is the sheet content" TextColor="White" />
+                    </StackLayout>
+                </DataTemplate>
+            </dxui:SheetBehavior.SheetContentTemplate>
         </dxui:SheetBehavior>
     </dxui:ModalityLayout.Behaviors>
     <!-- page content goes here -->
 </dxui:ModalityLayout>
 ```
 
-![Screenshot_1579677114](https://user-images.githubusercontent.com/2527084/72873503-45421e00-3cf0-11ea-9451-f9e72f8548d6.png)
+
+<img src="https://user-images.githubusercontent.com/2527084/151660113-7d999333-3c8a-4c94-8a90-2ef3381d8878.png" width="300" height="auto">
+
+
 
 ## Setting `BindingContext` for the content
 
@@ -256,7 +167,6 @@ xaml:
     <dxui:ModalityLayout>
         <dxui:ModalityLayout.Behaviors>
             <dxui:SheetBehavior IsOpen="True"
-                                IsDraggable="True"
                                 BindingContextFactory="{Binding SheetViewModelFactory}">
                 <dxui:SheetBehavior.SheetContentTemplate>
                     <DataTemplate>
@@ -292,11 +202,6 @@ public class SheetPageViewModel : INotifyPropertyChanged
         public event PropertyChangedEventHandler PropertyChanged;
     }
 ```
-## iOS demo
-
-Here is a small demonstration of the sheet running on an iOS simulator with our samples code.
-
-![sheet_ios](https://user-images.githubusercontent.com/2527084/72960534-58b3be80-3dae-11ea-9952-61812bd65a1e.gif)
 
 > 👉 The demonstration page can be outdated.
 
