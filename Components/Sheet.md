@@ -85,31 +85,6 @@ Content of the sheet can be set by creating a `DataTemplate` and setting the `Sh
 
 ![Screenshot_1579675865](https://user-images.githubusercontent.com/2527084/72871774-0316dd80-3cec-11ea-9fa0-f7a79370704e.png)
 
-## Sheet alignment
-
-The sheet's alignment can be changed by setting the `Alignment` property.
-
-> 👉 Default is `Bottom`
-
-```xml
-<dxui:ModalityLayout>
-    <dxui:ModalityLayout.Behaviors>
-        <dxui:SheetBehavior IsOpen="True"
-                            Alignment="Top" >
-            <dxui:SheetBehavior.SheetContentTemplate>
-                <DataTemplate>
-                    <!-- sheet content goes here -->
-                    <Label Text="This is the sheet content"/>
-                </DataTemplate>
-            </dxui:SheetBehavior.SheetContentTemplate>
-        </dxui:SheetBehavior>
-    </dxui:ModalityLayout.Behaviors>
-    <!-- page content goes here -->
-</dxui:ModalityLayout>
-```
-
-![Screenshot_1579675953](https://user-images.githubusercontent.com/2527084/72871860-35283f80-3cec-11ea-82c2-e9dd69e6bd83.png)
-
 ## Setting the position of the sheet
 
 The default behavior of the sheet is to take as much space as it needs when it opens. One exception to that is if a `MinPosition` is set. The sheet will either take as much space as it needs, or set the position to a `MinPosition` if the position from the content size is smaller than that. 
