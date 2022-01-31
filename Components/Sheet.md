@@ -211,36 +211,28 @@ public class SheetPageViewModel : INotifyPropertyChanged
 ## Properties
 | Property | Explanation | Remarks | default value |
 |---------------|---------------|---------------|---------------|
-| `Alignment` | Determines the position of the sheet when it appears. | | `Bottom` |
 |`VerticalContentAlignment`| Determines how the content of the sheet should align. | | `Fit` |
 | `SheetContent` |  The content of the sheet.| `BindingContextFactory` to set the binding context when the sheet opens | ``null`` | 
 | `BindingContextFactory` |   Used to set the binding context of the content of the sheet when the sheet opens. | If this is not set, the `BindingContext` of the `ModalityLayout` will be used. | ``null`` |
-| `ContentColor` | Determines the background color of the content part of the sheet.| | `Color.White` |
-| `HeaderColor` | etermines the background color of the header part of the sheet.| | `Color.White` |
+| `ContentColor` | Determines the background color of the content part of the sheet.| | `ColorPalette.LightAir` |
+| `HeaderColor` | etermines the background color of the header part of the sheet.| | `ColorPalette.LightLight` |
 | `HandleColor`| Determines the color of the handle in the sheet. | | `ColorPalette.QuinaryAir` |
-|`HasShadow` | Determines if the sheet should have shadow. | This only works for iOS. | `false` |
-|`IsDraggable` | Determines if the sheet should be drag-able or not. | | `false` |
+|`IsDraggable` | Determines if the sheet should be drag-able or not. | | `true` |
 |`IsOpen` | Determines if the sheet should be visible or not. | | `false` |
 |`OpenCommand` | Command to use directly in your XAML to open the sheet. | | |
-|`MaxPosition` | Determines the maximum position of the sheet when it is visible.| This will affect the size of the sheet if `Position` is set to `0.0`. This will affect the people that are dragging the sheet. The value have to be between `0.0` and `1.0` (percentage of the screen) | `1.0` |
-|`MinPosition` | Determines the minimum position of the sheet when it is visible. | This position is used to determine where the sheet will auto close if `ShouldAutoClose` is set to `true`. his position is used to determine where the sheet will snap to when `ShouldAutoClose` is set to `false`. This will affect the size of the sheet if `Position` is set to `0.0`. The value have to be between `0.0` and `1.0` (percentage of the screen)  |`0.1` |
-| `OnOpen` | Event that gets raised when the sheet has completed it's animation and is open.| | |
-| `OnOpenCommand` | Command that executes when the sheet has completed it's animation and is open| | null |
-| `OnOpenCommandParameter`| The parameter to pass to the`OnOpenCommand`| | null |
-| `OnClose` | Event that gets raised when the sheet has completed it's animation and is closed.| | |
-| `OnCloseCommand` | TCommand that executes when the sheet has completed it's animation and is closed | | null |
-| `OnCloseCommandParameter` | The parameter to pass to the `OnCloseCommand`| | null |
-| `OnBeforeClose` | Event that gets raised before the sheet start it's animation when closing | | |
-| `OnBeforeCloseCommand` | Command that execute before the sheet start it's animation when closing. | | null |
-| `OnBeforeCloseCommandParameter` | The parameter to pass to `OnBeforeCloseCommand` | | null |
-| `OnBeforeOpen` | Event that gets raised when the sheet is about to start it's animation to open. | | |
-| `OnBeforeOpenCommand` | Command that execute when the sheet is about to start it's animation to open. | | null |
-| `OnBeforeOpenCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
-| `OnPositionChanged` | Event that gets raised when the sheet has changed it's position. | | null |
-| `OnPositionChangedCommand` | A command that executes when the position of the sheet changes. | The command parameter will be the new positional value, same as `Position` | null |
+| `Opened` | Event that gets raised when the sheet has completed it's animation and is open.| | |
+| `OpenedCommand` | Command that executes when the sheet has completed it's animation and is open| | null |
+| `OpenedCommandParameter`| The parameter to pass to the`OnOpenCommand`| | null |
+| `Closed` | Event that gets raised when the sheet has completed it's animation and is closed.| | |
+| `ClosedCommand` | Command that executes when the sheet has completed it's animation and is closed | | null |
+| `ClosedCommandParameter` | The parameter to pass to the `OnCloseCommand`| | null |
+| `BeforeClosed` | Event that gets raised before the sheet start it's animation when closing | | |
+| `BeforeClosedCommand` | Command that execute before the sheet start it's animation when closing. | | null |
+| `BeforeClosedCommandParameter` | The parameter to pass to `OnBeforeCloseCommand` | | null |
+| `BeforeOpened` | Event that gets raised when the sheet is about to start it's animation to open. | | |
+| `BeforeOpenedCommand` | Command that execute when the sheet is about to start it's animation to open. | | null |
+| `BeforeOpenedCommandParameter` | Parameter to pass to `OnBeforeOpenCommand` | | null |
 | `CloseOnOverlayTapped` | Determines if the sheet should close when the overlay is tapped.  || true|
-| `ShouldAutoClose` | Determines if the sheet should auto close at the `MinPosition`.  || true|
-| `ShouldRememberPosition` | Determines if the sheet should remember the position it had when it is closed.  || false|
 | `ActionButtonSize` | The size of the label of the action button. | | `NamedSize.Small` |
 | `ActionCommand` | Gets or sets the command that is invoked when the action button is activated. | | null |
 | `ActionCommandParameter` | Parameter passed to `ActionCommand`. | | null |
@@ -257,10 +249,15 @@ public class SheetPageViewModel : INotifyPropertyChanged
 | `IsTitleSeparatorVisible` | Determines if the separator between the title and the sheet content should be visible. | | `true` |
 | `TitleSeparatorColor` | Color of the title separator. | | `ColorPalette.QuinaryLight` |
 | `Title` | Title text | | |
-| `TitleColor` | Color of the text in title. | | `ColorPalette.TertiaryLight` |
+| `TitleColor` | Color of the text in title. | | `ColorPalette.Dark` |
 | `TitleSize` | The size of the title label. | | `NamedSize.Medium` |
 | `TitleFontAttributes` | Title font attributes.| | `FontAttributes.Bold` |
-
+| `Position` | Current position of the sheet expressed as the ratio of the height of the modality layout the sheet covers. 0 if closed, .5 if halfway open, etc. | This is OneWayToSource by default. Setting this does nothing. Use if you need to be aware of the position. Use `MoveTo(double position)` if you need to move the sheet programmatically. | |
+| `IsBusy` | Hides content of sheet with an activity indicator. | | `false` |
+| `SnapPoints` | Decides where the sheet will snap to when gesture is ended | If the user should be able to close the sheet this list must contain `0`. Max position of the sheet will be the highest value in the list. Values are clamped between 0 and 1. | `[.0, .5, .98]` |
+| `FlingSpeedThreshold` | Threshold that must be reached for the sheet to fully open or close when gesture has ended. | Drag movements are continuously registered to determine if the user wants to fling the sheet open or closed based on the speed of the gesture. Unit is pixels per second. Default value is 2000. Use `FlingSensitivity.xLow`, `FlingSensitivity.Medium` or `FlingSensitivity.High` for pre-defined values. Else set to whatever int you want. | `2000` |   
+| `SheetOpeningStrategy` | Position of the sheet when it opens. | Possible values given with `SheetOpeningStrategyEnum`. | `FirstSnapPoint` |
+| `InterceptDragGesture` | Should the sheet intercept drag gestures when not fully opened | This is an internal requirement. If this is `true` the sheet will intercept all vertical drag gestures if it is not fully opened. Scrollable controls will not work before sheet is fully opened. Other gestures should work as normal regardless. | `true` | 
 #### Allowing multiple modals
 
 By default, the `ModalityLayout` will close any open modals before showing a new modal, thus limiting simultaneously open modals to one. This behavior can be disabled by setting the property `ShouldCloseOpenedModals` to `False`.
