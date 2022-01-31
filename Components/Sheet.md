@@ -69,7 +69,7 @@ To open a sheet, set the `IsOpen` property to `True`.
 The sheet snaps to points when the user ends the drag gesture. The default is `0, 0.5, 0.98`. It will snap in the direction of the latest registered movements. If `0` is registered as a snap point the sheet will close if it is released below the second snap point and the direction is downwards. If `0` is not registered the user can‘t move the sheet below the first snap point. The default `SheetOpeningStrategy` is `FirstSnapPoint` (`0` is not considered a snap point). 
 
 ## Flinging
-If the speed of the gesture is above a certain threshold the sheet will either fully open or close depending on the direction. This threshold can be adjusted with `FlingSpeedThreshold`. 
+If the speed of the gesture is above a certain threshold the sheet will either fully open or close depending on the direction. This threshold can be adjusted with `FlingSpeedThreshold`(default is 2000 pixels/second). 
 
 ```xml
 <dxui:ModalityLayout>
