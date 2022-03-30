@@ -24,3 +24,11 @@ Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/maste
 ```xml
 <BoxView BackgroundColor="{dxui:DIPSColor Theme=TealPrimary}" />
 ```
+
+# InvertedBool
+
+Markup Extension for [InvertedBoolConverter](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters#invertedboolconverter)
+
+```xml
+<Label IsVisible="{markup:BoolInverter Value={x:Static MyClass.MyStaticBoolProperty}}" />
+```
