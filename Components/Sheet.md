@@ -156,7 +156,7 @@ All colors can be changed, look for color properties to start customising it the
 
 The content of the sheet might need it's own `BindingContext`. This is natural when working with the MVVM pattern.
 
-In the following examples, we have added a `SheetPageViewModel` that should provide an instance of `InsideSheetViewModel`.
+In the following examples, we have added a `SheetPageViewModel` that provides an instance of `InsideSheetViewModel` from a property.
 - `SheetPageViewModel` should be the `BindingContext` of the entire page.
 - `InsideSheetViewModel` should be the `BindingContext` of the sheet's content.
 
@@ -170,9 +170,9 @@ xaml:
     <dxui:ModalityLayout>
         <dxui:ModalityLayout.Behaviors>
             <dxui:SheetBehavior IsOpen="True"
-                                BindingContextFactory="{Binding SheetViewModelFactory}">
+                                BindingContextSheetContent="{Binding InsideSheetViewModel}">
                 <dxui:SheetBehavior.SheetContentTemplate>
-                    <DataTemplate>
+                    <DataTemplate x:DataType="{x:Type InsideSheetViewModel}">
                         <!-- sheet content goes here -->
                         <Label Text="{Binding Title}" /> <!-- "Sheet Title" is the value here -->
                     </DataTemplate>
