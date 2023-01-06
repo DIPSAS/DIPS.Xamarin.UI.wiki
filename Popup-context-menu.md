@@ -37,7 +37,9 @@ Present items in the menu as actions that the user can tap. You can achieve this
 ```
 
 When the user opens the context menu it will look like this on both platforms:
-< insert picture here >
+![image](https://user-images.githubusercontent.com/2527084/210967457-3a4073a3-d981-42c0-a945-90e7a736b5fa.png)
+![image](https://user-images.githubusercontent.com/2527084/210967543-6c10a5fa-df92-48d7-b5c6-fd38dc6b2896.png)
+
 
 #### Menu item in groups
 Display menu items inside of a group / submenu to group up items that are similar to each other or to limit the number of items on the root of the context menu.
@@ -61,7 +63,10 @@ Display menu items inside of a group / submenu to group up items that are simila
 </contextMenu:ContextMenuControl>
 ```
 When the user opens the context menu it will look like this on both platforms:
-< insert picture here >
+![image](https://user-images.githubusercontent.com/2527084/210969259-a0d5c936-df16-453c-85b1-2fe7ddab857c.png)
+When a user opens a group it looks like this:
+![image](https://user-images.githubusercontent.com/2527084/210969301-e32a3503-d5f5-4e53-bc7f-d1d563d6447c.png)
+
 
 
 #### Menu item as an checkable action
@@ -85,7 +90,7 @@ Every item is individual and checking them do not un-check the other items surro
 ```
 
 When the user opens the context menu it will look like this on both platforms:
-< insert picture here >
+![image](https://user-images.githubusercontent.com/2527084/210969356-2788c788-391f-44bc-858a-ebf4771dc931.png)
 
 ##### "All" check-mode
 Items that are grouped together and checked will un-check the surrounding items, like a radio button.
@@ -106,7 +111,8 @@ Items that are grouped together and checked will un-check the surrounding items,
 ```
 
 When the user opens the context menu it will look like this on both platforms:
-< insert picture here >
+![image](https://user-images.githubusercontent.com/2527084/210969501-2934389f-08ec-4b46-b968-b8065a0263e2.png)
+
 
 
 ### Properties
