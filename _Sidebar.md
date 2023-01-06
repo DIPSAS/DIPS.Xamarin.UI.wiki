@@ -14,7 +14,7 @@
     - [FAQ](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Sheet-FAQ)
   - [FloatingActionMenu](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/FloatingActionMenu)
 - Contextual Menus
-  - [Popup context menu](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup_context_menu)
+  - [Popup context menu](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Popup-context-menu)
 - [RadioButton](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/RadioButton)
 - [TrendGraph](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/TrendGraph)
 - [Tag](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Tag)
