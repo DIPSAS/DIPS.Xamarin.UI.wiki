@@ -11,7 +11,7 @@ Samples can be found [here](...) < add later
 > :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-
 
 ### Example usage
-To start off, you will need to either add a `ContextMenuButton` or a `ContextMenuControl ` to your view. A `ContextMenuButton` gives you a Xamarin.Forms `Button` that will open a context menu when the user clicks on it. A `ContextMenuController` gives you a way to customise the view of the content of the button by setting the `ContextMenuController.TheContent` property. To add a context menu you to either of these two controls you will have to set the `ItemSource` property with `ContextMenuItem`.
+To start off, you will need to either add a `ContextMenuButton` or a `ContextMenuControl ` to your page. A `ContextMenuButton` gives you a Xamarin.Forms `Button` that will open a context menu when the user clicks on it. A `ContextMenuController` gives you a way to customise the view of the content of the button by setting the `ContextMenuController.TheContent` property. To add a context menu you to either of these two controls you will have to set the `ItemSource` property with `ContextMenuItem`.
 
 > :point_right: `ItemSource` is a bindable property which makes this easy to use using the MVVM pattern.
 
