@@ -1,7 +1,7 @@
 ## ContextMenuButton/Control
 namespace `DIPS.Xamarin.UI.Controls.ContextMenu`
 
-To help people to make choices that affect the content or the surrounding views, a context menu can be opened by tapping a button / area within a page. This component lets you place a desired view in your page with an attached context menu. The implementation is inspired from these online sources:
+To help people make choices that affect the content or the surrounding views, a context menu can be opened by tapping a button / area within a page. This component lets you place a desired view in your page with an attached context menu. The implementation is inspired from these online sources:
 - [iOS Pop-up button guideline](https://developer.apple.com/design/human-interface-guidelines/components/menus-and-actions/pop-up-buttons)
 - [iOS Pull-down button guideline](https://developer.apple.com/design/human-interface-guidelines/components/menus-and-actions/pull-down-buttons)
 - [Android popup menu guideline](https://developer.android.com/develop/ui/views/components/menus#PopupMenu). 
