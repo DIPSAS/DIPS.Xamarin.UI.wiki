@@ -6,9 +6,9 @@ To help people to make choices that affect the content or the surrounding views,
 - [iOS Pull-down button guideline](https://developer.apple.com/design/human-interface-guidelines/components/menus-and-actions/pull-down-buttons)
 - [Android popup menu guideline](https://developer.android.com/develop/ui/views/components/menus#PopupMenu). 
 
-Samples can be found [here](...) < add later
+Samples can be found [here](https://github.com/DIPSAS/DIPS.Xamarin.UI/tree/v10.1.0/src/Samples/DIPS.Xamarin.UI.Samples/Controls/ContextMenu)
 
-> :point_right: To get started, make sure you have followed the [getting started steps](Https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-
+> :point_right: To get started, make sure you have followed the [getting started steps](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Getting-Started)
 
 ### Example usage
 To start off, you will need to either add a `ContextMenuButton` or a `ContextMenuControl ` to your page. A `ContextMenuButton` gives you a Xamarin.Forms `Button` that will open a context menu when the user clicks on it. A `ContextMenuController` gives you a way to customise the view of the content of the button by setting the `ContextMenuController.TheContent` property. To add a context menu you to either of these two controls you will have to set the `ItemSource` property with `ContextMenuItem`.
@@ -114,7 +114,9 @@ When the user opens the context menu it will look like this on both platforms:
 
 
 ### Properties
-< Add links to properties classes from code >
+- [`ContextMenuButton`](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/DIPS.Xamarin.UI/Controls/ContextMenu/ContextMenuButton.Properties.cs) and [`ContextMenuController`](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/DIPS.Xamarin.UI/Controls/ContextMenu/ContextMenuControl.Properties.cs). These implement the same properties from [`IContextMenu`](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/DIPS.Xamarin.UI/Controls/ContextMenu/IContextMenu.cs)
+- [`ContextMenuGroup`](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/DIPS.Xamarin.UI/Controls/ContextMenu/ContextMenuGroup.Properties.cs)
+- [`ContextMenuItem`](https://github.com/DIPSAS/DIPS.Xamarin.UI/blob/master/src/DIPS.Xamarin.UI/Controls/ContextMenu/ContextMenuItem.Properties.cs)
 
 
 
