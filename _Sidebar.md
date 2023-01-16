@@ -35,4 +35,4 @@
 - [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
 
 ### New Project
-- [DIPS.Mobile.UI]
+- [DIPS.Mobile.UI](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/DIPS.Mobile.UI)
