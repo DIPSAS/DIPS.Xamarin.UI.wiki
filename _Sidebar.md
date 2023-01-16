@@ -33,3 +33,6 @@
 ### Resources
 - [Colors](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Colors)
 - [Converters](https://github.com/DIPSAS/DIPS.Xamarin.UI/wiki/Converters)
+
+### New Project
+- [DIPS.Mobile.UI]
