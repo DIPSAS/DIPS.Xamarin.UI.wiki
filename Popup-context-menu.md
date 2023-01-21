@@ -114,7 +114,7 @@ You do have the ability to add icons to your context menu items so people can mo
 <contextMenu:ContextMenuControl VerticalOptions="Start"
                                 ItemClickedCommand="{Binding ItemClickedCommand}">
     <contextMenu:ContextMenuControl.ItemsSource>
-        <contextMenu:ContextMenuItem Title="Edit" Icon="edit"
+        <contextMenu:ContextMenuItem Title="Edit" Icon="edit" />
     </contextMenu:ContextMenuControl.ItemsSource>
     <Button Text="Single item"
             BackgroundColor="White" />
